@@ -1,0 +1,130 @@
+// TenTalk quiz.
+// practice mode (daily quiz, subject, PYQ): each answer is checked at once.
+// mock mode: pick and change answers freely, timer runs, everything is checked on submit (SSC-style −0.5 shown too).
+(function () {
+  const sheet = document.querySelector("[data-quiz]");
+  const store = {
+    get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+    set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
+  };
+  const ev = (name) => { try { window.goatcounter && goatcounter.count && goatcounter.count({ path: name, event: true }); } catch (e) {} };
+  const $ = (id) => document.getElementById(id);
+
+  // previous scores on archive / home lists
+  const done = store.get("tt_done", {}), mdone = store.get("tt_mock_done", {});
+  document.querySelectorAll("[data-score-for]").forEach((el) => { const s = done[el.dataset.scoreFor]; if (s != null) el.textContent = s + "/10"; });
+  document.querySelectorAll("[data-mock-for]").forEach((el) => { const s = mdone[el.dataset.mockFor]; if (s) el.textContent = s; });
+  const played = $("played");
+  if (played) { const n = Object.keys(done).length; if (n) { played.textContent = "आप अब तक " + n + " क्विज़ हल कर चुके हैं।"; played.hidden = false; } }
+  if (!sheet) return;
+
+  const mock = sheet.dataset.mode === "mock", daily = sheet.dataset.daily === "1";
+  const key = (mock ? "tt_m_" : "tt_q_") + sheet.dataset.quiz;
+  const qs = [...sheet.querySelectorAll(".q")], total = qs.length;
+  const st = store.get(key, {}); if (mock) { st.p = st.p || {}; } // mock: {p:{i:pick}, t0, sub}
+  const saved = mock ? st.p : st;
+  const scoreEl = $("score"), barEl = $("bar"), slip = $("slip");
+  let started = false, timer = null;
+
+  function reveal(q, pick, restoring) {
+    const i = qs.indexOf(q), a = +q.dataset.a, opts = [...q.querySelectorAll(".opt")], right = pick === a, skip = pick == null;
+    q.classList.add("done");
+    opts.forEach((o, j) => { o.setAttribute("aria-disabled", "true"); o.classList.toggle("pick", j === pick); if (j === a) o.classList.add("right"); if (j === pick && !right) o.classList.add("wrong"); });
+    const v = q.querySelector(".verdict"); v.hidden = false; v.className = "verdict " + (right ? "ok" : "bad");
+    const ans = "ABCD"[a] + ") " + opts[a].querySelector(".ot").textContent;
+    v.textContent = right ? "✓ सही जवाब!" : (skip ? "— छोड़ा गया। सही जवाब: " : "✗ सही जवाब: ") + (right ? "" : ans);
+    q.querySelector(".fact").hidden = false;
+    const row = document.querySelector('.grid li[data-i="' + i + '"]');
+    if (row) {
+      row.classList.add("ans"); row.classList.toggle("x", !right); row.classList.toggle("sk", skip);
+      const bs = row.querySelectorAll(".b"); bs.forEach((b) => b.classList.remove("pick", "bad"));
+      if (!skip && bs[pick]) { bs[pick].classList.add("pick"); if (!right) bs[pick].classList.add("bad"); } if (!right && bs[a]) bs[a].classList.add("cor");
+      const mk = row.querySelector(".mk"); if (mk) { mk.textContent = right ? "✓" : skip ? "–" : "✗"; mk.style.color = right ? "var(--ok)" : "var(--bad)"; }
+    }
+    if (!mock) { saved[i] = pick; if (!restoring) store.set(key, saved); }
+  }
+
+  function tally() {
+    let ok = 0, bad = 0;
+    qs.forEach((q, i) => { if (saved[i] == null) return; if (+q.dataset.a === saved[i]) ok++; else bad++; });
+    return { ok, bad, skip: total - ok - bad, ans: ok + bad };
+  }
+
+  function update(restoring) {
+    const t = tally();
+    if (scoreEl) scoreEl.textContent = mock && !st.sub ? t.ans + "/" + total : t.ok + "/" + total;
+    if (barEl) barEl.style.width = (100 * t.ans / total) + "%";
+    if (!slip || (mock ? !st.sub : t.ans < total)) return;
+    slip.hidden = false;
+    $("slip-score").textContent = t.ok + "/" + total;
+    const pct = t.ok / total;
+    let msg = pct === 1 ? "शानदार! सारे सवाल सही। आप पूरी तरह तैयार हैं।" : pct >= 0.7 ? "बहुत बढ़िया! जो गलत हुए, उनके तथ्य एक बार फिर पढ़ लीजिए।" : pct >= 0.4 ? "अच्छी शुरुआत! गलत सवालों के तथ्य नोट कर लीजिए, अगली बार और बेहतर होगा।" : "कोई बात नहीं, हर दिन की प्रैक्टिस से स्कोर बढ़ता है। तथ्य दोबारा पढ़िए।";
+    if (mock) msg = "सही " + t.ok + " · गलत " + t.bad + " · छोड़े " + t.skip + ". SSC पैटर्न (गलत पर −0.5) में अंक: " + (t.ok - t.bad / 2) + "/" + total + ". " + msg;
+    $("slip-msg").textContent = msg;
+    const url = location.origin + location.pathname;
+    const txt = (mock ? "TenTalk मॉक टेस्ट में मेरे " : daily ? "आज के 10 GK सवालों में मेरे " : "TenTalk GK प्रैक्टिस में मेरे ") + t.ok + "/" + total + " सही आए 🎯\nतुम कितने कर पाओगे?\n" + url;
+    $("share-wa").href = "https://wa.me/?text=" + encodeURIComponent(txt);
+    if (daily) { const d = store.get("tt_done", {}); if (d[sheet.dataset.quiz] == null) { d[sheet.dataset.quiz] = t.ok; store.set("tt_done", d); } }
+    if (mock) { const d = store.get("tt_mock_done", {}); if (!d[sheet.dataset.quiz]) { d[sheet.dataset.quiz] = t.ok + "/" + total; store.set("tt_mock_done", d); } }
+    if (!restoring) { ev((mock ? "mock-done-" : "quiz-done-") + t.ok); setTimeout(() => slip.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" }), 250); }
+  }
+
+  // mock: timer and submit
+  const mins = +sheet.dataset.minutes || 15, clock = $("clock"), submitBtns = document.querySelectorAll("[data-submit]");
+  const fmt = (s) => String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0");
+  function tick() {
+    const left = Math.max(0, Math.round(mins * 60 - (Date.now() - st.t0) / 1000));
+    if (clock) { clock.textContent = fmt(left); clock.classList.toggle("low", left <= 60); }
+    if (left === 0) submit(false, true);
+  }
+  function startTimer() { if (!st.t0) { st.t0 = Date.now(); store.set(key, st); ev("mock-start"); } if (!timer) { tick(); timer = setInterval(tick, 1000); } }
+  function submit(restoring, timeUp) {
+    if (st.sub && !restoring) return;
+    st.sub = true; if (!restoring) store.set(key, st);
+    clearInterval(timer); timer = null;
+    if (clock) clock.textContent = timeUp ? "समय समाप्त" : "जमा हो गया";
+    document.querySelectorAll(".clockrow small").forEach((x) => (x.hidden = true));
+    document.querySelectorAll(".omr .score small").forEach((x) => (x.textContent = "सही"));
+    submitBtns.forEach((b) => (b.hidden = true));
+    qs.forEach((q, i) => reveal(q, saved[i] == null ? null : saved[i], true));
+    update(restoring);
+  }
+  submitBtns.forEach((b) => b.addEventListener("click", () => {
+    const left = total - tally().ans;
+    if (left && !b.dataset.sure) { b.dataset.sure = "1"; b.textContent = left + " सवाल बाकी हैं – फिर भी जमा करें?"; return; }
+    submit(false);
+  }));
+
+  qs.forEach((q, i) => {
+    q.querySelectorAll(".opt").forEach((o, j) => o.addEventListener("click", () => {
+      if (q.classList.contains("done")) return;
+      if (!started) { started = true; if (!mock) ev("quiz-start"); }
+      if (mock) {
+        startTimer();
+        saved[i] = j; store.set(key, st);
+        q.querySelectorAll(".opt").forEach((x, k) => x.classList.toggle("pick", k === j));
+        const row = document.querySelector('.grid li[data-i="' + i + '"]');
+        if (row) { row.classList.add("pk"); row.querySelectorAll(".b").forEach((b, k) => b.classList.toggle("pick", k === j)); }
+        update();
+        return;
+      }
+      reveal(q, j); update();
+      const next = qs.slice(i + 1).find((x) => !x.classList.contains("done"));
+      if (next && innerWidth <= 820) setTimeout(() => next.scrollIntoView({ behavior: "smooth", block: "start" }), 900);
+    }));
+  });
+
+  if (mock) {
+    Object.entries(saved).forEach(([i, p]) => { const q = qs[i]; if (!q) return; q.querySelectorAll(".opt").forEach((x, k) => x.classList.toggle("pick", k === p)); const row = document.querySelector('.grid li[data-i="' + i + '"]'); if (row) { row.classList.add("pk"); row.querySelectorAll(".b")[p].classList.add("pick"); } });
+    if (st.sub) submit(true); else if (st.t0) startTimer(); else if (clock) clock.textContent = fmt(mins * 60);
+    update(true);
+  } else {
+    Object.entries(saved).forEach(([i, p]) => qs[i] && reveal(qs[i], p, true));
+    update(true);
+  }
+
+  const again = $("again");
+  if (again) again.addEventListener("click", () => { store.set(key, {}); location.reload(); });
+  const wa = $("share-wa");
+  if (wa) wa.addEventListener("click", () => ev("share-wa"));
+})();

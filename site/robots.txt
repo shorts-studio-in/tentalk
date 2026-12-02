@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tentalk.app/sitemap.xml
