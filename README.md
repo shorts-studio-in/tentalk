@@ -1,4 +1,4 @@
-# TenTalk – रोज़ 10 GK सवाल (tentalk.app)
+# TenTalk – रोज़ 10 GK सवाल (tentalk.in)
 
 Free daily GK quiz in Hindi and English for SSC, Railway, Bank and State exams. Hindi pages at `/…`, English pages at `/en/…`.
 

@@ -6,7 +6,7 @@ Hindi pages live at /…, English pages at /en/…. Every question needs Hindi t
 import json, os, shutil, glob, datetime, html
 from zoneinfo import ZoneInfo
 
-BASE = "https://tentalk.app"
+BASE = "https://tentalk.in"
 YT = "https://www.youtube.com/@DailyExamGKHindi?sub_confirmation=1"
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "site")
