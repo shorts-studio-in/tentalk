@@ -11,7 +11,17 @@
     "धूपगढ़"
    ],
    "answer": 0,
-   "fact": "गुरु शिखर माउंट आबू (राजस्थान) में है; अनामुडी दक्षिण भारत की सबसे ऊँची चोटी है।"
+   "fact": "गुरु शिखर माउंट आबू (राजस्थान) में है; अनामुडी दक्षिण भारत की सबसे ऊँची चोटी है।",
+   "en": {
+    "q": "Which is the highest peak of the Aravalli Range?",
+    "options": [
+     "Guru Shikhar",
+     "Anamudi",
+     "Doddabetta",
+     "Dhupgarh"
+    ],
+    "fact": "Guru Shikhar is at Mount Abu (Rajasthan); Anamudi is the highest peak in South India."
+   }
   },
   {
    "subject": "static",
@@ -23,7 +33,17 @@
     "मिल्खा सिंह"
    ],
    "answer": 0,
-   "fact": "ध्यानचंद को 'हॉकी का जादूगर' कहा जाता है।"
+   "fact": "ध्यानचंद को 'हॉकी का जादूगर' कहा जाता है।",
+   "en": {
+    "q": "National Sports Day (29 August) marks the birth anniversary of whom?",
+    "options": [
+     "Major Dhyan Chand",
+     "Sachin Tendulkar",
+     "P.T. Usha",
+     "Milkha Singh"
+    ],
+    "fact": "Dhyan Chand is called the 'Wizard of Hockey'."
+   }
   },
   {
    "subject": "history",
@@ -35,7 +55,17 @@
     "1930"
    ],
    "answer": 3,
-   "fact": "12 मार्च 1930 को साबरमती आश्रम से शुरू होकर 6 अप्रैल को दांडी पहुँचा।"
+   "fact": "12 मार्च 1930 को साबरमती आश्रम से शुरू होकर 6 अप्रैल को दांडी पहुँचा।",
+   "en": {
+    "q": "In which year did the Dandi March (Salt Satyagraha) begin?",
+    "options": [
+     "1920",
+     "1942",
+     "1919",
+     "1930"
+    ],
+    "fact": "It started from Sabarmati Ashram on 12 March 1930 and reached Dandi on 6 April."
+   }
   },
   {
    "subject": "polity",
@@ -47,7 +77,17 @@
     "42वाँ संशोधन"
    ],
    "answer": 1,
-   "fact": "73वाँ संशोधन (1992) 24 अप्रैल 1993 से लागू हुआ; 74वाँ संशोधन नगरपालिकाओं से जुड़ा है।"
+   "fact": "73वाँ संशोधन (1992) 24 अप्रैल 1993 से लागू हुआ; 74वाँ संशोधन नगरपालिकाओं से जुड़ा है।",
+   "en": {
+    "q": "Which amendment gave constitutional status to Panchayati Raj?",
+    "options": [
+     "74th Amendment",
+     "73rd Amendment",
+     "61st Amendment",
+     "42nd Amendment"
+    ],
+    "fact": "The 73rd Amendment (1992) came into force on 24 April 1993; the 74th Amendment deals with municipalities."
+   }
   },
   {
    "subject": "science",
@@ -59,7 +99,17 @@
     "3 × 10¹⁰ मी/से"
    ],
    "answer": 0,
-   "fact": "यानी लगभग 3 लाख किलोमीटर प्रति सेकंड।"
+   "fact": "यानी लगभग 3 लाख किलोमीटर प्रति सेकंड।",
+   "en": {
+    "q": "What is the approximate speed of light in vacuum?",
+    "options": [
+     "3 × 10⁸ m/s",
+     "3 × 10⁵ m/s",
+     "3 × 10⁶ m/s",
+     "3 × 10¹⁰ m/s"
+    ],
+    "fact": "That is about 3 lakh kilometres per second."
+   }
   },
   {
    "subject": "economy",
@@ -71,7 +121,17 @@
     "दूध उत्पादन"
    ],
    "answer": 1,
-   "fact": "दूध से 'श्वेत क्रांति' जुड़ी है, जिसके जनक वर्गीज़ कुरियन माने जाते हैं।"
+   "fact": "दूध से 'श्वेत क्रांति' जुड़ी है, जिसके जनक वर्गीज़ कुरियन माने जाते हैं।",
+   "en": {
+    "q": "The 'Green Revolution' is related to what?",
+    "options": [
+     "Oil production",
+     "Foodgrain production",
+     "Fish production",
+     "Milk production"
+    ],
+    "fact": "The 'White Revolution' is about milk; Verghese Kurien is regarded as its father."
+   }
   },
   {
    "subject": "polity",
@@ -83,7 +143,17 @@
     "42वाँ संशोधन"
    ],
    "answer": 3,
-   "fact": "स्वर्ण सिंह समिति की सिफारिश पर भाग 4A (अनुच्छेद 51A) जोड़ा गया।"
+   "fact": "स्वर्ण सिंह समिति की सिफारिश पर भाग 4A (अनुच्छेद 51A) जोड़ा गया।",
+   "en": {
+    "q": "Which amendment added Fundamental Duties to the Constitution?",
+    "options": [
+     "44th Amendment",
+     "61st Amendment",
+     "73rd Amendment",
+     "42nd Amendment"
+    ],
+    "fact": "Part IVA (Article 51A) was added on the recommendation of the Swaran Singh Committee."
+   }
   },
   {
    "subject": "history",
@@ -95,7 +165,17 @@
     "1917"
    ],
    "answer": 0,
-   "fact": "13 अप्रैल 1919 को अमृतसर में जनरल डायर के आदेश पर गोलियाँ चलाई गईं।"
+   "fact": "13 अप्रैल 1919 को अमृतसर में जनरल डायर के आदेश पर गोलियाँ चलाई गईं।",
+   "en": {
+    "q": "In which year did the Jallianwala Bagh massacre take place?",
+    "options": [
+     "1919",
+     "1920",
+     "1922",
+     "1917"
+    ],
+    "fact": "On 13 April 1919 in Amritsar, troops fired on the crowd on General Dyer's orders."
+   }
   },
   {
    "subject": "geography",
@@ -107,7 +187,17 @@
     "शुक्र"
    ],
    "answer": 3,
-   "fact": "सूर्य के सबसे पास बुध है, पर घने CO2 वायुमंडल के कारण शुक्र सबसे गर्म है।"
+   "fact": "सूर्य के सबसे पास बुध है, पर घने CO2 वायुमंडल के कारण शुक्र सबसे गर्म है।",
+   "en": {
+    "q": "Which is the hottest planet in the Solar System?",
+    "options": [
+     "Jupiter",
+     "Mercury",
+     "Mars",
+     "Venus"
+    ],
+    "fact": "Mercury is closest to the Sun, but Venus is the hottest because of its thick CO2 atmosphere."
+   }
   },
   {
    "subject": "science",
@@ -119,7 +209,17 @@
     "So"
    ],
    "answer": 0,
-   "fact": "Na लैटिन नाम 'नेट्रियम' से आया है; पोटैशियम का संकेत K है।"
+   "fact": "Na लैटिन नाम 'नेट्रियम' से आया है; पोटैशियम का संकेत K है।",
+   "en": {
+    "q": "What is the chemical symbol of sodium?",
+    "options": [
+     "Na",
+     "Sd",
+     "S",
+     "So"
+    ],
+    "fact": "Na comes from the Latin name 'natrium'; the symbol for potassium is K."
+   }
   }
  ]
 }

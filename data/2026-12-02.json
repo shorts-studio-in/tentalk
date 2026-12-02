@@ -11,7 +11,17 @@
     "अनुच्छेद 32"
    ],
    "answer": 3,
-   "fact": "डॉ. आंबेडकर ने अनुच्छेद 32 को संविधान का 'हृदय और आत्मा' कहा।"
+   "fact": "डॉ. आंबेडकर ने अनुच्छेद 32 को संविधान का 'हृदय और आत्मा' कहा।",
+   "en": {
+    "q": "Which Article contains the Right to Constitutional Remedies?",
+    "options": [
+     "Article 14",
+     "Article 21",
+     "Article 19",
+     "Article 32"
+    ],
+    "fact": "Dr. Ambedkar called Article 32 the 'heart and soul' of the Constitution."
+   }
   },
   {
    "subject": "history",
@@ -23,7 +33,17 @@
     "कुमारगुप्त"
    ],
    "answer": 0,
-   "fact": "यह उपाधि इतिहासकार वी.ए. स्मिथ ने दी; उसकी विजयों का वर्णन प्रयाग प्रशस्ति (हरिषेण) में है।"
+   "fact": "यह उपाधि इतिहासकार वी.ए. स्मिथ ने दी; उसकी विजयों का वर्णन प्रयाग प्रशस्ति (हरिषेण) में है।",
+   "en": {
+    "q": "Which Gupta ruler is called the 'Napoleon of India'?",
+    "options": [
+     "Samudragupta",
+     "Skandagupta",
+     "Chandragupta II",
+     "Kumaragupta"
+    ],
+    "fact": "The title was given by historian V.A. Smith; his conquests are described in the Prayag Prashasti (by Harishena)."
+   }
   },
   {
    "subject": "science",
@@ -35,7 +55,17 @@
     "नाइट्रस ऑक्साइड"
    ],
    "answer": 3,
-   "fact": "इसका सूत्र N₂O है; पहले इसे बेहोशी की दवा के रूप में इस्तेमाल किया जाता था।"
+   "fact": "इसका सूत्र N₂O है; पहले इसे बेहोशी की दवा के रूप में इस्तेमाल किया जाता था।",
+   "en": {
+    "q": "Which gas is called 'laughing gas'?",
+    "options": [
+     "Carbon monoxide",
+     "Nitric oxide",
+     "Ammonia",
+     "Nitrous oxide"
+    ],
+    "fact": "Its formula is N₂O; it was once used as an anaesthetic."
+   }
   },
   {
    "subject": "geography",
@@ -47,7 +77,17 @@
     "उत्तराखंड"
    ],
    "answer": 2,
-   "fact": "यह भारत–चीन व्यापार मार्ग है; 2006 में यहाँ से व्यापार फिर शुरू हुआ।"
+   "fact": "यह भारत–चीन व्यापार मार्ग है; 2006 में यहाँ से व्यापार फिर शुरू हुआ।",
+   "en": {
+    "q": "In which state is the Nathu La pass?",
+    "options": [
+     "Himachal Pradesh",
+     "Arunachal Pradesh",
+     "Sikkim",
+     "Uttarakhand"
+    ],
+    "fact": "It is an India–China trade route; trade through it resumed in 2006."
+   }
   },
   {
    "subject": "geography",
@@ -59,7 +99,17 @@
     "जूट"
    ],
    "answer": 0,
-   "fact": "काली मिट्टी नमी रोककर रखती है; इसे 'कपास मिट्टी' भी कहते हैं।"
+   "fact": "काली मिट्टी नमी रोककर रखती है; इसे 'कपास मिट्टी' भी कहते हैं।",
+   "en": {
+    "q": "Black (regur) soil is best suited for which crop?",
+    "options": [
+     "Cotton",
+     "Tea",
+     "Rice",
+     "Jute"
+    ],
+    "fact": "Black soil holds moisture well; it is also called 'black cotton soil'."
+   }
   },
   {
    "subject": "polity",
@@ -71,7 +121,17 @@
     "7 वर्ष"
    ],
    "answer": 1,
-   "fact": "राष्ट्रीय आपातकाल में संसद इसे एक बार में 1 वर्ष के लिए बढ़ा सकती है (अनुच्छेद 83)।"
+   "fact": "राष्ट्रीय आपातकाल में संसद इसे एक बार में 1 वर्ष के लिए बढ़ा सकती है (अनुच्छेद 83)।",
+   "en": {
+    "q": "What is the normal term of the Lok Sabha?",
+    "options": [
+     "6 years",
+     "5 years",
+     "4 years",
+     "7 years"
+    ],
+    "fact": "During a National Emergency, Parliament can extend it by 1 year at a time (Article 83)."
+   }
   },
   {
    "subject": "economy",
@@ -83,7 +143,17 @@
     "1949"
    ],
    "answer": 1,
-   "fact": "1 अप्रैल 1935 को स्थापना; 1949 में इसका राष्ट्रीयकरण हुआ।"
+   "fact": "1 अप्रैल 1935 को स्थापना; 1949 में इसका राष्ट्रीयकरण हुआ।",
+   "en": {
+    "q": "In which year was the Reserve Bank of India (RBI) set up?",
+    "options": [
+     "1947",
+     "1935",
+     "1921",
+     "1949"
+    ],
+    "fact": "Set up on 1 April 1935; it was nationalised in 1949."
+   }
   },
   {
    "subject": "history",
@@ -95,7 +165,17 @@
     "टोडरमल"
    ],
    "answer": 0,
-   "fact": "अबुल फ़ज़ल ने 'अकबरनामा' और 'आइन-ए-अकबरी' लिखी।"
+   "fact": "अबुल फ़ज़ल ने 'अकबरनामा' और 'आइन-ए-अकबरी' लिखी।",
+   "en": {
+    "q": "Who was the famous musician among Akbar's Navaratnas?",
+    "options": [
+     "Tansen",
+     "Birbal",
+     "Abul Fazl",
+     "Todar Mal"
+    ],
+    "fact": "Abul Fazl wrote the 'Akbarnama' and the 'Ain-i-Akbari'."
+   }
   },
   {
    "subject": "science",
@@ -107,7 +187,17 @@
     "रतौंधी"
    ],
    "answer": 0,
-   "fact": "विटामिन C का रासायनिक नाम एस्कॉर्बिक अम्ल है; खट्टे फल इसके अच्छे स्रोत हैं।"
+   "fact": "विटामिन C का रासायनिक नाम एस्कॉर्बिक अम्ल है; खट्टे फल इसके अच्छे स्रोत हैं।",
+   "en": {
+    "q": "Deficiency of vitamin C causes which disease?",
+    "options": [
+     "Scurvy",
+     "Rickets",
+     "Beriberi",
+     "Night blindness"
+    ],
+    "fact": "The chemical name of vitamin C is ascorbic acid; citrus fruits are good sources."
+   }
   },
   {
    "subject": "static",
@@ -119,7 +209,17 @@
     "हाथी"
    ],
    "answer": 1,
-   "fact": "राष्ट्रीय पक्षी मोर है; बाघों के संरक्षण के लिए 1973 में 'प्रोजेक्ट टाइगर' शुरू हुआ।"
+   "fact": "राष्ट्रीय पक्षी मोर है; बाघों के संरक्षण के लिए 1973 में 'प्रोजेक्ट टाइगर' शुरू हुआ।",
+   "en": {
+    "q": "What is India's National Animal?",
+    "options": [
+     "Lion",
+     "Tiger",
+     "Rhinoceros",
+     "Elephant"
+    ],
+    "fact": "The national bird is the peacock; 'Project Tiger' was launched in 1973 to protect tigers."
+   }
   }
  ]
 }

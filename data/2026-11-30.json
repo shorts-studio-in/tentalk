@@ -11,7 +11,17 @@
     "1 जुलाई 2017"
    ],
    "answer": 3,
-   "fact": "GST के लिए 101वाँ संविधान संशोधन अधिनियम, 2016 लाया गया।"
+   "fact": "GST के लिए 101वाँ संविधान संशोधन अधिनियम, 2016 लाया गया।",
+   "en": {
+    "q": "From which date did GST come into force in India?",
+    "options": [
+     "1 April 2016",
+     "1 April 2018",
+     "1 January 2017",
+     "1 July 2017"
+    ],
+    "fact": "GST was brought in through the 101st Constitutional Amendment Act, 2016."
+   }
   },
   {
    "subject": "polity",
@@ -23,7 +33,17 @@
     "15 अगस्त 1947"
    ],
    "answer": 1,
-   "fact": "26 नवंबर 1949 को संविधान अपनाया गया था, इसलिए 26 नवंबर 'संविधान दिवस' है।"
+   "fact": "26 नवंबर 1949 को संविधान अपनाया गया था, इसलिए 26 नवंबर 'संविधान दिवस' है।",
+   "en": {
+    "q": "When did the Indian Constitution come into force?",
+    "options": [
+     "26 January 1952",
+     "26 January 1950",
+     "26 November 1949",
+     "15 August 1947"
+    ],
+    "fact": "The Constitution was adopted on 26 November 1949, so 26 November is Constitution Day."
+   }
   },
   {
    "subject": "science",
@@ -35,7 +55,17 @@
     "गैस"
    ],
    "answer": 2,
-   "fact": "निर्वात में ध्वनि बिल्कुल नहीं चल सकती, क्योंकि उसे माध्यम चाहिए।"
+   "fact": "निर्वात में ध्वनि बिल्कुल नहीं चल सकती, क्योंकि उसे माध्यम चाहिए।",
+   "en": {
+    "q": "In which medium does sound travel fastest?",
+    "options": [
+     "Liquid",
+     "Vacuum",
+     "Solid",
+     "Gas"
+    ],
+    "fact": "Sound cannot travel in a vacuum at all, because it needs a medium."
+   }
   },
   {
    "subject": "polity",
@@ -47,7 +77,17 @@
     "डॉ. बी.आर. आंबेडकर"
    ],
    "answer": 1,
-   "fact": "सच्चिदानंद सिन्हा संविधान सभा के अस्थायी अध्यक्ष थे; प्रारूप समिति के अध्यक्ष डॉ. आंबेडकर थे।"
+   "fact": "सच्चिदानंद सिन्हा संविधान सभा के अस्थायी अध्यक्ष थे; प्रारूप समिति के अध्यक्ष डॉ. आंबेडकर थे।",
+   "en": {
+    "q": "Who was the permanent President of the Constituent Assembly?",
+    "options": [
+     "Sachchidananda Sinha",
+     "Dr. Rajendra Prasad",
+     "Jawaharlal Nehru",
+     "Dr. B.R. Ambedkar"
+    ],
+    "fact": "Sachchidananda Sinha was its temporary President; Dr. Ambedkar chaired the Drafting Committee."
+   }
   },
   {
    "subject": "static",
@@ -59,7 +99,17 @@
     "जिनेवा"
    ],
    "answer": 3,
-   "fact": "WHO की स्थापना 7 अप्रैल 1948 को हुई; इसी दिन विश्व स्वास्थ्य दिवस मनाते हैं।"
+   "fact": "WHO की स्थापना 7 अप्रैल 1948 को हुई; इसी दिन विश्व स्वास्थ्य दिवस मनाते हैं।",
+   "en": {
+    "q": "Where is the headquarters of the World Health Organization (WHO)?",
+    "options": [
+     "New York",
+     "Paris",
+     "Vienna",
+     "Geneva"
+    ],
+    "fact": "WHO was founded on 7 April 1948; World Health Day is marked on that date."
+   }
   },
   {
    "subject": "history",
@@ -71,7 +121,17 @@
     "बाबर और राणा सांगा"
    ],
    "answer": 2,
-   "fact": "इसी युद्ध से भारत में मुगल वंश की नींव पड़ी।"
+   "fact": "इसी युद्ध से भारत में मुगल वंश की नींव पड़ी।",
+   "en": {
+    "q": "The First Battle of Panipat (1526) was fought between whom?",
+    "options": [
+     "Abdali and the Marathas",
+     "Akbar and Hemu",
+     "Babur and Ibrahim Lodi",
+     "Babur and Rana Sanga"
+    ],
+    "fact": "This battle laid the foundation of the Mughal dynasty in India."
+   }
   },
   {
    "subject": "geography",
@@ -83,7 +143,17 @@
     "जमुना"
    ],
    "answer": 0,
-   "fact": "अरुणाचल प्रदेश में इसे दिहांग (सियांग) और बांग्लादेश में जमुना कहते हैं।"
+   "fact": "अरुणाचल प्रदेश में इसे दिहांग (सियांग) और बांग्लादेश में जमुना कहते हैं।",
+   "en": {
+    "q": "By what name is the Brahmaputra known in Tibet?",
+    "options": [
+     "Tsangpo",
+     "Meghna",
+     "Dihang",
+     "Jamuna"
+    ],
+    "fact": "In Arunachal Pradesh it is called Dihang (Siang) and in Bangladesh, Jamuna."
+   }
   },
   {
    "subject": "history",
@@ -95,7 +165,17 @@
     "अशोक"
    ],
    "answer": 1,
-   "fact": "चंद्रगुप्त के मार्गदर्शक चाणक्य (कौटिल्य) थे, जिन्होंने 'अर्थशास्त्र' लिखा।"
+   "fact": "चंद्रगुप्त के मार्गदर्शक चाणक्य (कौटिल्य) थे, जिन्होंने 'अर्थशास्त्र' लिखा।",
+   "en": {
+    "q": "Who founded the Maurya dynasty?",
+    "options": [
+     "Bindusara",
+     "Chandragupta Maurya",
+     "Brihadratha",
+     "Ashoka"
+    ],
+    "fact": "Chandragupta's mentor was Chanakya (Kautilya), who wrote the 'Arthashastra'."
+   }
   },
   {
    "subject": "science",
@@ -107,7 +187,17 @@
     "0"
    ],
    "answer": 1,
-   "fact": "pH 7 से कम अम्लीय और 7 से अधिक क्षारीय होता है।"
+   "fact": "pH 7 से कम अम्लीय और 7 से अधिक क्षारीय होता है।",
+   "en": {
+    "q": "What is the pH of pure water at 25°C?",
+    "options": [
+     "5",
+     "7",
+     "14",
+     "0"
+    ],
+    "fact": "A pH below 7 is acidic and above 7 is basic."
+   }
   },
   {
    "subject": "geography",
@@ -119,7 +209,17 @@
     "कावेरी"
    ],
    "answer": 0,
-   "fact": "गोदावरी नासिक के त्र्यंबकेश्वर से निकलती है और प्रायद्वीपीय भारत की सबसे लंबी नदी है।"
+   "fact": "गोदावरी नासिक के त्र्यंबकेश्वर से निकलती है और प्रायद्वीपीय भारत की सबसे लंबी नदी है।",
+   "en": {
+    "q": "Which river is called the 'Dakshin Ganga'?",
+    "options": [
+     "Godavari",
+     "Mahanadi",
+     "Krishna",
+     "Kaveri"
+    ],
+    "fact": "The Godavari rises at Trimbakeshwar near Nashik and is the longest river of peninsular India."
+   }
   }
  ]
 }

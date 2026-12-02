@@ -11,7 +11,17 @@
     "61वाँ संशोधन"
    ],
    "answer": 3,
-   "fact": "61वाँ संशोधन अधिनियम 1988 में पारित हुआ।"
+   "fact": "61वाँ संशोधन अधिनियम 1988 में पारित हुआ।",
+   "en": {
+    "q": "Which amendment lowered the voting age from 21 to 18?",
+    "options": [
+     "42nd Amendment",
+     "52nd Amendment",
+     "44th Amendment",
+     "61st Amendment"
+    ],
+    "fact": "The 61st Amendment Act was passed in 1988."
+   }
   },
   {
    "subject": "geography",
@@ -23,7 +33,17 @@
     "सिक्किम"
    ],
    "answer": 1,
-   "fact": "एक सींग वाले गैंडे के लिए प्रसिद्ध; 1985 में UNESCO विश्व धरोहर बना।"
+   "fact": "एक सींग वाले गैंडे के लिए प्रसिद्ध; 1985 में UNESCO विश्व धरोहर बना।",
+   "en": {
+    "q": "In which state is Kaziranga National Park?",
+    "options": [
+     "Odisha",
+     "Assam",
+     "Meghalaya",
+     "Sikkim"
+    ],
+    "fact": "Famous for the one-horned rhinoceros; it became a UNESCO World Heritage Site in 1985."
+   }
   },
   {
    "subject": "science",
@@ -35,7 +55,17 @@
     "राइबोसोम"
    ],
    "answer": 2,
-   "fact": "लाइसोसोम को 'आत्मघाती थैली' कहा जाता है।"
+   "fact": "लाइसोसोम को 'आत्मघाती थैली' कहा जाता है।",
+   "en": {
+    "q": "What is called the 'powerhouse' of the cell?",
+    "options": [
+     "Lysosome",
+     "Golgi body",
+     "Mitochondria",
+     "Ribosome"
+    ],
+    "fact": "Lysosomes are called the 'suicide bags' of the cell."
+   }
   },
   {
    "subject": "static",
@@ -47,7 +77,17 @@
     "घड़ियाल"
    ],
    "answer": 0,
-   "fact": "गंगा नदी डॉल्फ़िन को 2009 में राष्ट्रीय जलीय जीव घोषित किया गया।"
+   "fact": "गंगा नदी डॉल्फ़िन को 2009 में राष्ट्रीय जलीय जीव घोषित किया गया।",
+   "en": {
+    "q": "What is India's National Aquatic Animal?",
+    "options": [
+     "Ganges river dolphin",
+     "Green sea turtle",
+     "Blue whale",
+     "Gharial"
+    ],
+    "fact": "The Ganges river dolphin was declared the National Aquatic Animal in 2009."
+   }
   },
   {
    "subject": "science",
@@ -59,7 +99,17 @@
     "अग्न्याशय"
    ],
    "answer": 0,
-   "fact": "यकृत पित्त (bile) बनाता है, जो वसा के पाचन में मदद करता है।"
+   "fact": "यकृत पित्त (bile) बनाता है, जो वसा के पाचन में मदद करता है।",
+   "en": {
+    "q": "Which is the largest gland in the human body?",
+    "options": [
+     "Liver",
+     "Thyroid",
+     "Pituitary",
+     "Pancreas"
+    ],
+    "fact": "The liver makes bile, which helps digest fats."
+   }
   },
   {
    "subject": "history",
@@ -71,7 +121,17 @@
     "लॉर्ड मिंटो"
    ],
    "answer": 0,
-   "fact": "विरोध के बाद 1911 में लॉर्ड हार्डिंग के समय विभाजन रद्द हुआ।"
+   "fact": "विरोध के बाद 1911 में लॉर्ड हार्डिंग के समय विभाजन रद्द हुआ।",
+   "en": {
+    "q": "The Partition of Bengal (1905) happened under which Viceroy?",
+    "options": [
+     "Lord Curzon",
+     "Lord Ripon",
+     "Lord Dalhousie",
+     "Lord Minto"
+    ],
+    "fact": "After protests, the partition was annulled in 1911 under Lord Hardinge."
+   }
   },
   {
    "subject": "geography",
@@ -83,7 +143,17 @@
     "चिनाब"
    ],
    "answer": 2,
-   "fact": "इसके जलाशय का नाम गोबिंद सागर है।"
+   "fact": "इसके जलाशय का नाम गोबिंद सागर है।",
+   "en": {
+    "q": "The Bhakra-Nangal Dam is built on which river?",
+    "options": [
+     "Beas",
+     "Ravi",
+     "Sutlej",
+     "Chenab"
+    ],
+    "fact": "Its reservoir is called Gobind Sagar."
+   }
   },
   {
    "subject": "economy",
@@ -95,7 +165,17 @@
     "डाउ जोन्स"
    ],
    "answer": 1,
-   "fact": "BSE 1875 में बना एशिया का सबसे पुराना स्टॉक एक्सचेंज है; NSE का सूचकांक निफ्टी 50 है।"
+   "fact": "BSE 1875 में बना एशिया का सबसे पुराना स्टॉक एक्सचेंज है; NSE का सूचकांक निफ्टी 50 है।",
+   "en": {
+    "q": "What is the main index of the Bombay Stock Exchange (BSE)?",
+    "options": [
+     "Nasdaq",
+     "Sensex",
+     "Nifty 50",
+     "Dow Jones"
+    ],
+    "fact": "Set up in 1875, BSE is Asia's oldest stock exchange; the NSE's index is the Nifty 50."
+   }
   },
   {
    "subject": "history",
@@ -107,7 +187,17 @@
     "1885"
    ],
    "answer": 3,
-   "fact": "संस्थापक ए.ओ. ह्यूम; पहला अधिवेशन बंबई में, अध्यक्ष डब्ल्यू.सी. बनर्जी।"
+   "fact": "संस्थापक ए.ओ. ह्यूम; पहला अधिवेशन बंबई में, अध्यक्ष डब्ल्यू.सी. बनर्जी।",
+   "en": {
+    "q": "In which year was the Indian National Congress founded?",
+    "options": [
+     "1905",
+     "1920",
+     "1857",
+     "1885"
+    ],
+    "fact": "Founded by A.O. Hume; the first session was in Bombay, presided over by W.C. Bonnerjee."
+   }
   },
   {
    "subject": "polity",
@@ -119,7 +209,17 @@
     "अनुच्छेद 148"
    ],
    "answer": 3,
-   "fact": "अनुच्छेद 280 में वित्त आयोग और 315 में लोक सेवा आयोग का प्रावधान है।"
+   "fact": "अनुच्छेद 280 में वित्त आयोग और 315 में लोक सेवा आयोग का प्रावधान है।",
+   "en": {
+    "q": "Which Article provides for the Comptroller and Auditor General (CAG)?",
+    "options": [
+     "Article 280",
+     "Article 124",
+     "Article 315",
+     "Article 148"
+    ],
+    "fact": "Article 280 provides for the Finance Commission and Article 315 for Public Service Commissions."
+   }
   }
  ]
 }

@@ -11,7 +11,17 @@
     "300"
    ],
    "answer": 0,
-   "fact": "नवजात शिशु में लगभग 270–300 हड्डियाँ होती हैं, जो बढ़ने पर आपस में जुड़ जाती हैं।"
+   "fact": "नवजात शिशु में लगभग 270–300 हड्डियाँ होती हैं, जो बढ़ने पर आपस में जुड़ जाती हैं।",
+   "en": {
+    "q": "How many bones are there in the adult human body?",
+    "options": [
+     "206",
+     "196",
+     "212",
+     "300"
+    ],
+    "fact": "A newborn has about 270–300 bones, which fuse together as the body grows."
+   }
   },
   {
    "subject": "geography",
@@ -23,7 +33,17 @@
     "उत्तर से दक्षिण"
    ],
    "answer": 1,
-   "fact": "इसी कारण सूर्य पूर्व में उगता और पश्चिम में डूबता दिखाई देता है।"
+   "fact": "इसी कारण सूर्य पूर्व में उगता और पश्चिम में डूबता दिखाई देता है।",
+   "en": {
+    "q": "In which direction does the Earth rotate on its axis?",
+    "options": [
+     "East to west",
+     "West to east",
+     "South to north",
+     "North to south"
+    ],
+    "fact": "That is why the Sun appears to rise in the east and set in the west."
+   }
   },
   {
    "subject": "history",
@@ -35,7 +55,17 @@
     "लोथल"
    ],
    "answer": 0,
-   "fact": "लोथल (गुजरात) में गोदीवाड़ा (डॉकयार्ड) मिला है।"
+   "fact": "लोथल (गुजरात) में गोदीवाड़ा (डॉकयार्ड) मिला है।",
+   "en": {
+    "q": "Where was the 'Great Bath' of the Indus Valley Civilisation found?",
+    "options": [
+     "Mohenjo-daro",
+     "Kalibangan",
+     "Harappa",
+     "Lothal"
+    ],
+    "fact": "A dockyard was found at Lothal (Gujarat)."
+   }
   },
   {
    "subject": "science",
@@ -47,7 +77,17 @@
     "पास्कल"
    ],
    "answer": 0,
-   "fact": "1 न्यूटन = 1 kg·m/s²; यह इकाई आइज़क न्यूटन के नाम पर है।"
+   "fact": "1 न्यूटन = 1 kg·m/s²; यह इकाई आइज़क न्यूटन के नाम पर है।",
+   "en": {
+    "q": "What is the SI unit of force?",
+    "options": [
+     "Newton",
+     "Joule",
+     "Watt",
+     "Pascal"
+    ],
+    "fact": "1 newton = 1 kg·m/s²; the unit is named after Isaac Newton."
+   }
   },
   {
    "subject": "geography",
@@ -59,7 +99,17 @@
     "9"
    ],
    "answer": 1,
-   "fact": "गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा और मिज़ोरम।"
+   "fact": "गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा और मिज़ोरम।",
+   "en": {
+    "q": "The Tropic of Cancer passes through how many Indian states?",
+    "options": [
+     "6",
+     "8",
+     "7",
+     "9"
+    ],
+    "fact": "Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram."
+   }
   },
   {
    "subject": "history",
@@ -71,7 +121,17 @@
     "लॉर्ड रिपन"
    ],
    "answer": 1,
-   "fact": "1858 में कैनिंग भारत के पहले वायसराय भी बने।"
+   "fact": "1858 में कैनिंग भारत के पहले वायसराय भी बने।",
+   "en": {
+    "q": "Who was the Governor-General of India during the Revolt of 1857?",
+    "options": [
+     "Lord Lytton",
+     "Lord Canning",
+     "Lord Dalhousie",
+     "Lord Ripon"
+    ],
+    "fact": "In 1858 Canning also became India's first Viceroy."
+   }
   },
   {
    "subject": "static",
@@ -83,7 +143,17 @@
     "ओडिशा"
    ],
    "answer": 0,
-   "fact": "मोहिनीअट्टम भी केरल का शास्त्रीय नृत्य है; भरतनाट्यम तमिलनाडु का।"
+   "fact": "मोहिनीअट्टम भी केरल का शास्त्रीय नृत्य है; भरतनाट्यम तमिलनाडु का।",
+   "en": {
+    "q": "Kathakali is the classical dance of which state?",
+    "options": [
+     "Kerala",
+     "Tamil Nadu",
+     "Andhra Pradesh",
+     "Odisha"
+    ],
+    "fact": "Mohiniyattam is also from Kerala; Bharatanatyam is from Tamil Nadu."
+   }
   },
   {
    "subject": "economy",
@@ -95,7 +165,17 @@
     "चुनाव आयोग"
    ],
    "answer": 1,
-   "fact": "नीति आयोग 1 जनवरी 2015 को बना; प्रधानमंत्री इसके अध्यक्ष होते हैं।"
+   "fact": "नीति आयोग 1 जनवरी 2015 को बना; प्रधानमंत्री इसके अध्यक्ष होते हैं।",
+   "en": {
+    "q": "NITI Aayog replaced which body?",
+    "options": [
+     "Finance Commission",
+     "Planning Commission",
+     "RBI",
+     "Election Commission"
+    ],
+    "fact": "NITI Aayog was set up on 1 January 2015; the Prime Minister is its chairperson."
+   }
   },
   {
    "subject": "polity",
@@ -107,7 +187,17 @@
     "प्रधानमंत्री"
    ],
    "answer": 0,
-   "fact": "अनुच्छेद 64: भारत का उपराष्ट्रपति राज्यसभा का पदेन सभापति होता है।"
+   "fact": "अनुच्छेद 64: भारत का उपराष्ट्रपति राज्यसभा का पदेन सभापति होता है।",
+   "en": {
+    "q": "Who is the ex-officio Chairman of the Rajya Sabha?",
+    "options": [
+     "Vice-President",
+     "President",
+     "Lok Sabha Speaker",
+     "Prime Minister"
+    ],
+    "fact": "Article 64: the Vice-President of India is the ex-officio Chairman of the Rajya Sabha."
+   }
   },
   {
    "subject": "polity",
@@ -119,7 +209,17 @@
     "14"
    ],
    "answer": 2,
-   "fact": "ये कला, साहित्य, विज्ञान और समाज सेवा के क्षेत्र से चुने जाते हैं (अनुच्छेद 80)।"
+   "fact": "ये कला, साहित्य, विज्ञान और समाज सेवा के क्षेत्र से चुने जाते हैं (अनुच्छेद 80)।",
+   "en": {
+    "q": "How many members does the President nominate to the Rajya Sabha?",
+    "options": [
+     "10",
+     "2",
+     "12",
+     "14"
+    ],
+    "fact": "They are chosen from art, literature, science and social service (Article 80)."
+   }
   }
  ]
 }

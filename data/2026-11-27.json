@@ -11,7 +11,17 @@
     "हाइड्रोजन"
    ],
    "answer": 0,
-   "fact": "यह क्रिया पत्तियों के क्लोरोफिल की मदद से होती है और ऑक्सीजन निकलती है।"
+   "fact": "यह क्रिया पत्तियों के क्लोरोफिल की मदद से होती है और ऑक्सीजन निकलती है।",
+   "en": {
+    "q": "Which gas do plants take in during photosynthesis?",
+    "options": [
+     "Carbon dioxide",
+     "Oxygen",
+     "Nitrogen",
+     "Hydrogen"
+    ],
+    "fact": "It happens with the help of chlorophyll in the leaves and releases oxygen."
+   }
   },
   {
    "subject": "history",
@@ -23,7 +33,17 @@
     "1920"
    ],
    "answer": 0,
-   "fact": "8 अगस्त 1942 को बंबई में गांधीजी ने 'करो या मरो' का नारा दिया।"
+   "fact": "8 अगस्त 1942 को बंबई में गांधीजी ने 'करो या मरो' का नारा दिया।",
+   "en": {
+    "q": "In which year did the Quit India Movement begin?",
+    "options": [
+     "1942",
+     "1930",
+     "1946",
+     "1920"
+    ],
+    "fact": "On 8 August 1942 in Bombay, Gandhiji gave the call 'Do or Die'."
+   }
   },
   {
    "subject": "history",
@@ -35,7 +55,17 @@
     "सारनाथ"
    ],
    "answer": 1,
-   "fact": "बुद्ध को ज्ञान बोधगया में मिला और पहला उपदेश सारनाथ में दिया।"
+   "fact": "बुद्ध को ज्ञान बोधगया में मिला और पहला उपदेश सारनाथ में दिया।",
+   "en": {
+    "q": "Where was Gautama Buddha born?",
+    "options": [
+     "Bodh Gaya",
+     "Lumbini",
+     "Kushinagar",
+     "Sarnath"
+    ],
+    "fact": "The Buddha attained enlightenment at Bodh Gaya and gave his first sermon at Sarnath."
+   }
   },
   {
    "subject": "science",
@@ -47,7 +77,17 @@
     "एडवर्ड जेनर"
    ],
    "answer": 2,
-   "fact": "खोज 1901 में हुई; O नेगेटिव को सर्वदाता रक्त समूह कहते हैं।"
+   "fact": "खोज 1901 में हुई; O नेगेटिव को सर्वदाता रक्त समूह कहते हैं।",
+   "en": {
+    "q": "Who discovered the blood groups (A, B, O)?",
+    "options": [
+     "Louis Pasteur",
+     "Alexander Fleming",
+     "Karl Landsteiner",
+     "Edward Jenner"
+    ],
+    "fact": "The discovery was made in 1901; O negative is called the universal donor group."
+   }
   },
   {
    "subject": "geography",
@@ -59,7 +99,17 @@
     "उत्तर प्रदेश"
    ],
    "answer": 1,
-   "fact": "1936 में 'हेली नेशनल पार्क' नाम से बना यह भारत का पहला राष्ट्रीय उद्यान है।"
+   "fact": "1936 में 'हेली नेशनल पार्क' नाम से बना यह भारत का पहला राष्ट्रीय उद्यान है।",
+   "en": {
+    "q": "In which state is Jim Corbett National Park?",
+    "options": [
+     "Madhya Pradesh",
+     "Uttarakhand",
+     "Assam",
+     "Uttar Pradesh"
+    ],
+    "fact": "Set up in 1936 as 'Hailey National Park', it is India's first national park."
+   }
   },
   {
    "subject": "polity",
@@ -71,7 +121,17 @@
     "अनुच्छेद 74"
    ],
    "answer": 1,
-   "fact": "अनुच्छेद 72 में राष्ट्रपति की क्षमादान की शक्ति है।"
+   "fact": "अनुच्छेद 72 में राष्ट्रपति की क्षमादान की शक्ति है।",
+   "en": {
+    "q": "Which Article lays down the procedure for impeachment of the President?",
+    "options": [
+     "Article 72",
+     "Article 61",
+     "Article 52",
+     "Article 74"
+    ],
+    "fact": "Article 72 gives the President the power of pardon."
+   }
   },
   {
    "subject": "polity",
@@ -83,7 +143,17 @@
     "भाग II"
    ],
    "answer": 1,
-   "fact": "भाग III में अनुच्छेद 12 से 35 तक; भाग IV में नीति-निदेशक तत्व हैं।"
+   "fact": "भाग III में अनुच्छेद 12 से 35 तक; भाग IV में नीति-निदेशक तत्व हैं।",
+   "en": {
+    "q": "In which Part of the Constitution are the Fundamental Rights?",
+    "options": [
+     "Part V",
+     "Part III",
+     "Part IV",
+     "Part II"
+    ],
+    "fact": "Part III covers Articles 12 to 35; Part IV has the Directive Principles."
+   }
   },
   {
    "subject": "static",
@@ -95,7 +165,17 @@
     "हॉकी"
    ],
    "answer": 0,
-   "fact": "डूरंड कप फुटबॉल से और थॉमस कप बैडमिंटन से जुड़ा है।"
+   "fact": "डूरंड कप फुटबॉल से और थॉमस कप बैडमिंटन से जुड़ा है।",
+   "en": {
+    "q": "The Ranji Trophy is associated with which sport?",
+    "options": [
+     "Cricket",
+     "Football",
+     "Badminton",
+     "Hockey"
+    ],
+    "fact": "The Durand Cup is for football and the Thomas Cup for badminton."
+   }
   },
   {
    "subject": "economy",
@@ -107,7 +187,17 @@
     "6 बैंक"
    ],
    "answer": 0,
-   "fact": "19 जुलाई 1969 को 14 बैंक; 1980 में 6 और बैंकों का राष्ट्रीयकरण हुआ।"
+   "fact": "19 जुलाई 1969 को 14 बैंक; 1980 में 6 और बैंकों का राष्ट्रीयकरण हुआ।",
+   "en": {
+    "q": "How many major banks were nationalised in 1969?",
+    "options": [
+     "14 banks",
+     "20 banks",
+     "10 banks",
+     "6 banks"
+    ],
+    "fact": "14 banks on 19 July 1969; 6 more were nationalised in 1980."
+   }
   },
   {
    "subject": "geography",
@@ -119,7 +209,17 @@
     "धनुषकोडी"
    ],
    "answer": 1,
-   "fact": "इंदिरा पॉइंट ग्रेट निकोबार द्वीप पर है; मुख्य भूमि का दक्षिणी सिरा कन्याकुमारी है।"
+   "fact": "इंदिरा पॉइंट ग्रेट निकोबार द्वीप पर है; मुख्य भूमि का दक्षिणी सिरा कन्याकुमारी है।",
+   "en": {
+    "q": "Which is the southernmost point of India?",
+    "options": [
+     "Kanyakumari",
+     "Indira Point",
+     "Rameswaram",
+     "Dhanushkodi"
+    ],
+    "fact": "Indira Point is on Great Nicobar Island; the southern tip of the mainland is Kanyakumari."
+   }
   }
  ]
 }

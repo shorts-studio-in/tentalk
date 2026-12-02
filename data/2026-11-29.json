@@ -11,7 +11,17 @@
     "दयाराम साहनी"
    ],
    "answer": 3,
-   "fact": "मोहनजोदड़ो की खोज 1922 में आर. डी. बनर्जी ने की।"
+   "fact": "मोहनजोदड़ो की खोज 1922 में आर. डी. बनर्जी ने की।",
+   "en": {
+    "q": "Who first excavated the Harappa site (1921)?",
+    "options": [
+     "John Marshall",
+     "Mortimer Wheeler",
+     "R.D. Banerji",
+     "Daya Ram Sahni"
+    ],
+    "fact": "Mohenjo-daro was discovered by R.D. Banerji in 1922."
+   }
   },
   {
    "subject": "science",
@@ -23,7 +33,17 @@
     "वोल्ट"
    ],
    "answer": 1,
-   "fact": "वोल्ट विभवांतर का, ओम प्रतिरोध का और वाट शक्ति का मात्रक है।"
+   "fact": "वोल्ट विभवांतर का, ओम प्रतिरोध का और वाट शक्ति का मात्रक है।",
+   "en": {
+    "q": "What is the SI unit of electric current?",
+    "options": [
+     "Watt",
+     "Ampere",
+     "Ohm",
+     "Volt"
+    ],
+    "fact": "Volt is the unit of potential difference, ohm of resistance and watt of power."
+   }
   },
   {
    "subject": "geography",
@@ -35,7 +55,17 @@
     "पश्चिम बंगाल"
    ],
    "answer": 2,
-   "fact": "यह भारत का सबसे बड़ा खारे पानी का लैगून है।"
+   "fact": "यह भारत का सबसे बड़ा खारे पानी का लैगून है।",
+   "en": {
+    "q": "In which state is Chilika Lake?",
+    "options": [
+     "Tamil Nadu",
+     "Andhra Pradesh",
+     "Odisha",
+     "West Bengal"
+    ],
+    "fact": "It is India's largest brackish-water lagoon."
+   }
   },
   {
    "subject": "polity",
@@ -47,7 +77,17 @@
     "10"
    ],
    "answer": 2,
-   "fact": "मूल संविधान में 8 अनुसूचियाँ थीं; अब 12 हैं।"
+   "fact": "मूल संविधान में 8 अनुसूचियाँ थीं; अब 12 हैं।",
+   "en": {
+    "q": "How many Schedules does the Indian Constitution have?",
+    "options": [
+     "8",
+     "14",
+     "12",
+     "10"
+    ],
+    "fact": "The original Constitution had 8 Schedules; now there are 12."
+   }
   },
   {
    "subject": "science",
@@ -59,7 +99,17 @@
     "विटामिन D"
    ],
    "answer": 2,
-   "fact": "विटामिन A की कमी से रतौंधी और विटामिन D की कमी से रिकेट्स होता है।"
+   "fact": "विटामिन A की कमी से रतौंधी और विटामिन D की कमी से रिकेट्स होता है।",
+   "en": {
+    "q": "Which vitamin helps in blood clotting?",
+    "options": [
+     "Vitamin A",
+     "Vitamin C",
+     "Vitamin K",
+     "Vitamin D"
+    ],
+    "fact": "Lack of vitamin A causes night blindness and lack of vitamin D causes rickets."
+   }
   },
   {
    "subject": "geography",
@@ -71,7 +121,17 @@
     "अटलांटिक महासागर"
    ],
    "answer": 1,
-   "fact": "सबसे गहरा बिंदु मारियाना ट्रेंच भी प्रशांत महासागर में है।"
+   "fact": "सबसे गहरा बिंदु मारियाना ट्रेंच भी प्रशांत महासागर में है।",
+   "en": {
+    "q": "Which is the largest ocean on Earth?",
+    "options": [
+     "Arctic Ocean",
+     "Pacific Ocean",
+     "Indian Ocean",
+     "Atlantic Ocean"
+    ],
+    "fact": "The deepest point, the Mariana Trench, is also in the Pacific Ocean."
+   }
   },
   {
    "subject": "economy",
@@ -83,7 +143,17 @@
     "RBI गवर्नर"
    ],
    "answer": 3,
-   "fact": "₹1 का नोट भारत सरकार जारी करती है, इसलिए उस पर वित्त सचिव के हस्ताक्षर होते हैं।"
+   "fact": "₹1 का नोट भारत सरकार जारी करती है, इसलिए उस पर वित्त सचिव के हस्ताक्षर होते हैं।",
+   "en": {
+    "q": "Except the ₹1 note, whose signature is on Indian currency notes?",
+    "options": [
+     "Finance Secretary",
+     "Finance Minister",
+     "Prime Minister",
+     "RBI Governor"
+    ],
+    "fact": "The ₹1 note is issued by the Government of India, so it carries the Finance Secretary's signature."
+   }
   },
   {
    "subject": "history",
@@ -95,7 +165,17 @@
     "10"
    ],
    "answer": 3,
-   "fact": "प्रसिद्ध गायत्री मंत्र ऋग्वेद के तीसरे मंडल में है।"
+   "fact": "प्रसिद्ध गायत्री मंत्र ऋग्वेद के तीसरे मंडल में है।",
+   "en": {
+    "q": "How many Mandalas are there in the Rigveda?",
+    "options": [
+     "12",
+     "8",
+     "4",
+     "10"
+    ],
+    "fact": "The famous Gayatri Mantra is in the third Mandala of the Rigveda."
+   }
   },
   {
    "subject": "polity",
@@ -107,7 +187,17 @@
     "अनुच्छेद 368"
    ],
    "answer": 2,
-   "fact": "अनुच्छेद 356 – राष्ट्रपति शासन; अनुच्छेद 360 – वित्तीय आपातकाल।"
+   "fact": "अनुच्छेद 356 – राष्ट्रपति शासन; अनुच्छेद 360 – वित्तीय आपातकाल।",
+   "en": {
+    "q": "Under which Article is a National Emergency declared?",
+    "options": [
+     "Article 356",
+     "Article 360",
+     "Article 352",
+     "Article 368"
+    ],
+    "fact": "Article 356 – President's Rule; Article 360 – Financial Emergency."
+   }
   },
   {
    "subject": "static",
@@ -119,7 +209,17 @@
     "सरोजिनी नायडू"
    ],
    "answer": 1,
-   "fact": "टैगोर को 1913 में साहित्य का नोबेल मिला – यह पाने वाले पहले भारतीय।"
+   "fact": "टैगोर को 1913 में साहित्य का नोबेल मिला – यह पाने वाले पहले भारतीय।",
+   "en": {
+    "q": "Who wrote 'Gitanjali'?",
+    "options": [
+     "Bankim Chandra Chatterjee",
+     "Rabindranath Tagore",
+     "Premchand",
+     "Sarojini Naidu"
+    ],
+    "fact": "Tagore won the Nobel Prize in Literature in 1913 – the first Indian to receive it."
+   }
   }
  ]
 }

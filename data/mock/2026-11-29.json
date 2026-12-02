@@ -16,7 +16,17 @@
    "fact": "1 न्यूटन = 1 kg·m/s²; यह इकाई आइज़क न्यूटन के नाम पर है।",
    "q_say": "बल का एस आई मात्रक क्या है? ए, जूल। बी, न्यूटन। सी, वाट। डी, पास्कल।",
    "answer_say": "सही जवाब है बी, न्यूटन।",
-   "fact_say": "एक न्यूटन, एक किलोग्राम मीटर प्रति सेकंड स्क्वेयर के बराबर होता है।"
+   "fact_say": "एक न्यूटन, एक किलोग्राम मीटर प्रति सेकंड स्क्वेयर के बराबर होता है।",
+   "en": {
+    "q": "What is the SI unit of force?",
+    "options": [
+     "Joule",
+     "Newton",
+     "Watt",
+     "Pascal"
+    ],
+    "fact": "1 newton = 1 kg·m/s²; the unit is named after Isaac Newton."
+   }
   },
   {
    "topic": "Science",
@@ -31,7 +41,17 @@
    "fact": "विटामिन C का रासायनिक नाम एस्कॉर्बिक अम्ल है; खट्टे फल इसके अच्छे स्रोत हैं।",
    "q_say": "विटामिन सी की कमी से कौन-सा रोग होता है? ए, स्कर्वी। बी, रिकेट्स। सी, बेरी-बेरी। डी, रतौंधी।",
    "answer_say": "सही जवाब है ए, स्कर्वी।",
-   "fact_say": "विटामिन सी का रासायनिक नाम एस्कॉर्बिक अम्ल है।"
+   "fact_say": "विटामिन सी का रासायनिक नाम एस्कॉर्बिक अम्ल है।",
+   "en": {
+    "q": "Deficiency of vitamin C causes which disease?",
+    "options": [
+     "Scurvy",
+     "Rickets",
+     "Beriberi",
+     "Night blindness"
+    ],
+    "fact": "The chemical name of vitamin C is ascorbic acid; citrus fruits are good sources."
+   }
   },
   {
    "topic": "Static GK",
@@ -46,7 +66,17 @@
    "fact": "टैगोर को 1913 में साहित्य का नोबेल मिला – यह पाने वाले पहले भारतीय।",
    "q_say": "गीतांजलि के रचयिता कौन हैं? ए, प्रेमचंद। बी, बंकिम चंद्र चटर्जी। सी, रवीन्द्रनाथ टैगोर। डी, सरोजिनी नायडू।",
    "answer_say": "सही जवाब है सी, रवीन्द्रनाथ टैगोर।",
-   "fact_say": "टैगोर को उन्नीस सौ तेरह में साहित्य का नोबेल पुरस्कार मिला।"
+   "fact_say": "टैगोर को उन्नीस सौ तेरह में साहित्य का नोबेल पुरस्कार मिला।",
+   "en": {
+    "q": "Who wrote 'Gitanjali'?",
+    "options": [
+     "Premchand",
+     "Bankim Chandra Chatterjee",
+     "Rabindranath Tagore",
+     "Sarojini Naidu"
+    ],
+    "fact": "Tagore won the Nobel Prize in Literature in 1913 – the first Indian to receive it."
+   }
   },
   {
    "topic": "Geography",
@@ -61,7 +91,17 @@
    "fact": "सूर्य के सबसे पास बुध है, पर घने CO2 वायुमंडल के कारण शुक्र सबसे गर्म है।",
    "q_say": "सौरमंडल का सबसे गर्म ग्रह कौन-सा है? ए, बुध। बी, मंगल। सी, बृहस्पति। डी, शुक्र।",
    "answer_say": "सही जवाब है डी, शुक्र।",
-   "fact_say": "घने कार्बन डाइऑक्साइड वायुमंडल के कारण शुक्र, बुध से भी ज़्यादा गर्म है।"
+   "fact_say": "घने कार्बन डाइऑक्साइड वायुमंडल के कारण शुक्र, बुध से भी ज़्यादा गर्म है।",
+   "en": {
+    "q": "Which is the hottest planet in the Solar System?",
+    "options": [
+     "Mercury",
+     "Mars",
+     "Jupiter",
+     "Venus"
+    ],
+    "fact": "Mercury is closest to the Sun, but Venus is the hottest because of its thick CO2 atmosphere."
+   }
   },
   {
    "topic": "History",
@@ -76,7 +116,17 @@
    "fact": "12 मार्च 1930 को साबरमती आश्रम से शुरू होकर 6 अप्रैल को दांडी पहुँचा।",
    "q_say": "दांडी मार्च किस वर्ष शुरू हुआ? ए, उन्नीस सौ बीस। बी, उन्नीस सौ तीस। सी, उन्नीस सौ बयालीस। डी, उन्नीस सौ उन्नीस।",
    "answer_say": "सही जवाब है बी, उन्नीस सौ तीस।",
-   "fact_say": "यात्रा बारह मार्च को साबरमती आश्रम से शुरू हुई।"
+   "fact_say": "यात्रा बारह मार्च को साबरमती आश्रम से शुरू हुई।",
+   "en": {
+    "q": "In which year did the Dandi March (Salt Satyagraha) begin?",
+    "options": [
+     "1920",
+     "1930",
+     "1942",
+     "1919"
+    ],
+    "fact": "It started from Sabarmati Ashram on 12 March 1930 and reached Dandi on 6 April."
+   }
   },
   {
    "topic": "Polity",
@@ -91,7 +141,17 @@
    "fact": "अनुच्छेद 64: भारत का उपराष्ट्रपति राज्यसभा का पदेन सभापति होता है।",
    "q_say": "राज्यसभा का पदेन सभापति कौन होता है? ए, उपराष्ट्रपति। बी, राष्ट्रपति। सी, प्रधानमंत्री। डी, लोकसभा अध्यक्ष।",
    "answer_say": "सही जवाब है ए, उपराष्ट्रपति।",
-   "fact_say": "यह प्रावधान अनुच्छेद चौंसठ में है।"
+   "fact_say": "यह प्रावधान अनुच्छेद चौंसठ में है।",
+   "en": {
+    "q": "Who is the ex-officio Chairman of the Rajya Sabha?",
+    "options": [
+     "Vice-President",
+     "President",
+     "Prime Minister",
+     "Lok Sabha Speaker"
+    ],
+    "fact": "Article 64: the Vice-President of India is the ex-officio Chairman of the Rajya Sabha."
+   }
   },
   {
    "topic": "Geography",
@@ -106,7 +166,17 @@
    "fact": "एक सींग वाले गैंडे के लिए प्रसिद्ध; 1985 में UNESCO विश्व धरोहर बना।",
    "q_say": "काजीरंगा राष्ट्रीय उद्यान किस राज्य में है? ए, मेघालय। बी, ओडिशा। सी, असम। डी, सिक्किम।",
    "answer_say": "सही जवाब है सी, असम।",
-   "fact_say": "काजीरंगा एक सींग वाले गैंडे के लिए प्रसिद्ध है।"
+   "fact_say": "काजीरंगा एक सींग वाले गैंडे के लिए प्रसिद्ध है।",
+   "en": {
+    "q": "In which state is Kaziranga National Park?",
+    "options": [
+     "Meghalaya",
+     "Odisha",
+     "Assam",
+     "Sikkim"
+    ],
+    "fact": "Famous for the one-horned rhinoceros; it became a UNESCO World Heritage Site in 1985."
+   }
   },
   {
    "topic": "Static GK",
@@ -121,7 +191,17 @@
    "fact": "मोहिनीअट्टम भी केरल का शास्त्रीय नृत्य है; भरतनाट्यम तमिलनाडु का।",
    "q_say": "कथकली किस राज्य का शास्त्रीय नृत्य है? ए, तमिलनाडु। बी, ओडिशा। सी, आंध्र प्रदेश। डी, केरल।",
    "answer_say": "सही जवाब है डी, केरल।",
-   "fact_say": "मोहिनीअट्टम भी केरल का ही शास्त्रीय नृत्य है।"
+   "fact_say": "मोहिनीअट्टम भी केरल का ही शास्त्रीय नृत्य है।",
+   "en": {
+    "q": "Kathakali is the classical dance of which state?",
+    "options": [
+     "Tamil Nadu",
+     "Odisha",
+     "Andhra Pradesh",
+     "Kerala"
+    ],
+    "fact": "Mohiniyattam is also from Kerala; Bharatanatyam is from Tamil Nadu."
+   }
   },
   {
    "topic": "Static GK",
@@ -136,7 +216,17 @@
    "fact": "WHO की स्थापना 7 अप्रैल 1948 को हुई; इसी दिन विश्व स्वास्थ्य दिवस मनाते हैं।",
    "q_say": "विश्व स्वास्थ्य संगठन का मुख्यालय कहाँ है? ए, जिनेवा। बी, न्यूयॉर्क। सी, पेरिस। डी, वियना।",
    "answer_say": "सही जवाब है ए, जिनेवा।",
-   "fact_say": "सात अप्रैल को विश्व स्वास्थ्य दिवस मनाया जाता है।"
+   "fact_say": "सात अप्रैल को विश्व स्वास्थ्य दिवस मनाया जाता है।",
+   "en": {
+    "q": "Where is the headquarters of the World Health Organization (WHO)?",
+    "options": [
+     "Geneva",
+     "New York",
+     "Paris",
+     "Vienna"
+    ],
+    "fact": "WHO was founded on 7 April 1948; World Health Day is marked on that date."
+   }
   },
   {
    "topic": "Economy",
@@ -151,7 +241,17 @@
    "fact": "1 अप्रैल 1935 को स्थापना; 1949 में इसका राष्ट्रीयकरण हुआ।",
    "q_say": "भारतीय रिज़र्व बैंक की स्थापना किस वर्ष हुई? ए, उन्नीस सौ सैंतालीस। बी, उन्नीस सौ पैंतीस। सी, उन्नीस सौ उनचास। डी, उन्नीस सौ इक्कीस।",
    "answer_say": "सही जवाब है बी, उन्नीस सौ पैंतीस।",
-   "fact_say": "उन्नीस सौ उनचास में आरबीआई का राष्ट्रीयकरण हुआ।"
+   "fact_say": "उन्नीस सौ उनचास में आरबीआई का राष्ट्रीयकरण हुआ।",
+   "en": {
+    "q": "In which year was the Reserve Bank of India (RBI) set up?",
+    "options": [
+     "1947",
+     "1935",
+     "1949",
+     "1921"
+    ],
+    "fact": "Set up on 1 April 1935; it was nationalised in 1949."
+   }
   },
   {
    "topic": "Polity",
@@ -166,7 +266,17 @@
    "fact": "डॉ. आंबेडकर ने अनुच्छेद 32 को संविधान का 'हृदय और आत्मा' कहा।",
    "q_say": "संवैधानिक उपचारों का अधिकार किस अनुच्छेद में है? ए, अनुच्छेद चौदह। बी, अनुच्छेद उन्नीस। सी, अनुच्छेद बत्तीस। डी, अनुच्छेद इक्कीस।",
    "answer_say": "सही जवाब है सी, अनुच्छेद बत्तीस।",
-   "fact_say": "आंबेडकर ने इसे संविधान का हृदय और आत्मा कहा था।"
+   "fact_say": "आंबेडकर ने इसे संविधान का हृदय और आत्मा कहा था।",
+   "en": {
+    "q": "Which Article contains the Right to Constitutional Remedies?",
+    "options": [
+     "Article 14",
+     "Article 19",
+     "Article 32",
+     "Article 21"
+    ],
+    "fact": "Dr. Ambedkar called Article 32 the 'heart and soul' of the Constitution."
+   }
   },
   {
    "topic": "Economy",
@@ -181,7 +291,17 @@
    "fact": "GST के लिए 101वाँ संविधान संशोधन अधिनियम, 2016 लाया गया।",
    "q_say": "भारत में जीएसटी किस तारीख से लागू हुआ? ए, एक अप्रैल दो हज़ार सोलह। बी, एक जनवरी दो हज़ार सत्रह। सी, एक अप्रैल दो हज़ार अठारह। डी, एक जुलाई दो हज़ार सत्रह।",
    "answer_say": "सही जवाब है डी, एक जुलाई दो हज़ार सत्रह।",
-   "fact_say": "इसके लिए एक सौ एकवाँ संविधान संशोधन किया गया।"
+   "fact_say": "इसके लिए एक सौ एकवाँ संविधान संशोधन किया गया।",
+   "en": {
+    "q": "From which date did GST come into force in India?",
+    "options": [
+     "1 April 2016",
+     "1 January 2017",
+     "1 April 2018",
+     "1 July 2017"
+    ],
+    "fact": "GST was brought in through the 101st Constitutional Amendment Act, 2016."
+   }
   },
   {
    "topic": "Geography",
@@ -196,7 +316,17 @@
    "fact": "काली मिट्टी नमी रोककर रखती है; इसे 'कपास मिट्टी' भी कहते हैं।",
    "q_say": "काली मिट्टी किस फसल के लिए सबसे उपयुक्त है? ए, कपास। बी, चावल। सी, चाय। डी, जूट।",
    "answer_say": "सही जवाब है ए, कपास।",
-   "fact_say": "इसी कारण इसे कपास मिट्टी भी कहते हैं।"
+   "fact_say": "इसी कारण इसे कपास मिट्टी भी कहते हैं।",
+   "en": {
+    "q": "Black (regur) soil is best suited for which crop?",
+    "options": [
+     "Cotton",
+     "Rice",
+     "Tea",
+     "Jute"
+    ],
+    "fact": "Black soil holds moisture well; it is also called 'black cotton soil'."
+   }
   },
   {
    "topic": "Science",
@@ -211,7 +341,17 @@
    "fact": "यकृत पित्त (bile) बनाता है, जो वसा के पाचन में मदद करता है।",
    "q_say": "मानव शरीर की सबसे बड़ी ग्रंथि कौन-सी है? ए, अग्न्याशय। बी, यकृत, यानी लीवर। सी, थायरॉइड। डी, पिट्यूटरी।",
    "answer_say": "सही जवाब है बी, यकृत, यानी लीवर।",
-   "fact_say": "यकृत पित्त बनाता है, जो वसा पचाने में मदद करता है।"
+   "fact_say": "यकृत पित्त बनाता है, जो वसा पचाने में मदद करता है।",
+   "en": {
+    "q": "Which is the largest gland in the human body?",
+    "options": [
+     "Pancreas",
+     "Liver",
+     "Thyroid",
+     "Pituitary"
+    ],
+    "fact": "The liver makes bile, which helps digest fats."
+   }
   },
   {
    "topic": "Polity",
@@ -226,7 +366,17 @@
    "fact": "अनुच्छेद 356 – राष्ट्रपति शासन; अनुच्छेद 360 – वित्तीय आपातकाल।",
    "q_say": "राष्ट्रीय आपातकाल किस अनुच्छेद के तहत लगाया जाता है? ए, अनुच्छेद तीन सौ छप्पन। बी, अनुच्छेद तीन सौ साठ। सी, अनुच्छेद तीन सौ बावन। डी, अनुच्छेद तीन सौ अड़सठ।",
    "answer_say": "सही जवाब है सी, अनुच्छेद तीन सौ बावन।",
-   "fact_say": "तीन सौ छप्पन राष्ट्रपति शासन और तीन सौ साठ वित्तीय आपातकाल है।"
+   "fact_say": "तीन सौ छप्पन राष्ट्रपति शासन और तीन सौ साठ वित्तीय आपातकाल है।",
+   "en": {
+    "q": "Under which Article is a National Emergency declared?",
+    "options": [
+     "Article 356",
+     "Article 360",
+     "Article 352",
+     "Article 368"
+    ],
+    "fact": "Article 356 – President's Rule; Article 360 – Financial Emergency."
+   }
   },
   {
    "topic": "History",
@@ -241,7 +391,17 @@
    "fact": "1858 में कैनिंग भारत के पहले वायसराय भी बने।",
    "q_say": "अठारह सौ सत्तावन के विद्रोह के समय भारत का गवर्नर-जनरल कौन था? ए, लॉर्ड डलहौजी। बी, लॉर्ड लिटन। सी, लॉर्ड रिपन। डी, लॉर्ड कैनिंग।",
    "answer_say": "सही जवाब है डी, लॉर्ड कैनिंग।",
-   "fact_say": "अठारह सौ अट्ठावन में कैनिंग भारत के पहले वायसराय भी बने।"
+   "fact_say": "अठारह सौ अट्ठावन में कैनिंग भारत के पहले वायसराय भी बने।",
+   "en": {
+    "q": "Who was the Governor-General of India during the Revolt of 1857?",
+    "options": [
+     "Lord Dalhousie",
+     "Lord Lytton",
+     "Lord Ripon",
+     "Lord Canning"
+    ],
+    "fact": "In 1858 Canning also became India's first Viceroy."
+   }
   },
   {
    "topic": "Static GK",
@@ -256,7 +416,17 @@
    "fact": "गंगा नदी डॉल्फ़िन को 2009 में राष्ट्रीय जलीय जीव घोषित किया गया।",
    "q_say": "भारत का राष्ट्रीय जलीय जीव कौन-सा है? ए, गंगा डॉल्फ़िन। बी, घड़ियाल। सी, ब्लू व्हेल। डी, हरा समुद्री कछुआ।",
    "answer_say": "सही जवाब है ए, गंगा डॉल्फ़िन।",
-   "fact_say": "इसे दो हज़ार नौ में राष्ट्रीय जलीय जीव घोषित किया गया।"
+   "fact_say": "इसे दो हज़ार नौ में राष्ट्रीय जलीय जीव घोषित किया गया।",
+   "en": {
+    "q": "What is India's National Aquatic Animal?",
+    "options": [
+     "Ganges river dolphin",
+     "Gharial",
+     "Blue whale",
+     "Green sea turtle"
+    ],
+    "fact": "The Ganges river dolphin was declared the National Aquatic Animal in 2009."
+   }
   },
   {
    "topic": "Polity",
@@ -271,7 +441,17 @@
    "fact": "मूल संविधान में 8 अनुसूचियाँ थीं; अब 12 हैं।",
    "q_say": "भारतीय संविधान में कुल कितनी अनुसूचियाँ हैं? ए, आठ। बी, बारह। सी, दस। डी, चौदह।",
    "answer_say": "सही जवाब है बी, बारह।",
-   "fact_say": "मूल संविधान में आठ अनुसूचियाँ थीं।"
+   "fact_say": "मूल संविधान में आठ अनुसूचियाँ थीं।",
+   "en": {
+    "q": "How many Schedules does the Indian Constitution have?",
+    "options": [
+     "8",
+     "12",
+     "10",
+     "14"
+    ],
+    "fact": "The original Constitution had 8 Schedules; now there are 12."
+   }
   },
   {
    "topic": "Economy",
@@ -286,7 +466,17 @@
    "fact": "19 जुलाई 1969 को 14 बैंक; 1980 में 6 और बैंकों का राष्ट्रीयकरण हुआ।",
    "q_say": "उन्नीस सौ उनहत्तर में कितने बड़े बैंकों का राष्ट्रीयकरण हुआ? ए, छह बैंक। बी, दस बैंक। सी, चौदह बैंक। डी, बीस बैंक।",
    "answer_say": "सही जवाब है सी, चौदह बैंक।",
-   "fact_say": "उन्नीस सौ अस्सी में छह और बैंकों का राष्ट्रीयकरण हुआ।"
+   "fact_say": "उन्नीस सौ अस्सी में छह और बैंकों का राष्ट्रीयकरण हुआ।",
+   "en": {
+    "q": "How many major banks were nationalised in 1969?",
+    "options": [
+     "6 banks",
+     "10 banks",
+     "14 banks",
+     "20 banks"
+    ],
+    "fact": "14 banks on 19 July 1969; 6 more were nationalised in 1980."
+   }
   },
   {
    "topic": "History",
@@ -301,7 +491,17 @@
    "fact": "मोहनजोदड़ो की खोज 1922 में आर. डी. बनर्जी ने की।",
    "q_say": "हड़प्पा स्थल की खुदाई सबसे पहले किसने की? ए, आर डी बनर्जी। बी, जॉन मार्शल। सी, मॉर्टिमर व्हीलर। डी, दयाराम साहनी।",
    "answer_say": "सही जवाब है डी, दयाराम साहनी।",
-   "fact_say": "मोहनजोदड़ो की खोज आर डी बनर्जी ने की थी।"
+   "fact_say": "मोहनजोदड़ो की खोज आर डी बनर्जी ने की थी।",
+   "en": {
+    "q": "Who first excavated the Harappa site (1921)?",
+    "options": [
+     "R.D. Banerji",
+     "John Marshall",
+     "Mortimer Wheeler",
+     "Daya Ram Sahni"
+    ],
+    "fact": "Mohenjo-daro was discovered by R.D. Banerji in 1922."
+   }
   }
  ]
 }

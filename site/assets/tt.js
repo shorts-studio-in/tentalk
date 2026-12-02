@@ -9,13 +9,27 @@
   };
   const ev = (name) => { try { window.goatcounter && goatcounter.count && goatcounter.count({ path: name, event: true }); } catch (e) {} };
   const $ = (id) => document.getElementById(id);
+  const EN = document.documentElement.lang === "en";
+  const T = EN ? {
+    played: (n) => "You have solved " + n + " quizzes so far.", right: "✓ Correct!", skipped: "— Skipped. Correct answer: ", wrong: "✗ Correct answer: ",
+    m100: "Excellent! Every answer right. You're fully prepared.", m70: "Very good! Read the facts for the ones you missed once more.", m40: "A good start! Note down the facts you missed; it gets better every day.", m0: "No problem. Daily practice raises your score. Read the facts again.",
+    mock: (t, total) => "Correct " + t.ok + " · Wrong " + t.bad + " · Skipped " + t.skip + ". SSC pattern (−0.5 per wrong answer): " + (t.ok - t.bad / 2) + "/" + total + ". ",
+    share: (mock, daily, s) => (mock ? "I scored " + s + " in the TenTalk mock test 🎯" : daily ? "I got " + s + " in today's 10 GK questions 🎯" : "I got " + s + " in TenTalk GK practice 🎯") + "\nCan you beat me?\n",
+    timeUp: "Time's up", submitted: "Submitted", correct: "correct", left: (n) => n + " questions left – submit anyway?",
+  } : {
+    played: (n) => "आप अब तक " + n + " क्विज़ हल कर चुके हैं।", right: "✓ सही जवाब!", skipped: "— छोड़ा गया। सही जवाब: ", wrong: "✗ सही जवाब: ",
+    m100: "शानदार! सारे सवाल सही। आप पूरी तरह तैयार हैं।", m70: "बहुत बढ़िया! जो गलत हुए, उनके तथ्य एक बार फिर पढ़ लीजिए।", m40: "अच्छी शुरुआत! गलत सवालों के तथ्य नोट कर लीजिए, अगली बार और बेहतर होगा।", m0: "कोई बात नहीं, हर दिन की प्रैक्टिस से स्कोर बढ़ता है। तथ्य दोबारा पढ़िए।",
+    mock: (t, total) => "सही " + t.ok + " · गलत " + t.bad + " · छोड़े " + t.skip + ". SSC पैटर्न (गलत पर −0.5) में अंक: " + (t.ok - t.bad / 2) + "/" + total + ". ",
+    share: (mock, daily, s) => (mock ? "TenTalk मॉक टेस्ट में मेरे " : daily ? "आज के 10 GK सवालों में मेरे " : "TenTalk GK प्रैक्टिस में मेरे ") + s + " सही आए 🎯\nतुम कितने कर पाओगे?\n",
+    timeUp: "समय समाप्त", submitted: "जमा हो गया", correct: "सही", left: (n) => n + " सवाल बाकी हैं – फिर भी जमा करें?",
+  };
 
   // previous scores on archive / home lists
   const done = store.get("tt_done", {}), mdone = store.get("tt_mock_done", {});
   document.querySelectorAll("[data-score-for]").forEach((el) => { const s = done[el.dataset.scoreFor]; if (s != null) el.textContent = s + "/10"; });
   document.querySelectorAll("[data-mock-for]").forEach((el) => { const s = mdone[el.dataset.mockFor]; if (s) el.textContent = s; });
   const played = $("played");
-  if (played) { const n = Object.keys(done).length; if (n) { played.textContent = "आप अब तक " + n + " क्विज़ हल कर चुके हैं।"; played.hidden = false; } }
+  if (played) { const n = Object.keys(done).length; if (n) { played.textContent = T.played(n); played.hidden = false; } }
   if (!sheet) return;
 
   const mock = sheet.dataset.mode === "mock", daily = sheet.dataset.daily === "1";
@@ -32,7 +46,7 @@
     opts.forEach((o, j) => { o.setAttribute("aria-disabled", "true"); o.classList.toggle("pick", j === pick); if (j === a) o.classList.add("right"); if (j === pick && !right) o.classList.add("wrong"); });
     const v = q.querySelector(".verdict"); v.hidden = false; v.className = "verdict " + (right ? "ok" : "bad");
     const ans = "ABCD"[a] + ") " + opts[a].querySelector(".ot").textContent;
-    v.textContent = right ? "✓ सही जवाब!" : (skip ? "— छोड़ा गया। सही जवाब: " : "✗ सही जवाब: ") + (right ? "" : ans);
+    v.textContent = right ? T.right : (skip ? T.skipped : T.wrong) + ans;
     q.querySelector(".fact").hidden = false;
     const row = document.querySelector('.grid li[data-i="' + i + '"]');
     if (row) {
@@ -58,11 +72,11 @@
     slip.hidden = false;
     $("slip-score").textContent = t.ok + "/" + total;
     const pct = t.ok / total;
-    let msg = pct === 1 ? "शानदार! सारे सवाल सही। आप पूरी तरह तैयार हैं।" : pct >= 0.7 ? "बहुत बढ़िया! जो गलत हुए, उनके तथ्य एक बार फिर पढ़ लीजिए।" : pct >= 0.4 ? "अच्छी शुरुआत! गलत सवालों के तथ्य नोट कर लीजिए, अगली बार और बेहतर होगा।" : "कोई बात नहीं, हर दिन की प्रैक्टिस से स्कोर बढ़ता है। तथ्य दोबारा पढ़िए।";
-    if (mock) msg = "सही " + t.ok + " · गलत " + t.bad + " · छोड़े " + t.skip + ". SSC पैटर्न (गलत पर −0.5) में अंक: " + (t.ok - t.bad / 2) + "/" + total + ". " + msg;
+    let msg = pct === 1 ? T.m100 : pct >= 0.7 ? T.m70 : pct >= 0.4 ? T.m40 : T.m0;
+    if (mock) msg = T.mock(t, total) + msg;
     $("slip-msg").textContent = msg;
     const url = location.origin + location.pathname;
-    const txt = (mock ? "TenTalk मॉक टेस्ट में मेरे " : daily ? "आज के 10 GK सवालों में मेरे " : "TenTalk GK प्रैक्टिस में मेरे ") + t.ok + "/" + total + " सही आए 🎯\nतुम कितने कर पाओगे?\n" + url;
+    const txt = T.share(mock, daily, t.ok + "/" + total) + url;
     $("share-wa").href = "https://wa.me/?text=" + encodeURIComponent(txt);
     if (daily) { const d = store.get("tt_done", {}); if (d[sheet.dataset.quiz] == null) { d[sheet.dataset.quiz] = t.ok; store.set("tt_done", d); } }
     if (mock) { const d = store.get("tt_mock_done", {}); if (!d[sheet.dataset.quiz]) { d[sheet.dataset.quiz] = t.ok + "/" + total; store.set("tt_mock_done", d); } }
@@ -82,16 +96,16 @@
     if (st.sub && !restoring) return;
     st.sub = true; if (!restoring) store.set(key, st);
     clearInterval(timer); timer = null;
-    if (clock) clock.textContent = timeUp ? "समय समाप्त" : "जमा हो गया";
+    if (clock) clock.textContent = timeUp ? T.timeUp : T.submitted;
     document.querySelectorAll(".clockrow small").forEach((x) => (x.hidden = true));
-    document.querySelectorAll(".omr .score small").forEach((x) => (x.textContent = "सही"));
+    document.querySelectorAll(".omr .score small").forEach((x) => (x.textContent = T.correct));
     submitBtns.forEach((b) => (b.hidden = true));
     qs.forEach((q, i) => reveal(q, saved[i] == null ? null : saved[i], true));
     update(restoring);
   }
   submitBtns.forEach((b) => b.addEventListener("click", () => {
     const left = total - tally().ans;
-    if (left && !b.dataset.sure) { b.dataset.sure = "1"; b.textContent = left + " सवाल बाकी हैं – फिर भी जमा करें?"; return; }
+    if (left && !b.dataset.sure) { b.dataset.sure = "1"; b.textContent = T.left(left); return; }
     submit(false);
   }));
 
