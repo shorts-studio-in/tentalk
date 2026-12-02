@@ -101,7 +101,8 @@
     if (mock) msg = T.mock(t, total) + msg;
     $("slip-msg").textContent = msg;
     const url = location.origin + location.pathname;
-    const txt = T.share(mock, daily, t.ok + "/" + total) + url;
+    const tease = (EN ? "Question 1: " : "पहला सवाल: ") + qs[0].querySelector(".qt").textContent + "\n";
+    const txt = T.share(mock, daily, t.ok + "/" + total) + tease + url + "?ref=wa";
     $("share-wa").href = "https://wa.me/?text=" + encodeURIComponent(txt);
     if (daily) {
       const d = store.get("tt_done", {}); if (d[sheet.dataset.quiz] == null) { d[sheet.dataset.quiz] = t.ok; store.set("tt_done", d); }
