@@ -191,3 +191,17 @@ a.tag:hover { color: var(--print); }
 .nav .lang, .foot .lang { border: 1.5px solid var(--print); color: var(--print); border-radius: 6px; padding: 0 10px; font-weight: 600; text-decoration: none; }
 .streak { margin: 10px 0 0; font-weight: 600; color: var(--print); font-size: 18px; }
 .slip .install { margin-top: 10px; }
+
+/* reader options: theme switch and bigger text */
+.tools { display: inline-flex; gap: 6px; }
+.tool { all: unset; cursor: pointer; min-width: 34px; height: 30px; padding: 0 6px; box-sizing: border-box; display: inline-grid; place-items: center; border: 1.5px solid var(--line); border-radius: 6px; font: 600 15px/1 "Mukta", sans-serif; color: var(--ink); }
+.tool:hover { border-color: var(--print); }
+.tool:focus-visible { outline: 3px solid var(--pen); outline-offset: 2px; }
+:root[data-fs="l"] body { font-size: 19px; }
+:root[data-fs="l"] .qt { font-size: 23px; }
+:root[data-fs="l"] .opt { font-size: 20px; }
+:root[data-fs="l"] .fact, :root[data-fs="l"] .verdict { font-size: 18.5px; }
+:root[data-fs="l"] .head p { font-size: 19px; }
+/* dark mode: pink buttons get dark text for contrast */
+:root[data-theme="dark"] .btn:not(.alt):not(.wa):not(.yt .btn), :root[data-theme="dark"] .brand i { color: #17131c; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .btn:not(.alt):not(.wa):not(.yt .btn), :root:not([data-theme="light"]) .brand i { color: #17131c; } }

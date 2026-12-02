@@ -23,7 +23,7 @@ HAS_PYQ = False
 S = {
  "hi": dict(
   tagline="TenTalk – रोज़ 10 सवाल, पक्की तैयारी", today="आज का क्विज़", mock="मॉक टेस्ट", archive="पिछले क्विज़", subjects="विषय", pyq="पिछले वर्ष के प्रश्न", about="हमारे बारे में", privacy="प्राइवेसी",
-  switch="English", remember="याद रखें:", key="उत्तर कुंजी (Answer key)", key_mock="उत्तर कुंजी (टेस्ट के बाद देखें)", your_score="आपका स्कोर",
+  switch="English", fs_lbl="अक्षर बड़े/छोटे करें", theme_lbl="डार्क/लाइट मोड", remember="याद रखें:", key="उत्तर कुंजी (Answer key)", key_mock="उत्तर कुंजी (टेस्ट के बाद देखें)", your_score="आपका स्कोर",
   wa="WhatsApp पर दोस्तों को चुनौती दें", again="दोबारा हल करें", come_back="नए 10 सवाल रोज़ सुबह 7 बजे। कल फिर आइए!", prev_day="पिछले दिन का क्विज़",
   sheet="उत्तर पत्रक", date_lbl="तारीख", correct="सही", done_lbl="हल किए", time_left="बचा समय", submit="टेस्ट जमा करें", pages="पेज",
   yt_t="हर सुबह एक GK सवाल, YouTube पर", yt_p="Daily Exam GK चैनल पर रोज़ का सवाल और हर रविवार 20 सवालों का मॉक टेस्ट।", yt_b="Subscribe करें",
@@ -62,7 +62,7 @@ S = {
 <p>अंतिम अपडेट: दिसंबर 2026</p>"""),
  "en": dict(
   tagline="TenTalk – 10 questions a day, real preparation", today="Today's quiz", mock="Mock tests", archive="Past quizzes", subjects="Subjects", pyq="Previous-year questions", about="About", privacy="Privacy",
-  switch="हिंदी", remember="Remember:", key="Answer key", key_mock="Answer key (check after the test)", your_score="Your score",
+  switch="हिंदी", fs_lbl="Bigger/smaller text", theme_lbl="Dark/light mode", remember="Remember:", key="Answer key", key_mock="Answer key (check after the test)", your_score="Your score",
   wa="Challenge friends on WhatsApp", again="Try again", come_back="10 new questions every morning at 7. See you tomorrow!", prev_day="Previous day's quiz",
   sheet="Answer sheet", date_lbl="Date", correct="correct", done_lbl="answered", time_left="time left", submit="Submit test", pages="Pages",
   yt_t="One GK question every morning on YouTube", yt_p="The Daily Exam GK channel (Hindi) posts a daily question and a 20-question mock test every Sunday.", yt_b="Subscribe",
@@ -118,8 +118,9 @@ def page(L, path, title, desc, body, canon=None, cur="", alt=True):
 <meta name="theme-color" content="#c2185b"><link rel="manifest" href="/manifest{'' if L == 'hi' else '-en'}.webmanifest"><link rel="icon" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600&family=Teko:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/tt.css?v={VER}"></head><body>
-<header class="top"><div class="wrap"><a class="brand" href="{P(L, '/')}"><i>10</i><span>Ten<b>Talk</b></span></a><nav class="nav">{navh}{sw}</nav></div></header>
+<link rel="stylesheet" href="/assets/tt.css?v={VER}">
+<script>try{{var r=document.documentElement,t=localStorage.getItem("tt_theme"),f=localStorage.getItem("tt_fs");if(t)r.dataset.theme=t;if(f)r.dataset.fs=f}}catch(e){{}}</script></head><body>
+<header class="top"><div class="wrap"><a class="brand" href="{P(L, '/')}"><i>10</i><span>Ten<b>Talk</b></span></a><nav class="nav">{navh}{sw}<span class="tools"><button class="tool" type="button" id="fs-btn" aria-label="{t["fs_lbl"]}" title="{t["fs_lbl"]}">A+</button><button class="tool" type="button" id="theme-btn" aria-label="{t["theme_lbl"]}" title="{t["theme_lbl"]}">🌙</button></span></nav></div></header>
 <main>{body}</main>
 <footer class="foot"><div class="wrap"><span>{t["tagline"]}</span><a href="{P(L, '/about/')}">{t["about"]}</a><a href="{P(L, '/privacy/')}">{t["privacy"]}</a><a href="{YT}" rel="noopener">YouTube: Daily Exam GK</a>{sw}<span>© 2026 TenTalk</span></div></footer>
 <script data-goatcounter="https://tentalk.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>

@@ -28,6 +28,14 @@
     streakTop: (n) => "🔥 लगातार " + n + " दिन", install: "📲 TenTalk को होम स्क्रीन पर जोड़ें",
   };
 
+  // theme and text size (saved on this phone; applied early by a tiny script in <head>)
+  const root = document.documentElement, themeBtn = $("theme-btn"), fsBtn = $("fs-btn");
+  const isDark = () => root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  const paint = () => { if (themeBtn) themeBtn.textContent = isDark() ? "☀️" : "🌙"; if (fsBtn) fsBtn.textContent = root.dataset.fs === "l" ? "A−" : "A+"; };
+  if (themeBtn) themeBtn.addEventListener("click", () => { root.dataset.theme = isDark() ? "light" : "dark"; try { localStorage.setItem("tt_theme", root.dataset.theme); } catch (e) {} ev("theme-" + root.dataset.theme); paint(); });
+  if (fsBtn) fsBtn.addEventListener("click", () => { if (root.dataset.fs === "l") delete root.dataset.fs; else root.dataset.fs = "l"; try { root.dataset.fs ? localStorage.setItem("tt_fs", "l") : localStorage.removeItem("tt_fs"); } catch (e) {} ev("fs-" + (root.dataset.fs || "n")); paint(); });
+  paint();
+
   // daily streak: local calendar days on which a daily quiz was finished
   const dayKey = (d) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
   function streak() {
