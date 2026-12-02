@@ -115,7 +115,7 @@ def page(L, path, title, desc, body, canon=None, cur="", alt=True):
     doc = f"""<!doctype html><html lang="{L}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{E(title)}</title><meta name="description" content="{E(desc)}"><link rel="canonical" href="{BASE}{canon}">{alts}
 <meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{BASE}{canon}"><meta property="og:type" content="website"><meta property="og:image" content="{BASE}/og{'' if L == 'hi' else '-en'}.png"><meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#c2185b"><link rel="icon" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#c2185b"><link rel="manifest" href="/manifest{'' if L == 'hi' else '-en'}.webmanifest"><link rel="icon" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600&family=Teko:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/tt.css?v={VER}"></head><body>
@@ -150,7 +150,7 @@ def slip(L, daily, nav_links):
     t = S[L]
     return f"""<div class="slip" id="slip" hidden><h2>{t["your_score"]}</h2><div class="big" id="slip-score">0/10</div><p id="slip-msg"></p>
 <div class="btns"><a class="btn wa" id="share-wa" href="#" rel="noopener">{t["wa"]}</a>{nav_links}<button class="btn alt" id="again" type="button">{t["again"]}</button></div>
-{f'<p style="margin:12px 0 0">{t["come_back"]}</p>' if daily else ''}</div>"""
+{f'<p class="streak" id="streak" hidden></p><p style="margin:8px 0 0">{t["come_back"]}</p><button class="btn alt install" type="button" hidden></button>' if daily else ''}</div>"""
 
 def omr(L, d, qs, mock=False):
     t = S[L]; dd = f"{d.day:02d}{d.month:02d}{d.year}"
@@ -207,7 +207,7 @@ def build():
     if os.path.isdir(OUT): shutil.rmtree(OUT)
     os.makedirs(OUT)
     shutil.copytree(os.path.join(ROOT, "assets"), os.path.join(OUT, "assets"))
-    for f in ("favicon.png", "apple-touch-icon.png", "og.png", "og-en.png"):
+    for f in ("favicon.png", "apple-touch-icon.png", "og.png", "og-en.png", "icon-192.png", "icon-512.png"):
         if os.path.exists(os.path.join(ROOT, "img", f)): shutil.copy(os.path.join(ROOT, "img", f), OUT)
     urls = []
     last = days[-1][0]
@@ -291,6 +291,10 @@ def build():
 
     sm = "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{d}</lastmod></url>" for u, d in urls)
     open(os.path.join(OUT, "sitemap.xml"), "w").write(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>')
+    for L, nm, st in (("hi", "TenTalk – रोज़ 10 GK सवाल", "/?src=app"), ("en", "TenTalk – 10 GK questions a day", "/en/?src=app")):
+        json.dump({"name": nm, "short_name": "TenTalk", "lang": L, "start_url": st, "scope": "/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#c2185b",
+                   "icons": [{"src": "/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]},
+                  open(os.path.join(OUT, f"manifest{'' if L == 'hi' else '-en'}.webmanifest"), "w", encoding="utf8"), ensure_ascii=False)
     open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
     open(os.path.join(OUT, "_redirects"), "w").write("/app/*  /  302\n/app  /  302\n/play  /  302\n")
     open(os.path.join(OUT, "_headers"), "w").write("/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n")

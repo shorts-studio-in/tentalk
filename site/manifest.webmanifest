@@ -1,0 +1,1 @@
+{"name": "TenTalk – रोज़ 10 GK सवाल", "short_name": "TenTalk", "lang": "hi", "start_url": "/?src=app", "scope": "/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#c2185b", "icons": [{"src": "/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]}

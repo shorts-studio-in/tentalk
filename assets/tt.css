@@ -189,3 +189,5 @@ a.tag:hover { color: var(--print); }
   .hall.mock .omr .bar { display: block; flex: 1; margin: 0; }
 }
 .nav .lang, .foot .lang { border: 1.5px solid var(--print); color: var(--print); border-radius: 6px; padding: 0 10px; font-weight: 600; text-decoration: none; }
+.streak { margin: 10px 0 0; font-weight: 600; color: var(--print); font-size: 18px; }
+.slip .install { margin-top: 10px; }

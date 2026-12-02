@@ -16,20 +16,37 @@
     mock: (t, total) => "Correct " + t.ok + " · Wrong " + t.bad + " · Skipped " + t.skip + ". SSC pattern (−0.5 per wrong answer): " + (t.ok - t.bad / 2) + "/" + total + ". ",
     share: (mock, daily, s) => (mock ? "I scored " + s + " in the TenTalk mock test 🎯" : daily ? "I got " + s + " in today's 10 GK questions 🎯" : "I got " + s + " in TenTalk GK practice 🎯") + "\nCan you beat me?\n",
     timeUp: "Time's up", submitted: "Submitted", correct: "correct", left: (n) => n + " questions left – submit anyway?",
+    streak: (n) => n > 1 ? "🔥 " + n + "-day streak! Come back tomorrow at 7 am to keep it going." : "🔥 Day 1 of your streak. Come back tomorrow at 7 am for day 2!",
+    streakTop: (n) => "🔥 " + n + "-day streak", install: "📲 Add TenTalk to your home screen",
   } : {
     played: (n) => "आप अब तक " + n + " क्विज़ हल कर चुके हैं।", right: "✓ सही जवाब!", skipped: "— छोड़ा गया। सही जवाब: ", wrong: "✗ सही जवाब: ",
     m100: "शानदार! सारे सवाल सही। आप पूरी तरह तैयार हैं।", m70: "बहुत बढ़िया! जो गलत हुए, उनके तथ्य एक बार फिर पढ़ लीजिए।", m40: "अच्छी शुरुआत! गलत सवालों के तथ्य नोट कर लीजिए, अगली बार और बेहतर होगा।", m0: "कोई बात नहीं, हर दिन की प्रैक्टिस से स्कोर बढ़ता है। तथ्य दोबारा पढ़िए।",
     mock: (t, total) => "सही " + t.ok + " · गलत " + t.bad + " · छोड़े " + t.skip + ". SSC पैटर्न (गलत पर −0.5) में अंक: " + (t.ok - t.bad / 2) + "/" + total + ". ",
     share: (mock, daily, s) => (mock ? "TenTalk मॉक टेस्ट में मेरे " : daily ? "आज के 10 GK सवालों में मेरे " : "TenTalk GK प्रैक्टिस में मेरे ") + s + " सही आए 🎯\nतुम कितने कर पाओगे?\n",
     timeUp: "समय समाप्त", submitted: "जमा हो गया", correct: "सही", left: (n) => n + " सवाल बाकी हैं – फिर भी जमा करें?",
+    streak: (n) => n > 1 ? "🔥 लगातार " + n + " दिन! स्ट्रीक न टूटे, कल सुबह 7 बजे फिर आइए।" : "🔥 आपकी स्ट्रीक का पहला दिन! कल सुबह 7 बजे आकर दूसरा दिन जोड़िए।",
+    streakTop: (n) => "🔥 लगातार " + n + " दिन", install: "📲 TenTalk को होम स्क्रीन पर जोड़ें",
   };
+
+  // daily streak: local calendar days on which a daily quiz was finished
+  const dayKey = (d) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  function streak() {
+    const days = new Set(store.get("tt_days", [])); let n = 0; const d = new Date();
+    if (!days.has(dayKey(d))) d.setDate(d.getDate() - 1);
+    while (days.has(dayKey(d))) { n++; d.setDate(d.getDate() - 1); }
+    return n;
+  }
+  // "add to home screen" where the browser offers it
+  let installEv = null;
+  addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); installEv = e; document.querySelectorAll(".install").forEach((b) => (b.hidden = false)); });
+  document.addEventListener("click", (e) => { const b = e.target.closest(".install"); if (!b || !installEv) return; installEv.prompt(); ev("install-prompt"); installEv = null; document.querySelectorAll(".install").forEach((x) => (x.hidden = true)); });
 
   // previous scores on archive / home lists
   const done = store.get("tt_done", {}), mdone = store.get("tt_mock_done", {});
   document.querySelectorAll("[data-score-for]").forEach((el) => { const s = done[el.dataset.scoreFor]; if (s != null) el.textContent = s + "/10"; });
   document.querySelectorAll("[data-mock-for]").forEach((el) => { const s = mdone[el.dataset.mockFor]; if (s) el.textContent = s; });
   const played = $("played");
-  if (played) { const n = Object.keys(done).length; if (n) { played.textContent = T.played(n); played.hidden = false; } }
+  if (played) { const n = Object.keys(done).length, st0 = streak(); if (n) { played.textContent = (st0 ? T.streakTop(st0) + " · " : "") + T.played(n); played.hidden = false; } }
   if (!sheet) return;
 
   const mock = sheet.dataset.mode === "mock", daily = sheet.dataset.daily === "1";
@@ -78,7 +95,12 @@
     const url = location.origin + location.pathname;
     const txt = T.share(mock, daily, t.ok + "/" + total) + url;
     $("share-wa").href = "https://wa.me/?text=" + encodeURIComponent(txt);
-    if (daily) { const d = store.get("tt_done", {}); if (d[sheet.dataset.quiz] == null) { d[sheet.dataset.quiz] = t.ok; store.set("tt_done", d); } }
+    if (daily) {
+      const d = store.get("tt_done", {}); if (d[sheet.dataset.quiz] == null) { d[sheet.dataset.quiz] = t.ok; store.set("tt_done", d); }
+      const ds = store.get("tt_days", []), k = dayKey(new Date()); if (!ds.includes(k)) { ds.push(k); store.set("tt_days", ds.slice(-400)); }
+      const se = $("streak"); if (se) { se.textContent = T.streak(streak()); se.hidden = false; }
+      document.querySelectorAll(".install").forEach((b) => { b.textContent = T.install; if (installEv) b.hidden = false; });
+    }
     if (mock) { const d = store.get("tt_mock_done", {}); if (!d[sheet.dataset.quiz]) { d[sheet.dataset.quiz] = t.ok + "/" + total; store.set("tt_mock_done", d); } }
     if (!restoring) { ev((mock ? "mock-done-" : "quiz-done-") + t.ok); setTimeout(() => slip.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "center" }), 250); }
   }
