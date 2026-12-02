@@ -19,6 +19,9 @@ WD = {"hi": ["सोमवार", "मंगलवार", "बुधवार"
 PER = 50  # questions per subject page
 E = html.escape
 HAS_PYQ = False
+# Google AdSense: put the publisher id ("ca-pub-…") in ads.json → {"client": "ca-pub-…"}. Empty = no ad code.
+try: ADS = json.load(open(os.path.join(ROOT, "ads.json"))).get("client", "").strip()
+except FileNotFoundError: ADS = ""
 
 S = {
  "hi": dict(
@@ -119,6 +122,7 @@ def page(L, path, title, desc, body, canon=None, cur="", alt=True):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600&family=Teko:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/tt.css?v={VER}">
+{f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADS}" crossorigin="anonymous"></script>' if ADS else ''}
 <script>try{{var r=document.documentElement,t=localStorage.getItem("tt_theme"),f=localStorage.getItem("tt_fs");if(t)r.dataset.theme=t;if(f)r.dataset.fs=f}}catch(e){{}}</script></head><body>
 <header class="top"><div class="wrap"><a class="brand" href="{P(L, '/')}"><i>10</i><span>Ten<b>Talk</b></span></a><nav class="nav">{navh}{sw}<span class="tools"><button class="tool" type="button" id="fs-btn" aria-label="{t["fs_lbl"]}" title="{t["fs_lbl"]}">A+</button><button class="tool" type="button" id="theme-btn" aria-label="{t["theme_lbl"]}" title="{t["theme_lbl"]}">🌙</button></span></nav></div></header>
 <main>{body}</main>
@@ -296,6 +300,7 @@ def build():
         json.dump({"name": nm, "short_name": "TenTalk", "lang": L, "start_url": st, "scope": "/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#c2185b",
                    "icons": [{"src": "/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]},
                   open(os.path.join(OUT, f"manifest{'' if L == 'hi' else '-en'}.webmanifest"), "w", encoding="utf8"), ensure_ascii=False)
+    if ADS: open(os.path.join(OUT, "ads.txt"), "w").write(f"google.com, {ADS.replace('ca-', '')}, DIRECT, f08c47fec0942fa0\n")
     open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
     open(os.path.join(OUT, "_redirects"), "w").write("/app/*  /  302\n/app  /  302\n/play  /  302\n")
     open(os.path.join(OUT, "_headers"), "w").write("/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n")
