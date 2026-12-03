@@ -1,0 +1,22 @@
+{"date": "2026-12-04", "questions": [
+ {"subject": "static", "q": "'आनंदमठ' उपन्यास किसने लिखा?", "options": ["रवीन्द्रनाथ टैगोर", "प्रेमचंद", "बंकिम चंद्र चटर्जी", "शरतचंद्र चट्टोपाध्याय"], "answer": 2, "fact": "राष्ट्रगीत 'वंदे मातरम्' इसी उपन्यास (1882) में शामिल है।",
+  "en": {"q": "Who wrote the novel 'Anandamath'?", "options": ["Rabindranath Tagore", "Premchand", "Bankim Chandra Chatterjee", "Sarat Chandra Chattopadhyay"], "fact": "The national song 'Vande Mataram' is part of this novel (1882)."}},
+ {"subject": "polity", "q": "संविधान का अनुच्छेद 17 किससे संबंधित है?", "options": ["अस्पृश्यता का अंत", "उपाधियों का अंत", "शिक्षा का अधिकार", "धार्मिक स्वतंत्रता"], "answer": 0, "fact": "अनुच्छेद 18 उपाधियों के अंत से संबंधित है।",
+  "en": {"q": "Article 17 of the Constitution deals with what?", "options": ["Abolition of untouchability", "Abolition of titles", "Right to education", "Freedom of religion"], "fact": "Article 18 deals with the abolition of titles."}},
+ {"subject": "history", "q": "भारतीय राष्ट्रीय कांग्रेस के पहले अध्यक्ष कौन थे?", "options": ["दादाभाई नौरोजी", "व्योमेश चंद्र बनर्जी", "ए. ओ. ह्यूम", "सुरेंद्रनाथ बनर्जी"], "answer": 1, "fact": "पहला अधिवेशन 1885 में बंबई में हुआ था।",
+  "en": {"q": "Who was the first president of the Indian National Congress?", "options": ["Dadabhai Naoroji", "W. C. Bonnerjee", "A. O. Hume", "Surendranath Banerjee"], "fact": "The first session was held in Bombay in 1885."}},
+ {"subject": "geography", "q": "दुधवा राष्ट्रीय उद्यान किस राज्य में है?", "options": ["उत्तर प्रदेश", "मध्य प्रदेश", "उत्तराखंड", "बिहार"], "answer": 0, "fact": "यह उत्तर प्रदेश के लखीमपुर खीरी ज़िले में, नेपाल सीमा के पास है।",
+  "en": {"q": "In which state is Dudhwa National Park?", "options": ["Uttar Pradesh", "Madhya Pradesh", "Uttarakhand", "Bihar"], "fact": "It lies in Lakhimpur Kheri district of Uttar Pradesh, near the Nepal border."}},
+ {"subject": "science", "q": "आवर्धक लेंस (मैग्निफ़ाइंग ग्लास) में कौन-सा लेंस होता है?", "options": ["अवतल लेंस", "बेलनाकार लेंस", "समतल काँच", "उत्तल लेंस"], "answer": 3, "fact": "उत्तल लेंस को अभिसारी लेंस भी कहते हैं।",
+  "en": {"q": "Which lens is used in a magnifying glass?", "options": ["Concave lens", "Cylindrical lens", "Plane glass", "Convex lens"], "fact": "A convex lens is also called a converging lens."}},
+ {"subject": "polity", "q": "राज्य के नीति निदेशक तत्व संविधान के किस भाग में हैं?", "options": ["भाग III", "भाग IV", "भाग IV-A", "भाग V"], "answer": 1, "fact": "ये अनुच्छेद 36 से 51 तक हैं।",
+  "en": {"q": "Which Part of the Constitution contains the Directive Principles of State Policy?", "options": ["Part III", "Part IV", "Part IV-A", "Part V"], "fact": "They are covered in Articles 36 to 51."}},
+ {"subject": "economy", "q": "नाबार्ड (NABARD) की स्थापना किस वर्ष हुई?", "options": ["1969", "1975", "1982", "1991"], "answer": 2, "fact": "नाबार्ड 12 जुलाई 1982 को स्थापित हुआ; मुख्यालय मुंबई में है।",
+  "en": {"q": "In which year was NABARD established?", "options": ["1969", "1975", "1982", "1991"], "fact": "NABARD was set up on 12 July 1982; its headquarters is in Mumbai."}},
+ {"subject": "history", "q": "कुतुब परिसर का 'अलाई दरवाज़ा' किसने बनवाया?", "options": ["कुतुबुद्दीन ऐबक", "इल्तुतमिश", "फ़िरोज़ शाह तुगलक", "अलाउद्दीन खिलजी"], "answer": 3, "fact": "अलाई दरवाज़ा 1311 में बना था।",
+  "en": {"q": "Who built the 'Alai Darwaza' in the Qutb complex?", "options": ["Qutbuddin Aibak", "Iltutmish", "Firoz Shah Tughlaq", "Alauddin Khalji"], "fact": "The Alai Darwaza was built in 1311."}},
+ {"subject": "geography", "q": "लूनी नदी अंत में कहाँ जाकर समाप्त होती है?", "options": ["खंभात की खाड़ी", "सांभर झील", "कच्छ का रण", "अरब सागर"], "answer": 2, "fact": "लूनी अजमेर के पास अरावली से निकलती है।",
+  "en": {"q": "Where does the Luni river finally end?", "options": ["Gulf of Khambhat", "Sambhar Lake", "Rann of Kutch", "Arabian Sea"], "fact": "The Luni rises in the Aravalli range near Ajmer."}},
+ {"subject": "science", "q": "विद्युत प्रतिरोध का SI मात्रक क्या है?", "options": ["ओम", "वोल्ट", "वाट", "कूलॉम"], "answer": 0, "fact": "प्रतिरोध = विभवांतर ÷ धारा (ओम का नियम)।",
+  "en": {"q": "What is the SI unit of electrical resistance?", "options": ["Ohm", "Volt", "Watt", "Coulomb"], "fact": "Resistance = potential difference ÷ current (Ohm's law)."}}
+]}
