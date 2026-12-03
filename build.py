@@ -145,6 +145,7 @@ def qcards(qs, L, show_tag=True):
         qt, opts, fact = tx(q, L)
         oh = "".join(f'<button class="opt" type="button"><span class="bub">{"ABCD"[j]}</span><span class="ot">{E(o)}</span></button>' for j, o in enumerate(opts))
         tag = f'<a class="tag" href="{P(L, "/vishay/" + q["subject"] + "/")}">{SUBJ[L][q["subject"]]}</a>' if show_tag else (f'<a class="tag" href="{P(L, "/quiz/" + q["date"] + "/")}">{hdate(q["d"], L)}</a>' if "date" in q else "")
+        if "no" in q: tag += f'<span class="tag">· {"मूल प्रश्न" if L == "hi" else "Original Q"} {q["no"]}</span>'
         out.append(f'<li class="q" id="q{i + 1}" data-a="{q["answer"]}"><div class="qh"><span class="qn num">{i + 1}</span>{tag}</div>'
                    f'<p class="qt">{E(qt)}</p><div class="opts">{oh}</div><p class="verdict" hidden></p>'
                    f'<p class="fact" hidden><b>{S[L]["remember"]}</b> {E(fact)}</p></li>')

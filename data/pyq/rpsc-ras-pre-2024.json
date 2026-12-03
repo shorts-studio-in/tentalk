@@ -1,0 +1,609 @@
+{
+ "slug": "rpsc-ras-pre-2024",
+ "exam": "RAS Prelims 2024 (RPSC)",
+ "source": {
+  "title": "RPSC – प्रश्न-पत्र (02-02-2025) एवं अंतिम उत्तर कुंजी (24-02-2025) / question paper and final answer key",
+  "url": "https://rpsc.rajasthan.gov.in/Static/AnswerKeys/8F659D53-B8DD-47BE-8CA6-E56AA1A9BE05.pdf"
+ },
+ "note": "Questions as printed in RPSC booklet (paper code 00); answers from RPSC final answer key. Original question numbers kept in 'no'.",
+ "questions": [
+  {
+   "no": 4,
+   "subject": "static",
+   "q": "कौन सा सुमेलित नहीं है? (परमाणु ऊर्जा प्लान्ट – राज्य)",
+   "options": [
+    "कलपक्कम – तमिलनाडु",
+    "काकरापार – गुजरात",
+    "कैगा – तमिलनाडु",
+    "नरोरा – उत्तरप्रदेश"
+   ],
+   "answer": 2,
+   "fact": "कैगा परमाणु बिजली घर कर्नाटक में है।",
+   "en": {
+    "q": "Which is not a correct match? (Nuclear Power Plant – State)",
+    "options": [
+     "Kalpakkam – Tamil Nadu",
+     "Kakrapar – Gujarat",
+     "Kaiga – Tamil Nadu",
+     "Narora – Uttar Pradesh"
+    ],
+    "fact": "The Kaiga atomic power station is in Karnataka."
+   }
+  },
+  {
+   "no": 16,
+   "subject": "polity",
+   "q": "निम्नलिखित अनुच्छेदों के कौन से समूह द्वारा प्रदत्त मौलिक अधिकार केवल भारत के 'नागरिकों' को अनुदत्त हैं?",
+   "options": [
+    "अनुच्छेद 14, 20, 23 और 30",
+    "अनुच्छेद 15, 21, 25 और 28",
+    "अनुच्छेद 20, 21, 25 और 30",
+    "अनुच्छेद 15, 16, 19 और 30"
+   ],
+   "answer": 3,
+   "fact": "अनुच्छेद 15, 16, 19, 29 और 30 के अधिकार केवल नागरिकों को मिलते हैं।",
+   "en": {
+    "q": "Fundamental Rights provided by which of the following groups of Articles are granted only to 'Citizens' of India?",
+    "options": [
+     "Articles 14, 20, 23 and 30",
+     "Articles 15, 21, 25 and 28",
+     "Articles 20, 21, 25 and 30",
+     "Articles 15, 16, 19 and 30"
+    ],
+    "fact": "Rights under Articles 15, 16, 19, 29 and 30 are available only to citizens."
+   }
+  },
+  {
+   "no": 17,
+   "subject": "polity",
+   "q": "किस वर्ष भारत के संविधान में यह अंतःस्थापित किया गया कि राज्य आर्थिक या अन्य निर्योग्यताओं के कारण किसी नागरिक को निःशुल्क विधिक सहायता सुनिश्चित करेगा?",
+   "options": [
+    "1978",
+    "1976",
+    "1975",
+    "1979"
+   ],
+   "answer": 1,
+   "fact": "42वें संशोधन (1976) से अनुच्छेद 39A जोड़ा गया।",
+   "en": {
+    "q": "In which year was it inserted in the Constitution of India that the State shall secure free legal aid to any citizen by reason of economic or other disabilities?",
+    "options": [
+     "1978",
+     "1976",
+     "1975",
+     "1979"
+    ],
+    "fact": "Article 39A was added by the 42nd Amendment in 1976."
+   }
+  },
+  {
+   "no": 24,
+   "subject": "polity",
+   "q": "केन्द्रीय सतर्कता आयोग की स्थापना निम्नलिखित में से किस समिति की सिफ़ारिशों के आधार पर हुई थी?",
+   "options": [
+    "संथानम समिति",
+    "केलकर समिति",
+    "स्वर्ण सिंह समिति",
+    "बक्शी टेकचंद समिति"
+   ],
+   "answer": 0,
+   "fact": "केन्द्रीय सतर्कता आयोग (CVC) की स्थापना 1964 में हुई।",
+   "en": {
+    "q": "The Central Vigilance Commission was formed on the basis of the recommendations of which of the following committees?",
+    "options": [
+     "Santhanam Committee",
+     "Kelkar Committee",
+     "Swaran Singh Committee",
+     "Bakshi Tek Chand Committee"
+    ],
+    "fact": "The Central Vigilance Commission (CVC) was set up in 1964."
+   }
+  },
+  {
+   "no": 40,
+   "subject": "economy",
+   "q": "जी.एस.टी. के \"इनपुट कर जमा तंत्र\" के लाभ के सम्बन्ध में निम्न में से कौन सा कथन सही है?",
+   "options": [
+    "यह दोहरे करारोपण को रोकता है।",
+    "यह उत्पादन पर कर से बचाता है।",
+    "यह स्टार्ट-अप को कर से राहत प्रदान करता है।",
+    "यहाँ उत्पादकों को रिकॉर्ड रखने की ज़रूरत नहीं होती है।"
+   ],
+   "answer": 0,
+   "fact": "इनपुट टैक्स क्रेडिट से 'कर पर कर' (कैस्केडिंग) नहीं लगता।",
+   "en": {
+    "q": "Which of the following statements is related to the benefit of the \"Input Tax Credit Mechanism\" of GST?",
+    "options": [
+     "This avoids double taxation.",
+     "This avoids tax on production.",
+     "This provides tax relief to start-ups.",
+     "There is no need to keep records for producers."
+    ],
+    "fact": "Input tax credit prevents a 'tax on tax' (cascading) effect."
+   }
+  },
+  {
+   "no": 51,
+   "subject": "economy",
+   "q": "भारत में राज्यों के लिए ईज़ ऑफ़ डूइंग बिज़नेस रैंकिंग जारी की जाती है –",
+   "options": [
+    "उद्योग एवं वाणिज्य विभाग द्वारा",
+    "उद्योग संवर्द्धन एवं आन्तरिक व्यापार विभाग द्वारा",
+    "निवेश संवर्द्धन ब्यूरो द्वारा",
+    "राजस्थान लघु उद्योग निगम लिमिटेड (राजसीको) द्वारा"
+   ],
+   "answer": 1,
+   "fact": "DPIIT केंद्रीय वाणिज्य एवं उद्योग मंत्रालय के अधीन है।",
+   "en": {
+    "q": "Ease of Doing Business ranking for the states in India is released by –",
+    "options": [
+     "Department of Industry and Commerce",
+     "Department for Promotion of Industry and Internal Trade",
+     "Investment Promotion Bureau",
+     "Rajasthan Small Industry Corporation Limited (RAJSICO)"
+    ],
+    "fact": "DPIIT works under the Union Ministry of Commerce and Industry."
+   }
+  },
+  {
+   "no": 59,
+   "subject": "science",
+   "q": "निम्नलिखित में से किसमें परिवर्तन के कारण मोतियाबिन्द में आँखों का प्राकृतिक लेंस धुँधला हो जाता है?",
+   "options": [
+    "प्रोटीन",
+    "कार्बोहाइड्रेट",
+    "वसा",
+    "अश्रु ग्रन्थि"
+   ],
+   "answer": 0,
+   "fact": "मोतियाबिंद में लेंस के प्रोटीन आपस में जुड़कर उसे धुंधला कर देते हैं।",
+   "en": {
+    "q": "In cataract the natural lens becomes cloudy because of change in which of the following?",
+    "options": [
+     "Protein",
+     "Carbohydrate",
+     "Fat",
+     "Tear glands"
+    ],
+    "fact": "In a cataract, proteins in the lens clump together and cloud it."
+   }
+  },
+  {
+   "no": 60,
+   "subject": "science",
+   "q": "निम्नलिखित में से दाब की इकाइयाँ हैं: (A) bar (B) Pa (C) torr (D) atm",
+   "options": [
+    "केवल (B) एवं (D)",
+    "केवल (B), (C) एवं (D)",
+    "केवल (A), (B) एवं (D)",
+    "सभी (A), (B), (C) एवं (D)"
+   ],
+   "answer": 3,
+   "fact": "1 atm = 760 torr ≈ 1.013 bar ≈ 101325 Pa।",
+   "en": {
+    "q": "Which of the following are units of pressure? (A) bar (B) Pa (C) torr (D) atm",
+    "options": [
+     "Only (B) and (D)",
+     "Only (B), (C) and (D)",
+     "Only (A), (B) and (D)",
+     "All (A), (B), (C) and (D)"
+    ],
+    "fact": "1 atm = 760 torr ≈ 1.013 bar ≈ 101,325 Pa."
+   }
+  },
+  {
+   "no": 65,
+   "subject": "science",
+   "q": "चौथी पीढ़ी का जैव-ईंधन प्राप्त होता है, आनुवंशिक रूप से संशोधित –",
+   "options": [
+    "आर्कीबैक्टीरिया से",
+    "स्टार्च देने वाली फसलों से",
+    "लिग्नो-सेलुलोस देने वाली फसलों से",
+    "शैवाल से"
+   ],
+   "answer": 3,
+   "fact": "चौथी पीढ़ी के जैव-ईंधन में आनुवंशिक रूप से संशोधित शैवाल जैसे जीवों का उपयोग होता है।",
+   "en": {
+    "q": "The fourth generation biofuels are obtained from genetically modified:",
+    "options": [
+     "Archaebacteria",
+     "Starch yielding crops",
+     "Ligno-cellulose yielding crops",
+     "Algae"
+    ],
+    "fact": "Fourth-generation biofuels use genetically modified organisms such as algae."
+   }
+  },
+  {
+   "no": 67,
+   "subject": "science",
+   "q": "क्वाशियोरकॉर, जो कुपोषण का एक प्रकार है, निम्नलिखित में से किसकी कमी से होता है?",
+   "options": [
+    "सिलीनियम",
+    "प्रोटीन",
+    "कार्बोहाइड्रेट्स",
+    "क्रोमियम"
+   ],
+   "answer": 1,
+   "fact": "मरास्मस प्रोटीन और ऊर्जा (कैलोरी) दोनों की कमी से होता है।",
+   "en": {
+    "q": "Kwashiorkor, a form of malnutrition, is caused by deficiency of which of the following?",
+    "options": [
+     "Selenium",
+     "Protein",
+     "Carbohydrates",
+     "Chromium"
+    ],
+    "fact": "Marasmus is caused by a lack of both protein and energy (calories)."
+   }
+  },
+  {
+   "no": 68,
+   "subject": "science",
+   "q": "निम्नलिखित में से किस कृत्रिम मधुरक में माधुर्यमान सूक्रोस की तुलना में अधिकतम है?",
+   "options": [
+    "ऐस्पार्टेम",
+    "ऐलिटेम",
+    "सूक्रालोस",
+    "सैकरीन"
+   ],
+   "answer": 1,
+   "fact": "ऐलिटेम चीनी से लगभग 2000 गुना मीठा होता है।",
+   "en": {
+    "q": "Which of the following artificial sweeteners have the highest sweetness value in comparison to sucrose?",
+    "options": [
+     "Aspartame",
+     "Alitame",
+     "Sucralose",
+     "Saccharin"
+    ],
+    "fact": "Alitame is about 2,000 times sweeter than sugar."
+   }
+  },
+  {
+   "no": 69,
+   "subject": "science",
+   "q": "निम्नलिखित में से कौन सा मानव देह द्रव/ऊतकों में पाया जाने वाला एक सूक्ष्म खनिज है?",
+   "options": [
+    "फ़ॉस्फ़ोरस",
+    "सल्फ़र",
+    "आयोडीन",
+    "मैग्नीशियम"
+   ],
+   "answer": 2,
+   "fact": "आयोडीन की कमी से घेंघा (गॉयटर) रोग होता है।",
+   "en": {
+    "q": "Which of the following is a micro-mineral found in human body fluids / tissues?",
+    "options": [
+     "Phosphorus",
+     "Sulphur",
+     "Iodine",
+     "Magnesium"
+    ],
+    "fact": "A lack of iodine causes goitre."
+   }
+  },
+  {
+   "no": 70,
+   "subject": "science",
+   "q": "\"विशिष्ट रोगवाहक – जनित रोग – रोगाणु के प्रकार\" के गलत समुच्चय का चयन कीजिए।",
+   "options": [
+    "एडीस – चिकनगुनिया – जीवाणु",
+    "क्यूलेक्स – लिम्फ़ेटिक फ़ाइलेरिएसिस – परजीवी",
+    "एनोफ़िलीज़ – मलेरिया – परजीवी",
+    "एडीस – डेंगू – विषाणु"
+   ],
+   "answer": 0,
+   "fact": "चिकनगुनिया जीवाणु से नहीं, विषाणु (वायरस) से होता है।",
+   "en": {
+    "q": "Select the incorrect set of \"the typical Vector – Disease caused – Type of Pathogen\".",
+    "options": [
+     "Aedes – Chikungunya – Bacteria",
+     "Culex – Lymphatic Filariasis – Parasite",
+     "Anopheles – Malaria – Parasite",
+     "Aedes – Dengue – Virus"
+    ],
+    "fact": "Chikungunya is caused by a virus, not bacteria."
+   }
+  },
+  {
+   "no": 71,
+   "subject": "geography",
+   "q": "केन्द्रीय प्रदूषण नियन्त्रण बोर्ड के अनुसार IND-AQI 101–200 सीमा वाली वायु गुणवत्ता श्रेणी है",
+   "options": [
+    "अच्छी",
+    "संतोषजनक",
+    "मध्यम",
+    "घटिया"
+   ],
+   "answer": 2,
+   "fact": "0–50 अच्छी, 51–100 संतोषजनक और 101–200 मध्यम श्रेणी है।",
+   "en": {
+    "q": "According to Central Pollution Control Board, the Air Quality category for IND-AQI range of 101 – 200 is",
+    "options": [
+     "Good",
+     "Satisfactory",
+     "Moderate",
+     "Poor"
+    ],
+    "fact": "0–50 is Good, 51–100 Satisfactory and 101–200 Moderate."
+   }
+  },
+  {
+   "no": 74,
+   "subject": "geography",
+   "q": "आई यू सी एन की रेड लिस्ट को कहा गया है",
+   "options": [
+    "जीवन का दर्पण",
+    "जीवन का थर्मामीटर",
+    "धरती का हाइड्रोमीटर",
+    "जीवन का बैरोमीटर"
+   ],
+   "answer": 3,
+   "fact": "IUCN रेड लिस्ट दुनिया की संकटग्रस्त प्रजातियों की सूची है।",
+   "en": {
+    "q": "Red List of IUCN is known as",
+    "options": [
+     "Mirror of Life",
+     "Life Thermometer",
+     "Hydrometer of Earth",
+     "Barometer of Life"
+    ],
+    "fact": "The IUCN Red List tracks the world's threatened species."
+   }
+  },
+  {
+   "no": 77,
+   "subject": "geography",
+   "q": "संयुक्त राष्ट्र द्वारा दिए गए 17 वैश्विक लक्ष्यों में से कौन सा सतत विकास लक्ष्य (SDG) विशेष रूप से \"स्थलीय जीवन\" (Life on Land) पर केंद्रित है?",
+   "options": [
+    "SDG 13",
+    "SDG 14",
+    "SDG 15",
+    "SDG 16"
+   ],
+   "answer": 2,
+   "fact": "SDG 14 'जलीय जीवन' (Life below Water) से जुड़ा है।",
+   "en": {
+    "q": "Which Sustainable Development Goal (SDG) under 17 global goals given by United Nations specifically focuses on \"Life on Land\"?",
+    "options": [
+     "SDG 13",
+     "SDG 14",
+     "SDG 15",
+     "SDG 16"
+    ],
+    "fact": "SDG 14 is about 'Life below Water'."
+   }
+  },
+  {
+   "no": 78,
+   "subject": "static",
+   "q": "मार्च 2023 में जन्मी, भारत की प्रथम क्लोनित गाय \"गंगा\" किस नस्ल की है?",
+   "options": [
+    "साहीवाल",
+    "गिर",
+    "थारपारकर",
+    "नागौरी"
+   ],
+   "answer": 1,
+   "fact": "'गंगा' का जन्म राष्ट्रीय डेयरी अनुसंधान संस्थान (NDRI), करनाल में हुआ।",
+   "en": {
+    "q": "\"Ganga\", India's first cloned cow born in March 2023 belongs to which breed?",
+    "options": [
+     "Sahiwal",
+     "Gir",
+     "Tharparkar",
+     "Nagauri"
+    ],
+    "fact": "'Ganga' was born at the National Dairy Research Institute (NDRI), Karnal."
+   }
+  },
+  {
+   "no": 107,
+   "subject": "static",
+   "q": "दक्षिण कोरिया के उस लेखक का नाम बताइये जिसने 2024 में साहित्य का नोबेल पुरस्कार जीता है?",
+   "options": [
+    "निहोन हिडांक्यो",
+    "डेविड बेकर",
+    "एनी एर्नॉक्स",
+    "हान कांग"
+   ],
+   "answer": 3,
+   "fact": "हान कांग साहित्य का नोबेल जीतने वाली दक्षिण कोरिया की पहली लेखिका हैं।",
+   "en": {
+    "q": "Name the writer from South Korea who has won the Nobel Prize for Literature in 2024?",
+    "options": [
+     "Nihon Hidankyo",
+     "David Baker",
+     "Annie Ernaux",
+     "Han Kang"
+    ],
+    "fact": "Han Kang is the first South Korean writer to win the Nobel Prize in Literature."
+   }
+  },
+  {
+   "no": 109,
+   "subject": "static",
+   "q": "हाल ही में भारत सरकार ने कुछ भाषाओं को शास्त्रीय भाषाओं की सूची में शामिल करने का अनुमोदन किया है। अब, कुल कितनी भाषाओं को शास्त्रीय भाषा का दर्जा हासिल है?",
+   "options": [
+    "6",
+    "8",
+    "10",
+    "11"
+   ],
+   "answer": 3,
+   "fact": "अक्टूबर 2024 में मराठी, पाली, प्राकृत, असमिया और बांग्ला को यह दर्जा मिला।",
+   "en": {
+    "q": "Recently the Government of India has approved inclusion of some of the languages in the list of classical languages. Now, how many languages in total are having the status of classical languages?",
+    "options": [
+     "6",
+     "8",
+     "10",
+     "11"
+    ],
+    "fact": "Marathi, Pali, Prakrit, Assamese and Bengali got the status in October 2024."
+   }
+  },
+  {
+   "no": 119,
+   "subject": "static",
+   "q": "विश्व कैडेट अण्डर-8 प्रतियोगिता 2024 के विजेता 'दिविथ रेड्डी अडूला' किस खेल से संबंधित हैं?",
+   "options": [
+    "तैराकी",
+    "शतरंज",
+    "टेबल टेनिस",
+    "जिम्नास्टिक्स"
+   ],
+   "answer": 1,
+   "fact": "दिविथ रेड्डी ने 2024 में अंडर-8 विश्व कैडेट शतरंज खिताब जीता।",
+   "en": {
+    "q": "'Divith Reddy Adulla', winner of World Cadet Under-8 Championship 2024, is related to which game?",
+    "options": [
+     "Swimming",
+     "Chess",
+     "Table Tennis",
+     "Gymnastics"
+    ],
+    "fact": "Divith Reddy won the 2024 World Cadet Under-8 chess title."
+   }
+  },
+  {
+   "no": 135,
+   "subject": "history",
+   "q": "कुषाण वंश के कडफ़िसेस द्वितीय ने निम्नलिखित में से कौन सी उपाधि धारण की?",
+   "options": [
+    "सकारी",
+    "सर्वलोकेश्वर",
+    "महाक्षत्रप",
+    "सिंह चन्द्र"
+   ],
+   "answer": 1,
+   "fact": "कडफ़िसेस द्वितीय शिव का उपासक था; उसके सिक्कों पर शिव का चित्र मिलता है।",
+   "en": {
+    "q": "Which of the following titles was adopted by the Kadphises Second of Kushan dynasty?",
+    "options": [
+     "Sakari",
+     "Sarvalokeshwar",
+     "Mahakshatrap",
+     "Singh Chandra"
+    ],
+    "fact": "Kadphises II worshipped Shiva; his coins show Shiva."
+   }
+  },
+  {
+   "no": 140,
+   "subject": "history",
+   "q": "भक्ति आंदोलन के संबंध में निम्न में से कौन सा कथन सत्य नहीं है?",
+   "options": [
+    "वल्लभाचार्य ने पुष्टिमार्ग की स्थापना की।",
+    "निम्बार्क ने द्वैताद्वैत के सिद्धांत का प्रतिपादन किया।",
+    "माध्वाचार्य ने सगुण भक्ति के स्थान पर निर्गुण भक्ति सिद्धांत को प्रतिपादित किया।",
+    "रामानंद ने राम भक्ति परंपरा का प्रचार किया।"
+   ],
+   "answer": 2,
+   "fact": "माध्वाचार्य ने द्वैत दर्शन दिया और सगुण भक्ति का समर्थन किया।",
+   "en": {
+    "q": "Which of the following statements is not correct regarding the Bhakti Movement?",
+    "options": [
+     "Vallabhacharya established Pushtimarga.",
+     "Nimbarka propounded the Philosophy of Dvaitadvait.",
+     "Madhvacharya propounded Nirguna Bhakti Siddhant instead of Saguna Bhakti.",
+     "Ramananda advocated Rama Bhakti."
+    ],
+    "fact": "Madhvacharya taught Dvaita philosophy and supported Saguna Bhakti."
+   }
+  },
+  {
+   "no": 141,
+   "subject": "history",
+   "q": "भारत की एक राष्ट्र के रूप में पहचान को दृश्य माध्यम से संबद्ध करने हेतु किस चित्रकार ने सर्वप्रथम भारत माता के चित्र की रचना की थी?",
+   "options": [
+    "गगनेन्द्रनाथ",
+    "अबनीन्द्रनाथ",
+    "बंकिमचंद्र",
+    "रवीन्द्रनाथ टैगोर"
+   ],
+   "answer": 1,
+   "fact": "अबनीन्द्रनाथ टैगोर ने 1905 में 'भारत माता' चित्र बनाया।",
+   "en": {
+    "q": "Who painted the famous image of Bharat Mata to visually associate the identity of India, as a Nation?",
+    "options": [
+     "Gagnendranath",
+     "Abnindranath",
+     "Bankim Chandra",
+     "Rabindranath Tagore"
+    ],
+    "fact": "Abanindranath Tagore painted 'Bharat Mata' in 1905."
+   }
+  },
+  {
+   "no": 143,
+   "subject": "history",
+   "q": "1952 में भारत सरकार ने निम्नलिखित में से किसको माध्यमिक शिक्षा आयोग का अध्यक्ष नियुक्त किया था?",
+   "options": [
+    "एस. राधाकृष्णन",
+    "डी.एस. कोठारी",
+    "पी.सी. महलनोबिस",
+    "लक्ष्मण स्वामी मुदालियर"
+   ],
+   "answer": 3,
+   "fact": "इसीलिए इसे मुदालियर आयोग (1952–53) भी कहते हैं।",
+   "en": {
+    "q": "Who among the following was appointed as the chairman of Secondary Education Commission by Government of India in 1952?",
+    "options": [
+     "S. Radhakrishnan",
+     "D.S. Kothari",
+     "P.C. Mahalanobis",
+     "Laxman Swami Mudaliar"
+    ],
+    "fact": "That is why it is also called the Mudaliar Commission (1952–53)."
+   }
+  },
+  {
+   "no": 145,
+   "subject": "geography",
+   "q": "कौन सा क्षेत्र भूमध्यसागरीय कृषि प्रकार का नहीं है?",
+   "options": [
+    "कैलिफ़ोर्निया",
+    "मध्य चिली",
+    "उत्तरी ऑस्ट्रेलिया",
+    "दक्षिण अफ़्रीका का दक्षिणी भाग"
+   ],
+   "answer": 2,
+   "fact": "भूमध्यसागरीय कृषि दक्षिण-पश्चिम ऑस्ट्रेलिया में होती है, उत्तरी में नहीं।",
+   "en": {
+    "q": "Which is not an area of Mediterranean type of Agriculture?",
+    "options": [
+     "California",
+     "Central Chile",
+     "Northern Australia",
+     "Southern part of South Africa"
+    ],
+    "fact": "Mediterranean agriculture is found in south-west Australia, not the north."
+   }
+  },
+  {
+   "no": 150,
+   "subject": "geography",
+   "q": "विश्व के किस वन खण्ड में सर्वाधिक वनोन्मूलन अंकित किया गया है?",
+   "options": [
+    "कोणधारी",
+    "उष्णकटिबन्धीय",
+    "पतझड़ी सवाना",
+    "ज्वारीय"
+   ],
+   "answer": 1,
+   "fact": "अमेज़न जैसे उष्णकटिबंधीय वर्षावनों में सबसे अधिक वन कटाई होती है।",
+   "en": {
+    "q": "In which forest zone of the world highest deforestation has been recorded?",
+    "options": [
+     "Coniferous",
+     "Tropical",
+     "Savana Deciduous",
+     "Tidal"
+    ],
+    "fact": "Tropical rainforests such as the Amazon see the most deforestation."
+   }
+  }
+ ]
+}
