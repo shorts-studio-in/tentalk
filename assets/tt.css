@@ -205,3 +205,4 @@ a.tag:hover { color: var(--print); }
 /* dark mode: pink buttons get dark text for contrast */
 :root[data-theme="dark"] .btn:not(.alt):not(.wa):not(.yt .btn), :root[data-theme="dark"] .brand i { color: #17131c; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .btn:not(.alt):not(.wa):not(.yt .btn), :root:not([data-theme="light"]) .brand i { color: #17131c; } }
+.brand img { width: 34px; height: 34px; border-radius: 8px; display: block; }

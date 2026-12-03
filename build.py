@@ -124,7 +124,7 @@ def page(L, path, title, desc, body, canon=None, cur="", alt=True):
 <link rel="stylesheet" href="/assets/tt.css?v={VER}">
 {f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADS}" crossorigin="anonymous"></script>' if ADS else ''}
 <script>try{{var r=document.documentElement,t=localStorage.getItem("tt_theme"),f=localStorage.getItem("tt_fs");if(t)r.dataset.theme=t;if(f)r.dataset.fs=f}}catch(e){{}}</script></head><body>
-<header class="top"><div class="wrap"><a class="brand" href="{P(L, '/')}"><i>10</i><span>Ten<b>Talk</b></span></a><nav class="nav">{navh}{sw}<span class="tools"><button class="tool" type="button" id="fs-btn" aria-label="{t["fs_lbl"]}" title="{t["fs_lbl"]}">A+</button><button class="tool" type="button" id="theme-btn" aria-label="{t["theme_lbl"]}" title="{t["theme_lbl"]}">🌙</button></span></nav></div></header>
+<header class="top"><div class="wrap"><a class="brand" href="{P(L, '/')}"><img src="/logo-96.png" width="34" height="34" alt=""><span>Ten<b>Talk</b></span></a><nav class="nav">{navh}{sw}<span class="tools"><button class="tool" type="button" id="fs-btn" aria-label="{t["fs_lbl"]}" title="{t["fs_lbl"]}">A+</button><button class="tool" type="button" id="theme-btn" aria-label="{t["theme_lbl"]}" title="{t["theme_lbl"]}">🌙</button></span></nav></div></header>
 <main>{body}</main>
 <footer class="foot"><div class="wrap"><span>{t["tagline"]}</span><a href="{P(L, '/about/')}">{t["about"]}</a><a href="{P(L, '/privacy/')}">{t["privacy"]}</a><a href="{YT}" rel="noopener">YouTube: Daily Exam GK</a>{sw}<span>© 2026 TenTalk</span></div></footer>
 <script data-goatcounter="https://tentalk.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -212,7 +212,7 @@ def build():
     if os.path.isdir(OUT): shutil.rmtree(OUT)
     os.makedirs(OUT)
     shutil.copytree(os.path.join(ROOT, "assets"), os.path.join(OUT, "assets"))
-    for f in ("favicon.png", "apple-touch-icon.png", "og.png", "og-en.png", "icon-192.png", "icon-512.png"):
+    for f in ("favicon.png", "apple-touch-icon.png", "og.png", "og-en.png", "icon-192.png", "icon-512.png", "logo-96.png"):
         if os.path.exists(os.path.join(ROOT, "img", f)): shutil.copy(os.path.join(ROOT, "img", f), OUT)
     urls = []
     last = days[-1][0]
@@ -297,7 +297,7 @@ def build():
     sm = "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{d}</lastmod></url>" for u, d in urls)
     open(os.path.join(OUT, "sitemap.xml"), "w").write(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>')
     for L, nm, st in (("hi", "TenTalk – रोज़ 10 GK सवाल", "/?src=app"), ("en", "TenTalk – 10 GK questions a day", "/en/?src=app")):
-        json.dump({"name": nm, "short_name": "TenTalk", "lang": L, "start_url": st, "scope": "/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#c2185b",
+        json.dump({"name": nm, "short_name": "TenTalk", "lang": L, "start_url": st, "scope": "/", "display": "standalone", "background_color": "#ffffff", "theme_color": "#f07a45",
                    "icons": [{"src": "/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]},
                   open(os.path.join(OUT, f"manifest{'' if L == 'hi' else '-en'}.webmanifest"), "w", encoding="utf8"), ensure_ascii=False)
     if ADS: open(os.path.join(OUT, "ads.txt"), "w").write(f"google.com, {ADS.replace('ca-', '')}, DIRECT, f08c47fec0942fa0\n")
