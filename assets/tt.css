@@ -206,3 +206,8 @@ a.tag:hover { color: var(--print); }
 :root[data-theme="dark"] .btn:not(.alt):not(.wa):not(.yt .btn), :root[data-theme="dark"] .brand i { color: #17131c; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .btn:not(.alt):not(.wa):not(.yt .btn), :root:not([data-theme="light"]) .brand i { color: #17131c; } }
 .brand img { width: 34px; height: 34px; border-radius: 8px; display: block; }
+/* wordmark colours from the TenTalk logo */
+.brand { font-family: "Poppins", "Teko", sans-serif; font-weight: 800; font-size: 26px; letter-spacing: -0.01em; }
+.brand span { color: #15112b; } .brand b { color: #ff5f5f; font-weight: 800; }
+:root[data-theme="dark"] .brand span { color: #f2eef5; } :root[data-theme="dark"] .brand b { color: #ff7a6e; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .brand span { color: #f2eef5; } :root:not([data-theme="light"]) .brand b { color: #ff7a6e; } }

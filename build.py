@@ -120,7 +120,7 @@ def page(L, path, title, desc, body, canon=None, cur="", alt=True):
 <meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(desc)}"><meta property="og:url" content="{BASE}{canon}"><meta property="og:type" content="website"><meta property="og:image" content="{BASE}/og{'' if L == 'hi' else '-en'}.png"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#c2185b"><link rel="manifest" href="/manifest{'' if L == 'hi' else '-en'}.webmanifest"><link rel="icon" href="/favicon.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600&family=Teko:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600&family=Poppins:wght@800&family=Teko:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/tt.css?v={VER}">
 {f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={ADS}" crossorigin="anonymous"></script>' if ADS else ''}
 <script>try{{var r=document.documentElement,t=localStorage.getItem("tt_theme"),f=localStorage.getItem("tt_fs");if(t)r.dataset.theme=t;if(f)r.dataset.fs=f}}catch(e){{}}</script></head><body>
