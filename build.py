@@ -8,6 +8,7 @@ from zoneinfo import ZoneInfo
 
 BASE = "https://tentalk.in"
 YT = "https://www.youtube.com/@DailyExamGKHindi?sub_confirmation=1"
+WA = "https://whatsapp.com/channel/0029VbEVcrx7z4kjiL2bJQ0K"
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "site")
 SUBJ_EN = {"polity": "Polity", "history": "History", "geography": "Geography", "science": "Science", "static": "Static GK", "economy": "Economy"}
@@ -26,6 +27,7 @@ except FileNotFoundError: ADS = ""
 S = {
  "hi": dict(
   tagline="TenTalk – रोज़ 10 सवाल, पक्की तैयारी", today="आज का क्विज़", mock="मॉक टेस्ट", archive="पिछले क्विज़", subjects="विषय", pyq="पिछले वर्ष के प्रश्न", about="हमारे बारे में", privacy="प्राइवेसी",
+  wa_follow="WhatsApp पर फ़ॉलो करें", wa_t="रोज़ के 10 सवाल सीधे WhatsApp पर", wa_p="हर सुबह नया क्विज़ आते ही आपको पता चल जाएगा। फ़ॉलो करें, बिल्कुल मुफ़्त।",
   switch="English", fs_lbl="अक्षर बड़े/छोटे करें", theme_lbl="डार्क/लाइट मोड", remember="याद रखें:", key="उत्तर कुंजी (Answer key)", key_mock="उत्तर कुंजी (टेस्ट के बाद देखें)", your_score="आपका स्कोर",
   wa="WhatsApp पर दोस्तों को चुनौती दें", again="दोबारा हल करें", come_back="नए 10 सवाल रोज़ सुबह 7 बजे। कल फिर आइए!", prev_day="पिछले दिन का क्विज़",
   sheet="उत्तर पत्रक", date_lbl="तारीख", correct="सही", done_lbl="हल किए", time_left="बचा समय", submit="टेस्ट जमा करें", pages="पेज",
@@ -65,6 +67,7 @@ S = {
 <p>अंतिम अपडेट: दिसंबर 2026</p>"""),
  "en": dict(
   tagline="TenTalk – 10 questions a day, real preparation", today="Today's quiz", mock="Mock tests", archive="Past quizzes", subjects="Subjects", pyq="Previous-year questions", about="About", privacy="Privacy",
+  wa_follow="Follow on WhatsApp", wa_t="Get the daily 10 questions on WhatsApp", wa_p="Know the moment each morning's new quiz is up. Follow the channel, it's free.",
   switch="हिंदी", fs_lbl="Bigger/smaller text", theme_lbl="Dark/light mode", remember="Remember:", key="Answer key", key_mock="Answer key (check after the test)", your_score="Your score",
   wa="Challenge friends on WhatsApp", again="Try again", come_back="10 new questions every morning at 7. See you tomorrow!", prev_day="Previous day's quiz",
   sheet="Answer sheet", date_lbl="Date", correct="correct", done_lbl="answered", time_left="time left", submit="Submit test", pages="Pages",
@@ -126,7 +129,7 @@ def page(L, path, title, desc, body, canon=None, cur="", alt=True):
 <script>try{{var r=document.documentElement,t=localStorage.getItem("tt_theme"),f=localStorage.getItem("tt_fs");if(t)r.dataset.theme=t;if(f)r.dataset.fs=f}}catch(e){{}}</script></head><body>
 <header class="top"><div class="wrap"><a class="brand" href="{P(L, '/')}"><img src="/logo-96.png" width="34" height="34" alt=""><span>Ten<b>Talk</b></span></a><nav class="nav">{navh}{sw}<span class="tools"><button class="tool" type="button" id="fs-btn" aria-label="{t["fs_lbl"]}" title="{t["fs_lbl"]}">A+</button><button class="tool" type="button" id="theme-btn" aria-label="{t["theme_lbl"]}" title="{t["theme_lbl"]}">🌙</button></span></nav></div></header>
 <main>{body}</main>
-<footer class="foot"><div class="wrap"><span>{t["tagline"]}</span><a href="{P(L, '/about/')}">{t["about"]}</a><a href="{P(L, '/privacy/')}">{t["privacy"]}</a><a href="{YT}" rel="noopener">YouTube: Daily Exam GK</a>{sw}<span>© 2026 TenTalk</span></div></footer>
+<footer class="foot"><div class="wrap"><span>{t["tagline"]}</span><a href="{P(L, '/about/')}">{t["about"]}</a><a href="{P(L, '/privacy/')}">{t["privacy"]}</a><a href="{WA}" rel="noopener" data-goatcounter-click="follow-wa-foot">WhatsApp</a><a href="{YT}" rel="noopener">YouTube: Daily Exam GK</a>{sw}<span>© 2026 TenTalk</span></div></footer>
 <script data-goatcounter="https://tentalk.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script src="/assets/tt.js?v={VER}" defer></script></body></html>"""
     p = os.path.join(OUT, me.strip("/"), "index.html") if me.endswith("/") else os.path.join(OUT, me.strip("/"))
@@ -154,7 +157,7 @@ def answer_key(qs, L, label="key"):
 def slip(L, daily, nav_links):
     t = S[L]
     return f"""<div class="slip" id="slip" hidden><h2>{t["your_score"]}</h2><div class="big" id="slip-score">0/10</div><p id="slip-msg"></p>
-<div class="btns"><a class="btn wa" id="share-wa" href="#" rel="noopener">{t["wa"]}</a>{nav_links}<button class="btn alt" id="again" type="button">{t["again"]}</button></div>
+<div class="btns"><a class="btn wa" id="share-wa" href="#" rel="noopener">{t["wa"]}</a><a class="btn alt" href="{WA}" rel="noopener" data-goatcounter-click="follow-wa-slip">📲 {t["wa_follow"]}</a>{nav_links}<button class="btn alt" id="again" type="button">{t["again"]}</button></div>
 {f'<p class="streak" id="streak" hidden></p><p style="margin:8px 0 0">{t["come_back"]}</p><button class="btn alt install" type="button" hidden></button>' if daily else ''}</div>"""
 
 def omr(L, d, qs, mock=False):
@@ -171,7 +174,7 @@ def side(L, title, n):
 
 def yt_box(L):
     t = S[L]
-    return f'<div class="yt"><div><b>{t["yt_t"]}</b><p>{t["yt_p"]}</p></div><a class="btn" href="{YT}" rel="noopener">{t["yt_b"]}</a></div>'
+    return f'<div class="yt wa-box"><div><b>{t["wa_t"]}</b><p>{t["wa_p"]}</p></div><a class="btn wa" href="{WA}" rel="noopener" data-goatcounter-click="follow-wa-box">{t["wa_follow"]}</a></div><div class="yt"><div><b>{t["yt_t"]}</b><p>{t["yt_p"]}</p></div><a class="btn" href="{YT}" rel="noopener">{t["yt_b"]}</a></div>'
 
 def head(h1, lead, date=""):
     return f'<div class="wrap head"><h1>{h1}</h1>{f"<p class=date>{date}</p>" if date else ""}<p>{lead}</p></div>'

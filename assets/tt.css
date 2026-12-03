@@ -211,3 +211,4 @@ a.tag:hover { color: var(--print); }
 .brand span { color: #15112b; } .brand b { color: #ff5f5f; font-weight: 800; }
 :root[data-theme="dark"] .brand span { color: #f2eef5; } :root[data-theme="dark"] .brand b { color: #ff7a6e; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .brand span { color: #f2eef5; } :root:not([data-theme="light"]) .brand b { color: #ff7a6e; } }
+.yt.wa-box .btn { background: #128c4a; color: #fff; }
