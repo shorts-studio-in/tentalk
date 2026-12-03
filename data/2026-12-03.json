@@ -1,0 +1,225 @@
+{
+ "date": "2026-12-03",
+ "questions": [
+  {
+   "subject": "geography",
+   "q": "'पश्चिमी घाट' को महाराष्ट्र में किस नाम से जाना जाता है?",
+   "options": [
+    "नीलगिरि",
+    "सह्याद्रि",
+    "अन्नामलाई",
+    "सतपुड़ा"
+   ],
+   "answer": 1,
+   "fact": "केरल-तमिलनाडु में इसके हिस्सों को अन्नामलाई और नीलगिरि कहते हैं।",
+   "en": {
+    "q": "What are the Western Ghats called in Maharashtra?",
+    "options": [
+     "Nilgiri",
+     "Sahyadri",
+     "Anamalai",
+     "Satpura"
+    ],
+    "fact": "In Kerala and Tamil Nadu, parts of the range are called the Anamalai and the Nilgiris."
+   }
+  },
+  {
+   "subject": "polity",
+   "q": "लोकसभा अध्यक्ष अपना इस्तीफ़ा किसे सौंपते हैं?",
+   "options": [
+    "राष्ट्रपति",
+    "प्रधानमंत्री",
+    "लोकसभा उपाध्यक्ष",
+    "राज्यसभा सभापति"
+   ],
+   "answer": 2,
+   "fact": "यह प्रावधान अनुच्छेद 94 में है; उपाध्यक्ष भी अपना इस्तीफ़ा अध्यक्ष को देते हैं।",
+   "en": {
+    "q": "To whom does the Speaker of the Lok Sabha submit their resignation?",
+    "options": [
+     "President",
+     "Prime Minister",
+     "Deputy Speaker of Lok Sabha",
+     "Chairman of Rajya Sabha"
+    ],
+    "fact": "This is in Article 94; the Deputy Speaker in turn resigns to the Speaker."
+   }
+  },
+  {
+   "subject": "science",
+   "q": "बेरी-बेरी रोग किस विटामिन की कमी से होता है?",
+   "options": [
+    "विटामिन B1",
+    "विटामिन D",
+    "विटामिन A",
+    "विटामिन B12"
+   ],
+   "answer": 0,
+   "fact": "विटामिन B1 का नाम थायमिन है; पॉलिश किए चावल पर निर्भर आहार से इसकी कमी होती है।",
+   "en": {
+    "q": "Beriberi is caused by a deficiency of which vitamin?",
+    "options": [
+     "Vitamin B1",
+     "Vitamin D",
+     "Vitamin A",
+     "Vitamin B12"
+    ],
+    "fact": "Vitamin B1 is called thiamine; diets that depend on polished rice can lack it."
+   }
+  },
+  {
+   "subject": "history",
+   "q": "'दिल्ली चलो' का नारा किसने दिया?",
+   "options": [
+    "भगत सिंह",
+    "बाल गंगाधर तिलक",
+    "सुभाष चंद्र बोस",
+    "लाला लाजपत राय"
+   ],
+   "answer": 2,
+   "fact": "नेताजी ने यह नारा आज़ाद हिंद फ़ौज (INA) के सैनिकों को दिया था।",
+   "en": {
+    "q": "Who gave the slogan 'Dilli Chalo'?",
+    "options": [
+     "Bhagat Singh",
+     "Bal Gangadhar Tilak",
+     "Subhas Chandra Bose",
+     "Lala Lajpat Rai"
+    ],
+    "fact": "Netaji gave this call to the soldiers of the Indian National Army (Azad Hind Fauj)."
+   }
+  },
+  {
+   "subject": "economy",
+   "q": "भारतीय रुपये का प्रतीक '₹' किसने डिज़ाइन किया?",
+   "options": [
+    "उर्जित पटेल",
+    "डी. उदय कुमार",
+    "रघुराम राजन",
+    "वर्गीज़ कुरियन"
+   ],
+   "answer": 1,
+   "fact": "यह प्रतीक 2010 में अपनाया गया; इसमें देवनागरी 'र' और रोमन 'R' का मेल है।",
+   "en": {
+    "q": "Who designed the Indian rupee symbol '₹'?",
+    "options": [
+     "Urjit Patel",
+     "D. Udaya Kumar",
+     "Raghuram Rajan",
+     "Verghese Kurien"
+    ],
+    "fact": "The symbol was adopted in 2010; it blends the Devanagari 'र' and the Roman 'R'."
+   }
+  },
+  {
+   "subject": "science",
+   "q": "हीमोग्लोबिन में कौन-सा धातु तत्व होता है?",
+   "options": [
+    "तांबा",
+    "मैग्नीशियम",
+    "जस्ता",
+    "लोहा"
+   ],
+   "answer": 3,
+   "fact": "हीमोग्लोबिन ऑक्सीजन ले जाता है; पौधों के क्लोरोफिल में मैग्नीशियम होता है।",
+   "en": {
+    "q": "Which metal is present in haemoglobin?",
+    "options": [
+     "Copper",
+     "Magnesium",
+     "Zinc",
+     "Iron"
+    ],
+    "fact": "Haemoglobin carries oxygen; plant chlorophyll contains magnesium."
+   }
+  },
+  {
+   "subject": "history",
+   "q": "कुतुब मीनार का निर्माण किसने शुरू करवाया?",
+   "options": [
+    "कुतुबुद्दीन ऐबक",
+    "इल्तुतमिश",
+    "अलाउद्दीन खिलजी",
+    "बलबन"
+   ],
+   "answer": 0,
+   "fact": "इसका निर्माण इल्तुतमिश ने पूरा करवाया; यह यूनेस्को विश्व धरोहर स्थल है।",
+   "en": {
+    "q": "Who began the construction of the Qutub Minar?",
+    "options": [
+     "Qutbuddin Aibak",
+     "Iltutmish",
+     "Alauddin Khilji",
+     "Balban"
+    ],
+    "fact": "Iltutmish completed it; it is a UNESCO World Heritage Site."
+   }
+  },
+  {
+   "subject": "static",
+   "q": "ओलंपिक में व्यक्तिगत स्वर्ण पदक जीतने वाले पहले भारतीय कौन हैं?",
+   "options": [
+    "नीरज चोपड़ा",
+    "राज्यवर्धन राठौड़",
+    "लिएंडर पेस",
+    "अभिनव बिंद्रा"
+   ],
+   "answer": 3,
+   "fact": "अभिनव बिंद्रा ने 2008 बीजिंग ओलंपिक में 10 मीटर एयर राइफ़ल में स्वर्ण जीता।",
+   "en": {
+    "q": "Who was the first Indian to win an individual Olympic gold medal?",
+    "options": [
+     "Neeraj Chopra",
+     "Rajyavardhan Rathore",
+     "Leander Paes",
+     "Abhinav Bindra"
+    ],
+    "fact": "Abhinav Bindra won gold in the 10 m air rifle at the 2008 Beijing Olympics."
+   }
+  },
+  {
+   "subject": "geography",
+   "q": "सुंदरबन डेल्टा किन नदियों से बना है?",
+   "options": [
+    "गोदावरी और कृष्णा",
+    "गंगा और ब्रह्मपुत्र",
+    "नर्मदा और तापी",
+    "महानदी और गोदावरी"
+   ],
+   "answer": 1,
+   "fact": "यह दुनिया का सबसे बड़ा डेल्टा है और रॉयल बंगाल टाइगर के लिए प्रसिद्ध है।",
+   "en": {
+    "q": "Which rivers form the Sundarbans delta?",
+    "options": [
+     "Godavari and Krishna",
+     "Ganga and Brahmaputra",
+     "Narmada and Tapi",
+     "Mahanadi and Godavari"
+    ],
+    "fact": "It is the world's largest delta and famous for the Royal Bengal tiger."
+   }
+  },
+  {
+   "subject": "polity",
+   "q": "भारत के मुख्य न्यायाधीश की नियुक्ति कौन करता है?",
+   "options": [
+    "प्रधानमंत्री",
+    "कानून मंत्री",
+    "राष्ट्रपति",
+    "संसद"
+   ],
+   "answer": 2,
+   "fact": "सर्वोच्च न्यायालय के न्यायाधीशों की नियुक्ति अनुच्छेद 124 के तहत राष्ट्रपति करते हैं।",
+   "en": {
+    "q": "Who appoints the Chief Justice of India?",
+    "options": [
+     "Prime Minister",
+     "Law Minister",
+     "President",
+     "Parliament"
+    ],
+    "fact": "Supreme Court judges are appointed by the President under Article 124."
+   }
+  }
+ ]
+}
