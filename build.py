@@ -56,7 +56,7 @@ S = {
   about_body="""<h1>TenTalk के बारे में</h1></div>
 <p>TenTalk पर हर दिन 10 नए सामान्य ज्ञान (GK) सवाल आते हैं, हिंदी और अंग्रेज़ी में, बिल्कुल मुफ़्त। ये SSC, Railway, Bank, Police और राज्य स्तर की परीक्षाओं के स्तर के होते हैं। हर रविवार 20 सवालों का एक टाइमर वाला मॉक टेस्ट भी आता है।</p>
 <h2>सवाल कैसे बनते हैं</h2><p>हर दिन राजव्यवस्था, इतिहास, भूगोल, विज्ञान, स्टैटिक GK और अर्थव्यवस्था से सवाल लिए जाते हैं। हम केवल स्थायी तथ्य पूछते हैं, जिनका एक ही सही उत्तर हो, और उन्हें NCERT, संविधान के पाठ और सरकारी स्रोतों से मिलाकर जाँचते हैं।</p>
-<h2>कोई गलती दिखे?</h2><p>हमसे भी गलती हो सकती है। अगर किसी सवाल या उत्तर में गलती दिखे, तो हमारे YouTube चैनल <a href="{yt}" rel="noopener">Daily Exam GK</a> पर कमेंट करके बताइए। हम जाँचकर उसे ठीक करेंगे।</p>
+<h2>कोई गलती दिखे?</h2><p>हमसे भी गलती हो सकती है। अगर किसी सवाल या उत्तर में गलती दिखे, तो हमारे YouTube चैनल <a href="{yt}" target="_blank" rel="noopener">Daily Exam GK</a> पर कमेंट करके बताइए। हम जाँचकर उसे ठीक करेंगे।</p>
 <h2>लॉग-इन की ज़रूरत नहीं</h2><p>कोई अकाउंट नहीं, कोई फ़ीस नहीं। आपके स्कोर सिर्फ़ आपके अपने फ़ोन या ब्राउज़र में सेव रहते हैं।</p>""",
   t_priv="प्राइवेसी नीति | TenTalk", d_priv="TenTalk की प्राइवेसी नीति।",
   priv_body="""<h1>प्राइवेसी नीति</h1></div>
@@ -96,7 +96,7 @@ S = {
   about_body="""<h1>About TenTalk</h1></div>
 <p>TenTalk posts 10 new general knowledge (GK) questions every day, in Hindi and English, completely free. They are at the level of SSC, Railway, Bank, Police and State exams. Every Sunday there is also a 20-question timed mock test.</p>
 <h2>How the questions are made</h2><p>Each day's questions come from Polity, History, Geography, Science, Static GK and Economy. We only ask settled facts with one correct answer, and check them against NCERT, the text of the Constitution and government sources.</p>
-<h2>Spotted a mistake?</h2><p>We can get things wrong too. If a question or answer looks wrong, tell us in a comment on our YouTube channel <a href="{yt}" rel="noopener">Daily Exam GK</a>, and we'll check and fix it.</p>
+<h2>Spotted a mistake?</h2><p>We can get things wrong too. If a question or answer looks wrong, tell us in a comment on our YouTube channel <a href="{yt}" target="_blank" rel="noopener">Daily Exam GK</a>, and we'll check and fix it.</p>
 <h2>No login needed</h2><p>No account and no fees. Your scores are saved only on your own phone or browser.</p>""",
   t_priv="Privacy Policy | TenTalk", d_priv="TenTalk's privacy policy.",
   priv_body="""<h1>Privacy policy</h1></div>
@@ -129,7 +129,7 @@ def page(L, path, title, desc, body, canon=None, cur="", alt=True):
 <script>try{{var r=document.documentElement,t=localStorage.getItem("tt_theme"),f=localStorage.getItem("tt_fs");if(t)r.dataset.theme=t;if(f)r.dataset.fs=f}}catch(e){{}}</script></head><body>
 <header class="top"><div class="wrap"><a class="brand" href="{P(L, '/')}"><img src="/logo-96.png" width="34" height="34" alt=""><span>Ten<b>Talk</b></span></a><nav class="nav">{navh}{sw}<span class="tools"><button class="tool" type="button" id="fs-btn" aria-label="{t["fs_lbl"]}" title="{t["fs_lbl"]}">A+</button><button class="tool" type="button" id="theme-btn" aria-label="{t["theme_lbl"]}" title="{t["theme_lbl"]}">🌙</button></span></nav></div></header>
 <main>{body}</main>
-<footer class="foot"><div class="wrap"><span>{t["tagline"]}</span><a href="{P(L, '/about/')}">{t["about"]}</a><a href="{P(L, '/privacy/')}">{t["privacy"]}</a><a href="{WA}" rel="noopener" data-goatcounter-click="follow-wa-foot">WhatsApp</a><a href="{YT}" rel="noopener">YouTube: Daily Exam GK</a>{sw}<span>© 2026 TenTalk</span></div></footer>
+<footer class="foot"><div class="wrap"><span>{t["tagline"]}</span><a href="{P(L, '/about/')}">{t["about"]}</a><a href="{P(L, '/privacy/')}">{t["privacy"]}</a><a href="{WA}" target="_blank" rel="noopener" data-goatcounter-click="follow-wa-foot">WhatsApp</a><a href="{YT}" target="_blank" rel="noopener">YouTube: Daily Exam GK</a>{sw}<span>© 2026 TenTalk</span></div></footer>
 <script data-goatcounter="https://tentalk.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script src="/assets/tt.js?v={VER}" defer></script></body></html>"""
     p = os.path.join(OUT, me.strip("/"), "index.html") if me.endswith("/") else os.path.join(OUT, me.strip("/"))
@@ -157,7 +157,7 @@ def answer_key(qs, L, label="key"):
 def slip(L, daily, nav_links):
     t = S[L]
     return f"""<div class="slip" id="slip" hidden><h2>{t["your_score"]}</h2><div class="big" id="slip-score">0/10</div><p id="slip-msg"></p>
-<div class="btns"><a class="btn wa" id="share-wa" href="#" rel="noopener">{t["wa"]}</a><a class="btn alt" href="{WA}" rel="noopener" data-goatcounter-click="follow-wa-slip">📲 {t["wa_follow"]}</a>{nav_links}<button class="btn alt" id="again" type="button">{t["again"]}</button></div>
+<div class="btns"><a class="btn wa" id="share-wa" href="#" target="_blank" rel="noopener">{t["wa"]}</a><a class="btn alt" href="{WA}" target="_blank" rel="noopener" data-goatcounter-click="follow-wa-slip">📲 {t["wa_follow"]}</a>{nav_links}<button class="btn alt" id="again" type="button">{t["again"]}</button></div>
 {f'<p class="streak" id="streak" hidden></p><p style="margin:8px 0 0">{t["come_back"]}</p><button class="btn alt install" type="button" hidden></button>' if daily else ''}</div>"""
 
 def omr(L, d, qs, mock=False):
@@ -174,7 +174,7 @@ def side(L, title, n):
 
 def yt_box(L):
     t = S[L]
-    return f'<div class="yt wa-box"><div><b>{t["wa_t"]}</b><p>{t["wa_p"]}</p></div><a class="btn wa" href="{WA}" rel="noopener" data-goatcounter-click="follow-wa-box">{t["wa_follow"]}</a></div><div class="yt"><div><b>{t["yt_t"]}</b><p>{t["yt_p"]}</p></div><a class="btn" href="{YT}" rel="noopener">{t["yt_b"]}</a></div>'
+    return f'<div class="yt wa-box"><div><b>{t["wa_t"]}</b><p>{t["wa_p"]}</p></div><a class="btn wa" href="{WA}" target="_blank" rel="noopener" data-goatcounter-click="follow-wa-box">{t["wa_follow"]}</a></div><div class="yt"><div><b>{t["yt_t"]}</b><p>{t["yt_p"]}</p></div><a class="btn" href="{YT}" target="_blank" rel="noopener">{t["yt_b"]}</a></div>'
 
 def head(h1, lead, date=""):
     return f'<div class="wrap head"><h1>{h1}</h1>{f"<p class=date>{date}</p>" if date else ""}<p>{lead}</p></div>'
@@ -276,7 +276,7 @@ def build():
         # previous-year questions (only from official papers, each set carries its source link)
         for x in pyqs:
             qs = x["questions"]; slug = x["slug"]
-            body = head(t["h1_pyq"].format(x=E(x["exam"])), f'{t["pyq_lead"]} <a href="{E(x["source"]["url"])}" rel="noopener">{E(x["source"]["title"])}</a>', t["pyq_count"].format(n=len(qs))) + \
+            body = head(t["h1_pyq"].format(x=E(x["exam"])), f'{t["pyq_lead"]} <a href="{E(x["source"]["url"])}" target="_blank" rel="noopener">{E(x["source"]["title"])}</a>', t["pyq_count"].format(n=len(qs))) + \
                 f'<div class="wrap hall solo" data-quiz="pyq-{slug}"><div>{qcards(qs, L)}{slip(L, False, f"<a class=\"btn alt\" href=\"{P(L, "/pyq/")}\">{t["all_pyq"]}</a>")}{answer_key(qs, L)}</div>{side(L, "PYQ", len(qs))}</div>'
             page(L, f"/pyq/{slug}/", t["t_pyq"].format(x=x["exam"]), t["d_pyq"].format(x=x["exam"]), body)
             U(f"/pyq/{slug}/", last)
