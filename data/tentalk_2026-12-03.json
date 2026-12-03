@@ -1,0 +1,225 @@
+{
+ "date": "2026-12-03",
+ "questions": [
+  {
+   "subject": "science",
+   "q": "बेरी-बेरी रोग किस विटामिन की कमी से होता है?",
+   "options": [
+    "विटामिन B1",
+    "विटामिन D",
+    "विटामिन A",
+    "विटामिन B12"
+   ],
+   "answer": 0,
+   "fact": "विटामिन B1 का नाम थायमिन है; पॉलिश किए चावल पर निर्भर आहार से इसकी कमी होती है।",
+   "en": {
+    "q": "Beriberi is caused by the deficiency of which vitamin?",
+    "options": [
+     "Vitamin B1",
+     "Vitamin D",
+     "Vitamin A",
+     "Vitamin B12"
+    ],
+    "fact": "Vitamin B1 is called thiamine; a diet relying on polished rice can cause its deficiency."
+   }
+  },
+  {
+   "subject": "polity",
+   "q": "राज्य के राज्यपाल की नियुक्ति कौन करता है?",
+   "options": [
+    "मुख्यमंत्री",
+    "राष्ट्रपति",
+    "प्रधानमंत्री",
+    "मुख्य न्यायाधीश"
+   ],
+   "answer": 1,
+   "fact": "अनुच्छेद 155: राज्यपाल की नियुक्ति राष्ट्रपति अपने हस्ताक्षर और मुहर सहित अधिपत्र द्वारा करते हैं।",
+   "en": {
+    "q": "Who appoints the Governor of a State?",
+    "options": [
+     "Chief Minister",
+     "President",
+     "Prime Minister",
+     "Chief Justice of India"
+    ],
+    "fact": "Article 155: the Governor is appointed by the President by warrant under his hand and seal."
+   }
+  },
+  {
+   "subject": "history",
+   "q": "बक्सर का युद्ध किस वर्ष हुआ?",
+   "options": [
+    "1757",
+    "1761",
+    "1764",
+    "1775"
+   ],
+   "answer": 2,
+   "fact": "इसमें अंग्रेज़ों ने मीर कासिम, शुजाउद्दौला और शाह आलम द्वितीय की संयुक्त सेना को हराया।",
+   "en": {
+    "q": "In which year was the Battle of Buxar fought?",
+    "options": [
+     "1757",
+     "1761",
+     "1764",
+     "1775"
+    ],
+    "fact": "The British defeated the combined forces of Mir Qasim, Shuja-ud-Daulah and Shah Alam II."
+   }
+  },
+  {
+   "subject": "geography",
+   "q": "विंध्य और सतपुड़ा के बीच भ्रंश घाटी में कौन-सी नदी बहती है?",
+   "options": [
+    "ताप्ती",
+    "गोदावरी",
+    "महानदी",
+    "नर्मदा"
+   ],
+   "answer": 3,
+   "fact": "नर्मदा अमरकंटक से निकलकर पश्चिम की ओर बहती है और अरब सागर (खंभात की खाड़ी) में गिरती है।",
+   "en": {
+    "q": "Which river flows through the rift valley between the Vindhya and Satpura ranges?",
+    "options": [
+     "Tapti",
+     "Godavari",
+     "Mahanadi",
+     "Narmada"
+    ],
+    "fact": "The Narmada rises at Amarkantak, flows west and enters the Arabian Sea (Gulf of Khambhat)."
+   }
+  },
+  {
+   "subject": "economy",
+   "q": "भारत की पहली पंचवर्षीय योजना कब शुरू हुई?",
+   "options": [
+    "1951",
+    "1947",
+    "1956",
+    "1961"
+   ],
+   "answer": 0,
+   "fact": "पहली योजना (1951–56) हैरोड-डोमर मॉडल पर आधारित थी और इसमें कृषि को प्राथमिकता दी गई।",
+   "en": {
+    "q": "When did India's First Five-Year Plan begin?",
+    "options": [
+     "1951",
+     "1947",
+     "1956",
+     "1961"
+    ],
+    "fact": "The First Plan (1951–56) was based on the Harrod-Domar model and prioritised agriculture."
+   }
+  },
+  {
+   "subject": "polity",
+   "q": "प्रस्तावना में 'समाजवादी' और 'पंथनिरपेक्ष' शब्द किस संशोधन से जोड़े गए?",
+   "options": [
+    "44वाँ संशोधन",
+    "42वाँ संशोधन",
+    "24वाँ संशोधन",
+    "52वाँ संशोधन"
+   ],
+   "answer": 1,
+   "fact": "42वें संशोधन (1976) से 'अखंडता' शब्द भी जोड़ा गया; प्रस्तावना में अब तक केवल यही संशोधन हुआ है।",
+   "en": {
+    "q": "Which Amendment added the words 'Socialist' and 'Secular' to the Preamble?",
+    "options": [
+     "44th Amendment",
+     "42nd Amendment",
+     "24th Amendment",
+     "52nd Amendment"
+    ],
+    "fact": "The 42nd Amendment (1976) also added 'Integrity'; it is the only amendment to the Preamble so far."
+   }
+  },
+  {
+   "subject": "science",
+   "q": "रक्त में ऑक्सीजन का परिवहन कौन करता है?",
+   "options": [
+    "प्लेटलेट्स",
+    "प्लाज़्मा",
+    "हीमोग्लोबिन",
+    "श्वेत रक्त कणिकाएँ"
+   ],
+   "answer": 2,
+   "fact": "हीमोग्लोबिन लाल रक्त कणिकाओं में पाया जाने वाला लौह (आयरन) युक्त प्रोटीन है।",
+   "en": {
+    "q": "What carries oxygen in the blood?",
+    "options": [
+     "Platelets",
+     "Plasma",
+     "Haemoglobin",
+     "White blood cells"
+    ],
+    "fact": "Haemoglobin is an iron-containing protein found in red blood cells."
+   }
+  },
+  {
+   "subject": "static",
+   "q": "'द डिस्कवरी ऑफ इंडिया' पुस्तक किसने लिखी?",
+   "options": [
+    "महात्मा गांधी",
+    "बी.आर. आंबेडकर",
+    "सुभाष चंद्र बोस",
+    "जवाहरलाल नेहरू"
+   ],
+   "answer": 3,
+   "fact": "नेहरू ने यह पुस्तक भारत छोड़ो आंदोलन के बाद अहमदनगर किले में कैद के दौरान लिखी।",
+   "en": {
+    "q": "Who wrote the book 'The Discovery of India'?",
+    "options": [
+     "Mahatma Gandhi",
+     "B.R. Ambedkar",
+     "Subhas Chandra Bose",
+     "Jawaharlal Nehru"
+    ],
+    "fact": "Nehru wrote it while imprisoned in Ahmednagar Fort after the Quit India Movement."
+   }
+  },
+  {
+   "subject": "history",
+   "q": "दिल्ली सल्तनत में बाज़ार नियंत्रण नीति किसने लागू की?",
+   "options": [
+    "अलाउद्दीन खिलजी",
+    "बलबन",
+    "इल्तुतमिश",
+    "फ़िरोज़ शाह तुगलक"
+   ],
+   "answer": 0,
+   "fact": "अलाउद्दीन खिलजी ने अनाज, कपड़े, घोड़ों आदि के दाम तय किए और 'शहना-ए-मंडी' अधिकारी नियुक्त किया।",
+   "en": {
+    "q": "Who introduced market control reforms in the Delhi Sultanate?",
+    "options": [
+     "Alauddin Khalji",
+     "Balban",
+     "Iltutmish",
+     "Firoz Shah Tughlaq"
+    ],
+    "fact": "Alauddin Khalji fixed prices of grain, cloth, horses etc. and appointed a Shahna-i-Mandi."
+   }
+  },
+  {
+   "subject": "geography",
+   "q": "कोलेरू झील किस राज्य में स्थित है?",
+   "options": [
+    "ओडिशा",
+    "आंध्र प्रदेश",
+    "तमिलनाडु",
+    "कर्नाटक"
+   ],
+   "answer": 1,
+   "fact": "यह मीठे पानी की झील गोदावरी और कृष्णा डेल्टा के बीच है और रामसर स्थल है।",
+   "en": {
+    "q": "In which State is Kolleru Lake located?",
+    "options": [
+     "Odisha",
+     "Andhra Pradesh",
+     "Tamil Nadu",
+     "Karnataka"
+    ],
+    "fact": "This freshwater lake lies between the Godavari and Krishna deltas and is a Ramsar site."
+   }
+  }
+ ]
+}
