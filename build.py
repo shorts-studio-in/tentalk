@@ -63,7 +63,7 @@ S = {
 <p>TenTalk पर कोई अकाउंट नहीं बनता और हम आपका नाम, फ़ोन नंबर या ईमेल नहीं माँगते।</p>
 <h2>आपके स्कोर</h2><p>आपके जवाब और स्कोर सिर्फ़ आपके ब्राउज़र (localStorage) में सेव होते हैं, हमारे सर्वर पर नहीं। ब्राउज़र का डेटा साफ़ करने पर ये मिट जाते हैं।</p>
 <h2>विज़िटर गिनती</h2><p>हम GoatCounter से पेज-व्यू गिनते हैं। यह कुकी नहीं लगाता और किसी व्यक्ति की पहचान नहीं करता।</p>
-<h2>विज्ञापन</h2><p>भविष्य में इस साइट पर विज्ञापन (जैसे Google AdSense) दिख सकते हैं। ऐसा होने पर यह नीति अपडेट की जाएगी और विज्ञापन कंपनियाँ कुकी का उपयोग कर सकती हैं।</p>
+<h2>विज्ञापन</h2><p>इस साइट पर Google AdSense के विज्ञापन दिखते हैं, जिनसे TenTalk मुफ़्त रहता है। Google और उसके पार्टनर कुकी का उपयोग करके आपके इस साइट और दूसरी साइटों पर पहले के विज़िट के आधार पर विज्ञापन दिखा सकते हैं। आप <a href="https://adssettings.google.com" target="_blank" rel="noopener">Google विज्ञापन सेटिंग</a> में पर्सनलाइज़्ड विज्ञापन बंद कर सकते हैं। ज़्यादा जानकारी: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google पार्टनर साइटों पर डेटा का उपयोग</a>।</p>
 <p>अंतिम अपडेट: दिसंबर 2026</p>"""),
  "en": dict(
   tagline="TenTalk – 10 questions a day, real preparation", today="Today's quiz", mock="Mock tests", archive="Past quizzes", subjects="Subjects", pyq="Previous-year questions", about="About", privacy="Privacy",
@@ -103,7 +103,7 @@ S = {
 <p>TenTalk has no accounts, and we never ask for your name, phone number or email.</p>
 <h2>Your scores</h2><p>Your answers and scores are saved only in your browser (localStorage), not on our servers. Clearing your browser data deletes them.</p>
 <h2>Visitor counts</h2><p>We count page views with GoatCounter. It sets no cookies and does not identify anyone.</p>
-<h2>Ads</h2><p>In future this site may show ads (such as Google AdSense). If that happens, this policy will be updated, and ad companies may use cookies.</p>
+<h2>Ads</h2><p>This site shows ads from Google AdSense, which keep TenTalk free. Google and its partners use cookies to show ads based on your earlier visits to this site and other sites. You can turn off personalised ads in <a href="https://adssettings.google.com" target="_blank" rel="noopener">Google Ads Settings</a>. More: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">how Google uses data on partner sites</a>.</p>
 <p>Last updated: December 2026</p>"""),
 }
 
