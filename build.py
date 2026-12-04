@@ -237,7 +237,7 @@ def build():
             for home in ((False, True) if k == len(days) - 1 else (False,)):
                 h1 = t["h1_home"] if home else t["h1_day"].format(d=hdate(d, L))
                 body = f"""<div class="wrap head"><h1>{h1}</h1><p class="date">{hdate(d, L)} · {WD[L][d.weekday()]}</p><p>{t["lead_day"]}</p><p id="played" hidden></p></div>
-<div class="wrap hall" data-quiz="{d}" data-daily="1"><div>{mockcard if home else ""}{qcards(qs, L)}{slip(L, True, prev)}{answer_key(qs, L)}{yt_box(L)}</div>{omr(L, d, qs)}</div>"""
+<div class="wrap hall" data-quiz="{d}" data-daily="1"><div>{qcards(qs, L)}{slip(L, True, prev)}{mockcard if home else ""}{answer_key(qs, L)}{yt_box(L)}</div>{omr(L, d, qs)}</div>"""
                 page(L, "/" if home else f"/quiz/{d}/", (t["t_home"] if home else t["t_day"]).format(d=hdate(d, L)), desc, body, cur="today" if home else "")
             U(f"/quiz/{d}/", d)
 

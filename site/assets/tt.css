@@ -152,7 +152,14 @@ a.tag:hover { color: var(--print); }
 }
 @media (max-width: 520px) {
   .opts { grid-template-columns: minmax(0, 1fr); }
-  .head { padding-top: 18px; }
+  /* first screen on a phone: brand + one scrolling menu row, then straight to question 1 */
+  .top .wrap { gap: 6px 12px; padding-block: 8px; }
+  .brand { font-size: 28px; }
+  .nav { flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; width: 100%; margin-left: 0; gap: 16px; font-size: 15px; padding-bottom: 2px; scrollbar-width: none; }
+  .nav::-webkit-scrollbar { display: none; }
+  .head { padding-top: 12px; padding-bottom: 4px; }
+  .head h1 { font-size: 34px; }
+  .head p:not(.date):not(#played) { display: none; }
   .qt { font-size: 18px; }
   .key ol { columns: 1; }
   .yt { flex-wrap: wrap; } .yt .btn { margin-left: 0; }
