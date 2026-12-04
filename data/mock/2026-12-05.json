@@ -1,0 +1,507 @@
+{
+ "week": "30 Nov–5 Dec",
+ "intro_say": "नमस्ते! ये है इस हफ्ते का मॉक टेस्ट। हर सवाल के लिए पाँच सेकंड। कॉपी-पेन लो, और अपना स्कोर लिखते जाओ!",
+ "outro_say": "तो आपके बीस में से कितने सही हुए? अपना स्कोर कमेंट में लिखो। रोज़ सुबह सात बजे नए सवाल के लिए चैनल को सब्सक्राइब करो!",
+ "questions": [
+  {
+   "topic": "Static GK",
+   "q": "भारत का राष्ट्रीय पक्षी कौन-सा है?",
+   "options": [
+    "तोता",
+    "मोर",
+    "हंस",
+    "गरुड़"
+   ],
+   "answer": 1,
+   "fact": "मोर (Pavo cristatus) भारत का राष्ट्रीय पक्षी है।",
+   "q_say": "भारत का राष्ट्रीय पक्षी कौन-सा है? ए, तोता। बी, मोर। सी, हंस। डी, गरुड़।",
+   "answer_say": "सही जवाब है बी, मोर।",
+   "fact_say": "मोर का वैज्ञानिक नाम पावो क्रिस्टेटस है।",
+   "en": {
+    "q": "What is the national bird of India?",
+    "options": [
+     "Parrot",
+     "Peacock",
+     "Swan",
+     "Eagle"
+    ],
+    "fact": "The Indian peacock (Pavo cristatus) is India's national bird."
+   }
+  },
+  {
+   "topic": "Science",
+   "q": "मनुष्य के शरीर का सामान्य तापमान लगभग कितना होता है?",
+   "options": [
+    "35°C",
+    "39°C",
+    "37°C",
+    "40°C"
+   ],
+   "answer": 2,
+   "fact": "सामान्य शरीर का तापमान लगभग 37°C (98.6°F) माना जाता है।",
+   "q_say": "मनुष्य के शरीर का सामान्य तापमान लगभग कितना होता है? ए, पैंतीस डिग्री सेल्सियस। बी, उनतालीस डिग्री। सी, सैंतीस डिग्री। डी, चालीस डिग्री।",
+   "answer_say": "सही जवाब है सी, सैंतीस डिग्री सेल्सियस।",
+   "fact_say": "यह लगभग अट्ठानवे दशमलव छह डिग्री फ़ारेनहाइट के बराबर है।",
+   "en": {
+    "q": "What is the normal human body temperature (approximately)?",
+    "options": [
+     "35°C",
+     "39°C",
+     "37°C",
+     "40°C"
+    ],
+    "fact": "Normal body temperature is taken as about 37°C (98.6°F)."
+   }
+  },
+  {
+   "topic": "Geography",
+   "q": "क्षेत्रफल में भारत का सबसे बड़ा राज्य कौन-सा है?",
+   "options": [
+    "मध्य प्रदेश",
+    "महाराष्ट्र",
+    "उत्तर प्रदेश",
+    "राजस्थान"
+   ],
+   "answer": 3,
+   "fact": "राजस्थान क्षेत्रफल में सबसे बड़ा राज्य है (लगभग 3.42 लाख वर्ग किमी); मध्य प्रदेश दूसरे स्थान पर है।",
+   "q_say": "क्षेत्रफल में भारत का सबसे बड़ा राज्य कौन-सा है? ए, मध्य प्रदेश। बी, महाराष्ट्र। सी, उत्तर प्रदेश। डी, राजस्थान।",
+   "answer_say": "सही जवाब है डी, राजस्थान।",
+   "fact_say": "क्षेत्रफल में मध्य प्रदेश दूसरे स्थान पर है।",
+   "en": {
+    "q": "Which is the largest state of India by area?",
+    "options": [
+     "Madhya Pradesh",
+     "Maharashtra",
+     "Uttar Pradesh",
+     "Rajasthan"
+    ],
+    "fact": "Rajasthan is the largest state by area (about 3.42 lakh sq km); Madhya Pradesh is second."
+   }
+  },
+  {
+   "topic": "Polity",
+   "q": "भारत का राष्ट्रपति बनने के लिए न्यूनतम आयु कितनी है?",
+   "options": [
+    "35 वर्ष",
+    "30 वर्ष",
+    "25 वर्ष",
+    "40 वर्ष"
+   ],
+   "answer": 0,
+   "fact": "राष्ट्रपति के लिए न्यूनतम आयु 35 वर्ष है (अनुच्छेद 58)।",
+   "q_say": "भारत का राष्ट्रपति बनने के लिए न्यूनतम आयु कितनी है? ए, पैंतीस वर्ष। बी, तीस वर्ष। सी, पच्चीस वर्ष। डी, चालीस वर्ष।",
+   "answer_say": "सही जवाब है ए, पैंतीस वर्ष।",
+   "fact_say": "यह योग्यता अनुच्छेद अट्ठावन में दी गई है।",
+   "en": {
+    "q": "What is the minimum age to become President of India?",
+    "options": [
+     "35 years",
+     "30 years",
+     "25 years",
+     "40 years"
+    ],
+    "fact": "The minimum age for the President is 35 years (Article 58)."
+   }
+  },
+  {
+   "topic": "History",
+   "q": "प्लासी का युद्ध किस वर्ष हुआ?",
+   "options": [
+    "1764",
+    "1757",
+    "1761",
+    "1857"
+   ],
+   "answer": 1,
+   "fact": "प्लासी का युद्ध 1757 में हुआ; रॉबर्ट क्लाइव ने सिराजुद्दौला को हराया।",
+   "q_say": "प्लासी का युद्ध किस वर्ष हुआ? ए, सत्रह सौ चौंसठ। बी, सत्रह सौ सत्तावन। सी, सत्रह सौ इकसठ। डी, अट्ठारह सौ सत्तावन।",
+   "answer_say": "सही जवाब है बी, सत्रह सौ सत्तावन।",
+   "fact_say": "इसमें रॉबर्ट क्लाइव ने बंगाल के नवाब सिराजुद्दौला को हराया।",
+   "en": {
+    "q": "In which year was the Battle of Plassey fought?",
+    "options": [
+     "1764",
+     "1757",
+     "1761",
+     "1857"
+    ],
+    "fact": "The Battle of Plassey was fought in 1757; Robert Clive defeated Siraj-ud-Daulah."
+   }
+  },
+  {
+   "topic": "Economy",
+   "q": "भारत की पहली पंचवर्षीय योजना किस वर्ष शुरू हुई?",
+   "options": [
+    "1947",
+    "1950",
+    "1956",
+    "1951"
+   ],
+   "answer": 3,
+   "fact": "पहली पंचवर्षीय योजना 1951 में शुरू हुई (1951–56) और इसका मुख्य ज़ोर कृषि पर था।",
+   "q_say": "भारत की पहली पंचवर्षीय योजना किस वर्ष शुरू हुई? ए, उन्नीस सौ सैंतालीस। बी, उन्नीस सौ पचास। सी, उन्नीस सौ छप्पन। डी, उन्नीस सौ इक्यावन।",
+   "answer_say": "सही जवाब है डी, उन्नीस सौ इक्यावन।",
+   "fact_say": "इस योजना का मुख्य ज़ोर कृषि पर था।",
+   "en": {
+    "q": "In which year did India's First Five-Year Plan begin?",
+    "options": [
+     "1947",
+     "1950",
+     "1956",
+     "1951"
+    ],
+    "fact": "The First Five-Year Plan began in 1951 (1951–56) and focused mainly on agriculture."
+   }
+  },
+  {
+   "topic": "Static GK",
+   "q": "भरतनाट्यम किस राज्य का शास्त्रीय नृत्य है?",
+   "options": [
+    "तमिलनाडु",
+    "केरल",
+    "कर्नाटक",
+    "ओडिशा"
+   ],
+   "answer": 0,
+   "fact": "भरतनाट्यम तमिलनाडु का शास्त्रीय नृत्य है।",
+   "q_say": "भरतनाट्यम किस राज्य का शास्त्रीय नृत्य है? ए, तमिलनाडु। बी, केरल। सी, कर्नाटक। डी, ओडिशा।",
+   "answer_say": "सही जवाब है ए, तमिलनाडु।",
+   "fact_say": "भरतनाट्यम का पुराना नाम सादिर अट्टम था।",
+   "en": {
+    "q": "Bharatanatyam is the classical dance of which state?",
+    "options": [
+     "Tamil Nadu",
+     "Kerala",
+     "Karnataka",
+     "Odisha"
+    ],
+    "fact": "Bharatanatyam is the classical dance of Tamil Nadu."
+   }
+  },
+  {
+   "topic": "Polity",
+   "q": "मौलिक अधिकारों का संरक्षक किसे कहा जाता है?",
+   "options": [
+    "संसद",
+    "राष्ट्रपति",
+    "सुप्रीम कोर्ट",
+    "प्रधानमंत्री"
+   ],
+   "answer": 2,
+   "fact": "सुप्रीम कोर्ट मौलिक अधिकारों का संरक्षक है; अनुच्छेद 32 के तहत वह रिट जारी करता है।",
+   "q_say": "मौलिक अधिकारों का संरक्षक किसे कहा जाता है? ए, संसद। बी, राष्ट्रपति। सी, सुप्रीम कोर्ट। डी, प्रधानमंत्री।",
+   "answer_say": "सही जवाब है सी, सुप्रीम कोर्ट।",
+   "fact_say": "अनुच्छेद बत्तीस के तहत सुप्रीम कोर्ट रिट जारी करता है।",
+   "en": {
+    "q": "Who is called the guardian of Fundamental Rights?",
+    "options": [
+     "Parliament",
+     "President",
+     "Supreme Court",
+     "Prime Minister"
+    ],
+    "fact": "The Supreme Court is the guardian of Fundamental Rights; it issues writs under Article 32."
+   }
+  },
+  {
+   "topic": "Science",
+   "q": "विटामिन D की कमी से बच्चों में कौन-सा रोग होता है?",
+   "options": [
+    "स्कर्वी",
+    "रिकेट्स",
+    "रतौंधी",
+    "बेरी-बेरी"
+   ],
+   "answer": 1,
+   "fact": "विटामिन D की कमी से बच्चों में रिकेट्स होता है; हड्डियाँ कमज़ोर और टेढ़ी हो जाती हैं।",
+   "q_say": "विटामिन डी की कमी से बच्चों में कौन-सा रोग होता है? ए, स्कर्वी। बी, रिकेट्स। सी, रतौंधी। डी, बेरी-बेरी।",
+   "answer_say": "सही जवाब है बी, रिकेट्स।",
+   "fact_say": "इसमें बच्चों की हड्डियाँ कमज़ोर और टेढ़ी हो जाती हैं।",
+   "en": {
+    "q": "Deficiency of vitamin D causes which disease in children?",
+    "options": [
+     "Scurvy",
+     "Rickets",
+     "Night blindness",
+     "Beriberi"
+    ],
+    "fact": "Vitamin D deficiency causes rickets in children; bones become weak and bent."
+   }
+  },
+  {
+   "topic": "Geography",
+   "q": "पाक जलडमरूमध्य भारत को किस देश से अलग करता है?",
+   "options": [
+    "म्यांमार",
+    "मालदीव",
+    "बांग्लादेश",
+    "श्रीलंका"
+   ],
+   "answer": 3,
+   "fact": "पाक जलडमरूमध्य भारत (तमिलनाडु) को श्रीलंका से अलग करता है।",
+   "q_say": "पाक जलडमरूमध्य भारत को किस देश से अलग करता है? ए, म्यांमार। बी, मालदीव। सी, बांग्लादेश। डी, श्रीलंका।",
+   "answer_say": "सही जवाब है डी, श्रीलंका।",
+   "fact_say": "यह तमिलनाडु और श्रीलंका के बीच है।",
+   "en": {
+    "q": "The Palk Strait separates India from which country?",
+    "options": [
+     "Myanmar",
+     "Maldives",
+     "Bangladesh",
+     "Sri Lanka"
+    ],
+    "fact": "The Palk Strait separates India (Tamil Nadu) from Sri Lanka."
+   }
+  },
+  {
+   "topic": "History",
+   "q": "'स्वराज मेरा जन्मसिद्ध अधिकार है' किसने कहा?",
+   "options": [
+    "बाल गंगाधर तिलक",
+    "गोपाल कृष्ण गोखले",
+    "लाला लाजपत राय",
+    "भगत सिंह"
+   ],
+   "answer": 0,
+   "fact": "बाल गंगाधर तिलक ने कहा: 'स्वराज मेरा जन्मसिद्ध अधिकार है और मैं इसे लेकर रहूँगा।'",
+   "q_say": "स्वराज मेरा जन्मसिद्ध अधिकार है, ये किसने कहा? ए, बाल गंगाधर तिलक। बी, गोपाल कृष्ण गोखले। सी, लाला लाजपत राय। डी, भगत सिंह।",
+   "answer_say": "सही जवाब है ए, बाल गंगाधर तिलक।",
+   "fact_say": "तिलक को लोकमान्य भी कहा जाता है।",
+   "en": {
+    "q": "Who said 'Swaraj is my birthright'?",
+    "options": [
+     "Bal Gangadhar Tilak",
+     "Gopal Krishna Gokhale",
+     "Lala Lajpat Rai",
+     "Bhagat Singh"
+    ],
+    "fact": "Bal Gangadhar Tilak said, 'Swaraj is my birthright and I shall have it.'"
+   }
+  },
+  {
+   "topic": "Economy",
+   "q": "भारत में रेपो रेट कौन तय करता है?",
+   "options": [
+    "वित्त मंत्रालय",
+    "SEBI",
+    "RBI",
+    "नीति आयोग"
+   ],
+   "answer": 2,
+   "fact": "रेपो रेट RBI तय करता है; इसका फ़ैसला RBI की मौद्रिक नीति समिति (MPC) करती है।",
+   "q_say": "भारत में रेपो रेट कौन तय करता है? ए, वित्त मंत्रालय। बी, सेबी। सी, आर बी आई। डी, नीति आयोग।",
+   "answer_say": "सही जवाब है सी, आर बी आई।",
+   "fact_say": "इसका फ़ैसला आर बी आई की मौद्रिक नीति समिति करती है।",
+   "en": {
+    "q": "Who decides the repo rate in India?",
+    "options": [
+     "Finance Ministry",
+     "SEBI",
+     "RBI",
+     "NITI Aayog"
+    ],
+    "fact": "The RBI sets the repo rate; it is decided by the RBI's Monetary Policy Committee (MPC)."
+   }
+  },
+  {
+   "topic": "Static GK",
+   "q": "'डूरंड कप' किस खेल से जुड़ा है?",
+   "options": [
+    "हॉकी",
+    "फुटबॉल",
+    "क्रिकेट",
+    "बैडमिंटन"
+   ],
+   "answer": 1,
+   "fact": "डूरंड कप फुटबॉल टूर्नामेंट है; यह 1888 में शुरू हुआ, एशिया का सबसे पुराना क्लब फुटबॉल टूर्नामेंट।",
+   "q_say": "डूरंड कप किस खेल से जुड़ा है? ए, हॉकी। बी, फुटबॉल। सी, क्रिकेट। डी, बैडमिंटन।",
+   "answer_say": "सही जवाब है बी, फुटबॉल।",
+   "fact_say": "यह एशिया का सबसे पुराना क्लब फुटबॉल टूर्नामेंट है, जो अट्ठारह सौ अट्ठासी में शुरू हुआ।",
+   "en": {
+    "q": "The Durand Cup is associated with which sport?",
+    "options": [
+     "Hockey",
+     "Football",
+     "Cricket",
+     "Badminton"
+    ],
+    "fact": "The Durand Cup is a football tournament, first held in 1888 – Asia's oldest club football tournament."
+   }
+  },
+  {
+   "topic": "Polity",
+   "q": "राज्यसभा सदस्य का कार्यकाल कितने वर्ष का होता है?",
+   "options": [
+    "5 वर्ष",
+    "4 वर्ष",
+    "7 वर्ष",
+    "6 वर्ष"
+   ],
+   "answer": 3,
+   "fact": "राज्यसभा सदस्य का कार्यकाल 6 वर्ष है; हर 2 साल में एक-तिहाई सदस्य रिटायर होते हैं।",
+   "q_say": "राज्यसभा सदस्य का कार्यकाल कितने वर्ष का होता है? ए, पाँच वर्ष। बी, चार वर्ष। सी, सात वर्ष। डी, छह वर्ष।",
+   "answer_say": "सही जवाब है डी, छह वर्ष।",
+   "fact_say": "हर दो साल में एक-तिहाई सदस्य रिटायर होते हैं।",
+   "en": {
+    "q": "What is the term of a Rajya Sabha member?",
+    "options": [
+     "5 years",
+     "4 years",
+     "7 years",
+     "6 years"
+    ],
+    "fact": "A Rajya Sabha member's term is 6 years; one-third of the members retire every 2 years."
+   }
+  },
+  {
+   "topic": "Science",
+   "q": "इंसुलिन हार्मोन किस अंग से बनता है?",
+   "options": [
+    "अग्न्याशय",
+    "यकृत",
+    "थायरॉइड",
+    "गुर्दा"
+   ],
+   "answer": 0,
+   "fact": "इंसुलिन अग्न्याशय (पैंक्रियास) की लैंगरहैंस द्वीपिकाओं की बीटा कोशिकाएँ बनाती हैं।",
+   "q_say": "इंसुलिन हार्मोन किस अंग से बनता है? ए, अग्न्याशय। बी, यकृत। सी, थायरॉइड। डी, गुर्दा।",
+   "answer_say": "सही जवाब है ए, अग्न्याशय, यानी पैंक्रियास।",
+   "fact_say": "इंसुलिन की कमी से मधुमेह होता है।",
+   "en": {
+    "q": "Insulin is produced by which organ?",
+    "options": [
+     "Pancreas",
+     "Liver",
+     "Thyroid",
+     "Kidney"
+    ],
+    "fact": "Insulin is made by the beta cells of the islets of Langerhans in the pancreas."
+   }
+  },
+  {
+   "topic": "Geography",
+   "q": "गोदावरी नदी का उद्गम कहाँ से होता है?",
+   "options": [
+    "अमरकंटक",
+    "महाबलेश्वर",
+    "त्र्यंबकेश्वर",
+    "यमुनोत्री"
+   ],
+   "answer": 2,
+   "fact": "गोदावरी नासिक के पास त्र्यंबकेश्वर (ब्रह्मगिरि पहाड़ी) से निकलती है।",
+   "q_say": "गोदावरी नदी का उद्गम कहाँ से होता है? ए, अमरकंटक। बी, महाबलेश्वर। सी, त्र्यंबकेश्वर। डी, यमुनोत्री।",
+   "answer_say": "सही जवाब है सी, त्र्यंबकेश्वर।",
+   "fact_say": "यह महाराष्ट्र में नासिक के पास है।",
+   "en": {
+    "q": "Where does the Godavari river originate?",
+    "options": [
+     "Amarkantak",
+     "Mahabaleshwar",
+     "Trimbakeshwar",
+     "Yamunotri"
+    ],
+    "fact": "The Godavari rises at Trimbakeshwar (Brahmagiri hills) near Nashik."
+   }
+  },
+  {
+   "topic": "Static GK",
+   "q": "'डिस्कवरी ऑफ इंडिया' पुस्तक किसने लिखी?",
+   "options": [
+    "महात्मा गांधी",
+    "जवाहरलाल नेहरू",
+    "मौलाना आज़ाद",
+    "सरदार पटेल"
+   ],
+   "answer": 1,
+   "fact": "'द डिस्कवरी ऑफ इंडिया' जवाहरलाल नेहरू ने अहमदनगर किले की जेल में लिखी।",
+   "q_say": "डिस्कवरी ऑफ इंडिया पुस्तक किसने लिखी? ए, महात्मा गांधी। बी, जवाहरलाल नेहरू। सी, मौलाना आज़ाद। डी, सरदार पटेल।",
+   "answer_say": "सही जवाब है बी, जवाहरलाल नेहरू।",
+   "fact_say": "नेहरू ने यह किताब अहमदनगर किले की जेल में लिखी थी।",
+   "en": {
+    "q": "Who wrote the book 'The Discovery of India'?",
+    "options": [
+     "Mahatma Gandhi",
+     "Jawaharlal Nehru",
+     "Maulana Azad",
+     "Sardar Patel"
+    ],
+    "fact": "Jawaharlal Nehru wrote 'The Discovery of India' in Ahmednagar Fort prison."
+   }
+  },
+  {
+   "topic": "Economy",
+   "q": "'नीली क्रांति' का संबंध किससे है?",
+   "options": [
+    "दूध उत्पादन",
+    "तिलहन",
+    "अंडा उत्पादन",
+    "मत्स्य पालन"
+   ],
+   "answer": 3,
+   "fact": "नीली क्रांति मत्स्य पालन (मछली उत्पादन) से जुड़ी है। (दूध उत्पादन 'श्वेत क्रांति' है।)",
+   "q_say": "नीली क्रांति का संबंध किससे है? ए, दूध उत्पादन। बी, तिलहन। सी, अंडा उत्पादन। डी, मत्स्य पालन।",
+   "answer_say": "सही जवाब है डी, मत्स्य पालन।",
+   "fact_say": "दूध उत्पादन श्वेत क्रांति से जुड़ा है।",
+   "en": {
+    "q": "The 'Blue Revolution' is related to what?",
+    "options": [
+     "Milk production",
+     "Oilseeds",
+     "Egg production",
+     "Fisheries"
+    ],
+    "fact": "The Blue Revolution is about fisheries (fish production). (Milk is the 'White Revolution'.)"
+   }
+  },
+  {
+   "topic": "Polity",
+   "q": "'विधि के समक्ष समता' किस अनुच्छेद में है?",
+   "options": [
+    "अनुच्छेद 14",
+    "अनुच्छेद 12",
+    "अनुच्छेद 19",
+    "अनुच्छेद 21"
+   ],
+   "answer": 0,
+   "fact": "अनुच्छेद 14 विधि के समक्ष समता और विधियों का समान संरक्षण देता है।",
+   "q_say": "विधि के समक्ष समता किस अनुच्छेद में है? ए, अनुच्छेद चौदह। बी, अनुच्छेद बारह। सी, अनुच्छेद उन्नीस। डी, अनुच्छेद इक्कीस।",
+   "answer_say": "सही जवाब है ए, अनुच्छेद चौदह।",
+   "fact_say": "यह विधियों का समान संरक्षण भी देता है।",
+   "en": {
+    "q": "'Equality before law' is in which Article?",
+    "options": [
+     "Article 14",
+     "Article 12",
+     "Article 19",
+     "Article 21"
+    ],
+    "fact": "Article 14 guarantees equality before law and equal protection of laws."
+   }
+  },
+  {
+   "topic": "History",
+   "q": "'सत्यशोधक समाज' की स्थापना किसने की?",
+   "options": [
+    "राजा राममोहन राय",
+    "दयानंद सरस्वती",
+    "ज्योतिबा फुले",
+    "केशव चंद्र सेन"
+   ],
+   "answer": 2,
+   "fact": "ज्योतिबा फुले ने 1873 में पुणे में सत्यशोधक समाज की स्थापना की।",
+   "q_say": "सत्यशोधक समाज की स्थापना किसने की? ए, राजा राममोहन राय। बी, दयानंद सरस्वती। सी, ज्योतिबा फुले। डी, केशव चंद्र सेन।",
+   "answer_say": "सही जवाब है सी, ज्योतिबा फुले।",
+   "fact_say": "उन्होंने अट्ठारह सौ तिहत्तर में इसकी स्थापना की।",
+   "en": {
+    "q": "Who founded the 'Satyashodhak Samaj'?",
+    "options": [
+     "Raja Rammohan Roy",
+     "Dayanand Saraswati",
+     "Jyotirao Phule",
+     "Keshab Chandra Sen"
+    ],
+    "fact": "Jyotirao Phule founded the Satyashodhak Samaj in Pune in 1873."
+   }
+  }
+ ]
+}
