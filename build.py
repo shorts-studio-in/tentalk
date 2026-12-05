@@ -107,6 +107,18 @@ S = {
 <p>Last updated: December 2026</p>"""),
 }
 
+S["hi"].update(groups="स्टडी ग्रुप", t_groups="SSC, Railway, Bank स्टडी ग्रुप (Telegram) | TenTalk", d_groups="अपनी परीक्षा के TenTalk स्टडी ग्रुप से जुड़ें: रोज़ का क्विज़, मॉक स्कोर और डाउट, Telegram पर।",
+  h1_groups="स्टडी ग्रुप", lead_groups="अपनी परीक्षा का ग्रुप चुनें और साथ पढ़ने वालों से जुड़ें: रोज़ का क्विज़, मॉक टेस्ट स्कोर और डाउट। ग्रुप Telegram पर हैं, जहाँ आपका फ़ोन नंबर दूसरों को नहीं दिखता।",
+  join="Telegram पर जुड़ें", g_box_t="साथ पढ़ने वालों से जुड़ें", g_box_p="SSC, Railway, Bank और राज्य परीक्षाओं के Telegram स्टडी ग्रुप।", g_box_b="ग्रुप देखें",
+  g_rules="""<h2>ग्रुप के नियम</h2><ul><li>सिर्फ़ पढ़ाई की बातें: क्विज़, स्कोर, डाउट, नोट्स।</li><li>किसी को निजी मैसेज (DM) न करें, और अपना नंबर, पता या फ़ोटो कभी शेयर न करें।</li><li>कोई परेशान करे या पैसे/लिंक माँगे तो तुरंत admin को रिपोर्ट करें। ऐसे सदस्य हटा दिए जाते हैं।</li><li>कोई विज्ञापन, पेड कोर्स का प्रचार या पेपर-लीक जैसी बात नहीं।</li><li>ग्रुप 18 वर्ष या उससे अधिक उम्र के विद्यार्थियों के लिए है।</li></ul><h2>Telegram में नंबर छिपाएँ</h2><p>Settings → Privacy and Security → Phone Number → <b>Nobody</b> चुनें।</p>""")
+S["en"].update(groups="Study groups", t_groups="SSC, Railway, Bank study groups (Telegram) | TenTalk", d_groups="Join the TenTalk study group for your exam: daily quiz, mock scores and doubts, on Telegram.",
+  h1_groups="Study groups", lead_groups="Pick your exam's group and study with others: the daily quiz, mock test scores and doubts. Groups are on Telegram, where your phone number is not shown to others.",
+  join="Join on Telegram", g_box_t="Study with others", g_box_p="Telegram study groups for SSC, Railway, Bank and state exams.", g_box_b="See groups",
+  g_rules="""<h2>Group rules</h2><ul><li>Study talk only: quizzes, scores, doubts, notes.</li><li>Don't send private messages (DMs), and never share your number, address or photos.</li><li>If anyone bothers you or asks for money or links, report them to an admin at once. They will be removed.</li><li>No ads, paid-course promotion or paper-leak talk.</li><li>The groups are for students aged 18 or over.</li></ul><h2>Hide your number on Telegram</h2><p>Settings → Privacy and Security → Phone Number → choose <b>Nobody</b>.</p>""")
+try: GROUPS = [g for g in json.load(open(os.path.join(ROOT, "groups.json"), encoding="utf8"))["groups"] if g.get("url", "").strip()]
+except (OSError, ValueError, KeyError): GROUPS = []
+for g in GROUPS: assert g["url"].startswith("https://t.me/"), f"group url must be a Telegram link: {g['slug']}"
+
 def hdate(d, L): return f"{d.day} {MON[L][d.month - 1]} {d.year}"
 def P(L, path): return path if L == "hi" else "/en" + path   # language-prefixed path
 def other(L): return "en" if L == "hi" else "hi"
@@ -114,7 +126,7 @@ def other(L): return "en" if L == "hi" else "hi"
 def page(L, path, title, desc, body, canon=None, cur="", alt=True):
     """path is the language-neutral path; the page is written at P(L, path)."""
     t = S[L]; me = P(L, path); canon = P(L, canon) if canon else me
-    nav = [("/", t["today"], "today"), ("/mock/", t["mock"], "mock"), ("/archive/", t["archive"], "archive"), ("/vishay/", t["subjects"], "vishay")] + ([("/pyq/", t["pyq"], "pyq")] if HAS_PYQ else []) + [("/about/", t["about"], "about")]
+    nav = [("/", t["today"], "today"), ("/mock/", t["mock"], "mock"), ("/archive/", t["archive"], "archive"), ("/vishay/", t["subjects"], "vishay")] + ([("/pyq/", t["pyq"], "pyq")] if HAS_PYQ else []) + ([("/groups/", t["groups"], "groups")] if GROUPS else []) + [("/about/", t["about"], "about")]
     navh = "".join(f'<a href="{P(L, h)}"{" aria-current=page" if k == cur else ""}>{x}</a>' for h, x, k in nav)
     alts = (f'<link rel="alternate" hreflang="hi" href="{BASE}{P("hi", path)}"><link rel="alternate" hreflang="en" href="{BASE}{P("en", path)}"><link rel="alternate" hreflang="x-default" href="{BASE}{P("hi", path)}">') if alt else ""
     sw = f'<a class="lang" href="{P(other(L), path)}" lang="{other(L)}" hreflang="{other(L)}">{t["switch"]}</a>'
@@ -175,7 +187,7 @@ def side(L, title, n):
 
 def yt_box(L):
     t = S[L]
-    return f'<div class="yt wa-box"><div><b>{t["wa_t"]}</b><p>{t["wa_p"]}</p></div><a class="btn wa" href="{WA}" target="_blank" rel="noopener" data-goatcounter-click="follow-wa-box">{t["wa_follow"]}</a></div><div class="yt"><div><b>{t["yt_t"]}</b><p>{t["yt_p"]}</p></div><a class="btn" href="{YT}" target="_blank" rel="noopener">{t["yt_b"]}</a></div>'
+    return f'<div class="yt wa-box"><div><b>{t["wa_t"]}</b><p>{t["wa_p"]}</p></div><a class="btn wa" href="{WA}" target="_blank" rel="noopener" data-goatcounter-click="follow-wa-box">{t["wa_follow"]}</a></div><div class="yt"><div><b>{t["yt_t"]}</b><p>{t["yt_p"]}</p></div><a class="btn" href="{YT}" target="_blank" rel="noopener">{t["yt_b"]}</a></div>' + (f'<div class="yt"><div><b>{t["g_box_t"]}</b><p>{t["g_box_p"]}</p></div><a class="btn" href="{P(L, "/groups/")}">{t["g_box_b"]}</a></div>' if GROUPS else '')
 
 def head(h1, lead, date=""):
     return f'<div class="wrap head"><h1>{h1}</h1>{f"<p class=date>{date}</p>" if date else ""}<p>{lead}</p></div>'
@@ -290,6 +302,12 @@ def build():
         items = "".join(f'<li><a href="{P(L, f"/quiz/{d}/")}"><span>{hdate(d, L)} · {WD[L][d.weekday()]}</span><span class="sc" data-score-for="{d}"></span></a></li>' for d, _ in reversed(days))
         page(L, "/archive/", t["t_arch"], t["d_arch"], head(t["h1_arch"], t["lead_arch"]) + f'<div class="wrap sect"><ul class="days">{items}</ul><h2 style="margin-top:28px">{t["by_subj"]}</h2>{subj_html}</div>', cur="archive")
         U("/archive/", last)
+
+        # study groups (only when at least one Telegram link is set)
+        if GROUPS:
+            cards = "".join(f'<div class="yt"><div><b>{E(g[L]["name"])}</b><p>{E(g[L]["desc"])}</p></div><a class="btn" href="{E(g["url"])}" target="_blank" rel="noopener" data-goatcounter-click="group-{g["slug"]}">{t["join"]}</a></div>' for g in GROUPS)
+            page(L, "/groups/", t["t_groups"], t["d_groups"], head(t["h1_groups"], t["lead_groups"]) + f'<div class="wrap sect">{cards}<div class="prose" style="padding-left:0">{t["g_rules"]}</div></div>', cur="groups")
+            U("/groups/", last)
 
         # about / privacy / 404
         page(L, "/about/", t["t_about"], t["d_about"], f'<div class="wrap prose"><div class="head" style="padding-left:0">{t["about_body"].format(yt=YT)}</div>', cur="about")

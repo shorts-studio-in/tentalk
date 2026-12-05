@@ -1,0 +1,7 @@
+{"_note": "Telegram invite links (https://t.me/...). A group with an empty url is not shown; with no urls at all, the /groups/ page and menu link are not built.",
+ "groups": [
+  {"slug": "ssc", "url": "", "hi": {"name": "SSC स्टडी ग्रुप", "desc": "CGL, CHSL, MTS, GD, CPO"}, "en": {"name": "SSC study group", "desc": "CGL, CHSL, MTS, GD, CPO"}},
+  {"slug": "railway", "url": "", "hi": {"name": "Railway स्टडी ग्रुप", "desc": "RRB NTPC, Group D, ALP"}, "en": {"name": "Railway study group", "desc": "RRB NTPC, Group D, ALP"}},
+  {"slug": "bank", "url": "", "hi": {"name": "Bank स्टडी ग्रुप", "desc": "IBPS, SBI PO/Clerk, RBI"}, "en": {"name": "Bank study group", "desc": "IBPS, SBI PO/Clerk, RBI"}},
+  {"slug": "state", "url": "", "hi": {"name": "राज्य परीक्षा स्टडी ग्रुप", "desc": "RPSC, UPSSSC, BPSC, MPPSC और अन्य"}, "en": {"name": "State exams study group", "desc": "RPSC, UPSSSC, BPSC, MPPSC and more"}}
+ ]}
